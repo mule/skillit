@@ -35,7 +35,7 @@
       "slots": {"a": {"min": 2, "max": 7}, "p": {"min": 6, "max": 9}, "b": {"min": 2, "max": 4}, "q": {"min": 6, "max": 9}},
       "text": "Ostat {a} tarra-arkkia, joissa on {p} tarraa, ja {b} tarra-arkkia, joissa on {q} tarraa. Montako tarraa saat yhteensä?",
       "expression": "{a} * {p} + {b} * {q}",
-      "hint": "Laske kummankin arkkityypin tarrat kertolaskulla ja laske ne lopuksi yhteen."
+      "hint": "Laske molempien tarra-arkkien tarrat erikseen kertolaskulla ja laske tulot lopuksi yhteen."
     },
     "table-minus": {
       "kind": "steps",
@@ -67,19 +67,19 @@
       "slots": {"per": {"min": 6, "max": 9}, "a": {"min": 20, "max": 60, "step": 10}, "b": {"min": 10, "max": 50, "step": 10}},
       "text": "Laatikossa on {per} mehupurkkia. Omenamehua tilataan {a} laatikkoa ja appelsiinimehua {b} laatikkoa. Montako mehupurkkia tilataan yhteensä?",
       "expression": "{per} * {a} + {per} * {b}",
-      "hint": "Laske omenamehupurkit ja appelsiinimehupurkit erikseen. Kumpaakin laatikkoa on monta!"
+      "hint": "Laske omenamehupurkit ja appelsiinimehupurkit erikseen kertolaskulla ja laske tulot lopuksi yhteen."
     },
     "scale-add-one": {
       "kind": "word",
       "slots": {"n": {"min": 3, "max": 5}, "each": {"min": 20, "max": 90, "step": 10}, "total": "{n} * {each}"},
-      "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaakaan lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
+      "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaa'alle lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
       "expression": "{total} / {n} * ({n} + 1)",
       "hint": "Selvitä ensin, paljonko yksi pallo painaa. Montako palloa vaa'alla on lopuksi?"
     },
     "scale-add-two": {
       "kind": "word",
       "slots": {"n": {"min": 3, "max": 4}, "each": {"min": 30, "max": 90, "step": 10}, "total": "{n} * {each}"},
-      "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaakaan lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
+      "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaa'alle lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
       "expression": "{total} / {n} * ({n} + 2)",
       "hint": "Selvitä ensin, paljonko yksi pallo painaa. Montako palloa vaa'alla on lopuksi?"
     },
@@ -102,12 +102,12 @@
       "slots": {"price": {"min": 105, "max": 245}, "count": {"min": 2, "max": 4}},
       "text": "Kirjahylly maksaa {price} euroa. Paljonko {count} samanlaista kirjahyllyä maksaa yhteensä?",
       "expression": "{count} * {price}",
-      "hint": "Laske allekkain: aloita ykkösistä ja merkitse muistinumero."
+      "hint": "Laske allekkain: aloita ykkösistä. Kerro ensin, lisää muistinumero sitten."
     },
     "two-items": {
       "kind": "word",
       "slots": {"big": {"min": 120, "max": 290, "step": 5}, "small": {"min": 25, "max": 79}, "n": {"min": 2, "max": 3}},
-      "text": "Polkupyörä maksaa {big} euroa ja kypärä {small} euroa. Paljonko maksavat {n} kypärää ja yksi polkupyörä yhteensä?",
+      "text": "Polkupyörä maksaa {big} euroa ja kypärä {small} euroa. Paljonko {n} kypärää ja yksi polkupyörä maksavat yhteensä?",
       "expression": "{n} * {small} + {big}",
       "hint": "Kerro ensin kypärien hinta. Lisää sitten polkupyörän hinta."
     },
@@ -115,14 +115,14 @@
       "kind": "steps",
       "slots": {"a": {"min": 2, "max": 9}, "b": {"min": 10, "max": 21}, "c": {"min": 5, "max": 18}},
       "expression": "{a} * ({b} - {c})",
-      "hint": "Laske ensin sulkeiden sisällä. Kerro vasta sitten.",
+      "hint": "Laske ensin sulkeissa oleva lasku. Kerro vasta sitten.",
       "minAnswer": 2
     },
     "paren-first": {
       "kind": "steps",
       "slots": {"a": {"min": 12, "max": 30}, "b": {"min": 5, "max": 25}, "c": {"min": 2, "max": 9}},
       "expression": "({a} - {b}) * {c}",
-      "hint": "Laske ensin sulkeiden sisällä. Kerro vasta sitten.",
+      "hint": "Laske ensin sulkeissa oleva lasku. Kerro vasta sitten.",
       "minAnswer": 2
     },
     "package-weight": {
@@ -130,12 +130,12 @@
       "slots": {"w": {"min": 155, "max": 495, "step": 5}, "n": {"min": 3, "max": 8}},
       "text": "Leipäpaketti painaa {w} grammaa. Paljonko {n} leipäpakettia painaa yhteensä?",
       "expression": "{n} * {w}",
-      "hint": "Laske allekkain. Kerro ensin ja lisää muistinumero vasta kertomisen jälkeen."
+      "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten."
     },
     "weight-plus": {
       "kind": "word",
       "slots": {"a": {"min": 155, "max": 395, "step": 5}, "b": {"min": 205, "max": 495, "step": 5}, "n": {"min": 2, "max": 4}},
-      "text": "Keksipaketti painaa {a} grammaa ja hillopurkki {b} grammaa. Paljonko painavat {n} keksipakettia ja yksi hillopurkki yhteensä?",
+      "text": "Keksipaketti painaa {a} grammaa ja hillopurkki {b} grammaa. Paljonko {n} keksipakettia ja yksi hillopurkki painavat yhteensä?",
       "expression": "{n} * {a} + {b}",
       "hint": "Kerro ensin keksipakettien paino. Lisää sitten hillopurkin paino."
     },
@@ -222,9 +222,9 @@
     {
       "id": "l18", "title": "Kymmenet ja sadat", "lesson": 18, "pages": [72, 73, 74, 75], "minItems": 30,
       "items": [
-        {"family": "tens-hundreds", "params": {"zeros": 1}, "count": 8, "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi."},
-        {"family": "tens-hundreds", "params": {"zeros": 2}, "count": 6, "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi."},
-        {"family": "tens-hundreds", "params": {"zeros": 2, "split": true}, "count": 8, "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi."},
+        {"family": "tens-hundreds", "params": {"zeros": 1}, "count": 8},
+        {"family": "tens-hundreds", "params": {"zeros": 2}, "count": 6},
+        {"family": "tens-hundreds", "params": {"zeros": 2, "split": true}, "count": 8},
         {"template": "tens-packages", "count": 4},
         {"template": "tens-plus", "count": 5},
         {"template": "distributive", "count": 4},
@@ -260,10 +260,10 @@
     {
       "id": "l21", "title": "Allekkain, monta muistinumeroa", "lesson": 21, "pages": [84, 85, 86, 87], "minItems": 40,
       "items": [
-        {"family": "column", "params": {"digits": 3, "carries": 2}, "count": 10, "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota."},
-        {"family": "column", "params": {"digits": 3, "carries": 2, "overflow": true}, "count": 16, "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota."},
-        {"family": "column", "params": {"digits": 3, "carries": 1, "overflow": true}, "count": 4, "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota."},
-        {"family": "column", "params": {"digits": 2, "carries": 1, "overflow": true}, "count": 4, "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota."},
+        {"family": "column", "params": {"digits": 3, "carries": 2}, "count": 10},
+        {"family": "column", "params": {"digits": 3, "carries": 2, "overflow": true}, "count": 16},
+        {"family": "column", "params": {"digits": 3, "carries": 1, "overflow": true}, "count": 4},
+        {"family": "column", "params": {"digits": 2, "carries": 1, "overflow": true}, "count": 4},
         {"template": "package-weight", "count": 6},
         {"template": "weight-plus", "count": 4},
         {"template": "half-product", "count": 3},
@@ -279,29 +279,29 @@
         {"template": "paren-paren", "count": 4},
         {"template": "paren-times-minus", "count": 3},
         {"template": "compare-prices", "count": 6},
-        {"family": "column", "params": {"digits": 3, "carries": [1, 2], "overflow": true}, "count": 6, "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota."}
+        {"family": "column", "params": {"digits": 3, "carries": [1, 2], "overflow": true}, "count": 6}
       ]
     },
     {
       "id": "l26", "title": "Kymmenluvulla kertominen", "lesson": 26, "pages": [106, 107], "minItems": 30,
       "items": [
-        {"family": "missing-factor", "params": {"digits": 2, "factorCount": 2, "tensFactors": 1}, "count": 12, "hint": "Jätä nollat hetkeksi pois ja mieti kertotaulua."},
-        {"family": "column-tens", "params": {"digits": 3, "carries": [0, 1, 2], "overflow": [false, true]}, "count": 12, "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen."},
-        {"family": "column-tens", "params": {"digits": 2, "carries": [0, 1], "overflow": true}, "count": 4, "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen."},
+        {"family": "missing-factor", "params": {"digits": 2, "factorCount": 2, "tensFactors": 1}, "count": 12, "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla."},
+        {"family": "column-tens", "params": {"digits": 3, "carries": [0, 1, 2], "overflow": [false, true]}, "count": 12, "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten."},
+        {"family": "column-tens", "params": {"digits": 2, "carries": [0, 1], "overflow": true}, "count": 4, "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten."},
         {"template": "packages-tens", "count": 6}
       ]
     },
     {
       "id": "l27", "title": "Luvun koe", "lesson": 27, "pages": [108, 109], "minItems": 30,
       "items": [
-        {"family": "tens-hundreds", "params": {"zeros": [1, 2]}, "count": 4, "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi."},
-        {"family": "tens-hundreds", "params": {"zeros": 2, "split": true}, "count": 2, "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi."},
+        {"family": "tens-hundreds", "params": {"zeros": [1, 2]}, "count": 4},
+        {"family": "tens-hundreds", "params": {"zeros": 2, "split": true}, "count": 2},
         {"family": "multi-factor", "params": {"digits": [1, 2], "factorCount": 3}, "count": 6},
         {"family": "order-of-ops", "params": {"digits": 1, "factorCount": [2, 3]}, "count": 4},
         {"template": "minus-times-paren-small", "count": 3},
         {"template": "plus-times-paren", "count": 2},
-        {"family": "column", "params": {"digits": 3, "carries": 2, "overflow": true}, "count": 4, "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota."},
-        {"family": "column-tens", "params": {"digits": 3, "carries": [1, 2]}, "count": 3, "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen."},
+        {"family": "column", "params": {"digits": 3, "carries": 2, "overflow": true}, "count": 4},
+        {"family": "column-tens", "params": {"digits": 3, "carries": [1, 2]}, "count": 3, "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten."},
         {"template": "package-weight", "count": 2},
         {"template": "tens-packages", "count": 2}
       ]

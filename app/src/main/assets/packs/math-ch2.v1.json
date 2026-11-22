@@ -1335,7 +1335,7 @@
                 },
                 {
                     "id": "multiples-of-27zitcjeyc479-dbb9aa1f6705",
-                    "prompt": "Mihin kertotauluihin luku 8 kuuluu? Merkitse 1 jos kuuluu, muuten 0.",
+                    "prompt": "Mihin kertotauluihin luku 8 kuuluu? Merkitse 1, jos kuuluu, muuten 0.",
                     "hint": "Käytä kunkin kertotaulun kertoimia 1–10.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1438,7 +1438,7 @@
                 },
                 {
                     "id": "multiples-of-pyjqd3ddsb0k-dbb9aa1f6705",
-                    "prompt": "Mihin kertotauluihin luku 45 kuuluu? Merkitse 1 jos kuuluu, muuten 0.",
+                    "prompt": "Mihin kertotauluihin luku 45 kuuluu? Merkitse 1, jos kuuluu, muuten 0.",
                     "hint": "Käytä kunkin kertotaulun kertoimia 1–10.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1541,7 +1541,7 @@
                 },
                 {
                     "id": "multiples-of-2i3f15slhfxlp-dbb9aa1f6705",
-                    "prompt": "Mihin kertotauluihin luku 35 kuuluu? Merkitse 1 jos kuuluu, muuten 0.",
+                    "prompt": "Mihin kertotauluihin luku 35 kuuluu? Merkitse 1, jos kuuluu, muuten 0.",
                     "hint": "Käytä kunkin kertotaulun kertoimia 1–10.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1982,7 +1982,7 @@
                 {
                     "id": "word-e6ik5j0nocip-5e308ca2c70f",
                     "prompt": "Ostat 5 tarra-arkkia, joissa on 8 tarraa, ja 3 tarra-arkkia, joissa on 9 tarraa. Montako tarraa saat yhteensä?",
-                    "hint": "Laske kummankin arkkityypin tarrat kertolaskulla ja laske ne lopuksi yhteen.",
+                    "hint": "Laske molempien tarra-arkkien tarrat erikseen kertolaskulla ja laske tulot lopuksi yhteen.",
                     "explanation": "5 · 8 + 3 · 9 = 67",
                     "answer": {
                         "type": "numeric",
@@ -2007,7 +2007,7 @@
                 {
                     "id": "word-1zojzqroa1ukh-ecd4d38f9570",
                     "prompt": "Ostat 5 tarra-arkkia, joissa on 9 tarraa, ja 2 tarra-arkkia, joissa on 6 tarraa. Montako tarraa saat yhteensä?",
-                    "hint": "Laske kummankin arkkityypin tarrat kertolaskulla ja laske ne lopuksi yhteen.",
+                    "hint": "Laske molempien tarra-arkkien tarrat erikseen kertolaskulla ja laske tulot lopuksi yhteen.",
                     "explanation": "5 · 9 + 2 · 6 = 57",
                     "answer": {
                         "type": "numeric",
@@ -2679,7 +2679,7 @@
                 {
                     "id": "word-3dbgfbcd597ux-6c6d7fcb13d2",
                     "prompt": "Laatikossa on 6 mehupurkkia. Omenamehua tilataan 20 laatikkoa ja appelsiinimehua 30 laatikkoa. Montako mehupurkkia tilataan yhteensä?",
-                    "hint": "Laske omenamehupurkit ja appelsiinimehupurkit erikseen. Kumpaakin laatikkoa on monta!",
+                    "hint": "Laske omenamehupurkit ja appelsiinimehupurkit erikseen kertolaskulla ja laske tulot lopuksi yhteen.",
                     "explanation": "6 · 20 + 6 · 30 = 300",
                     "answer": {
                         "type": "numeric",
@@ -2703,7 +2703,7 @@
                 {
                     "id": "word-l93jdhlo7t05-9212efaafa7f",
                     "prompt": "Laatikossa on 9 mehupurkkia. Omenamehua tilataan 30 laatikkoa ja appelsiinimehua 50 laatikkoa. Montako mehupurkkia tilataan yhteensä?",
-                    "hint": "Laske omenamehupurkit ja appelsiinimehupurkit erikseen. Kumpaakin laatikkoa on monta!",
+                    "hint": "Laske omenamehupurkit ja appelsiinimehupurkit erikseen kertolaskulla ja laske tulot lopuksi yhteen.",
                     "explanation": "9 · 30 + 9 · 50 = 720",
                     "answer": {
                         "type": "numeric",
@@ -2727,7 +2727,7 @@
                 {
                     "id": "word-1tgxuwh7dw9w1-1cd62d69ac5a",
                     "prompt": "Laatikossa on 9 mehupurkkia. Omenamehua tilataan 40 laatikkoa ja appelsiinimehua 20 laatikkoa. Montako mehupurkkia tilataan yhteensä?",
-                    "hint": "Laske omenamehupurkit ja appelsiinimehupurkit erikseen. Kumpaakin laatikkoa on monta!",
+                    "hint": "Laske omenamehupurkit ja appelsiinimehupurkit erikseen kertolaskulla ja laske tulot lopuksi yhteen.",
                     "explanation": "9 · 40 + 9 · 20 = 540",
                     "answer": {
                         "type": "numeric",
@@ -2751,7 +2751,7 @@
                 {
                     "id": "word-2xz8iegtqn2i5-e93abc6da196",
                     "prompt": "Laatikossa on 9 mehupurkkia. Omenamehua tilataan 50 laatikkoa ja appelsiinimehua 50 laatikkoa. Montako mehupurkkia tilataan yhteensä?",
-                    "hint": "Laske omenamehupurkit ja appelsiinimehupurkit erikseen. Kumpaakin laatikkoa on monta!",
+                    "hint": "Laske omenamehupurkit ja appelsiinimehupurkit erikseen kertolaskulla ja laske tulot lopuksi yhteen.",
                     "explanation": "9 · 50 + 9 · 50 = 900",
                     "answer": {
                         "type": "numeric",
@@ -2773,8 +2773,8 @@
                     }
                 },
                 {
-                    "id": "word-1ca6fxifdqkeq-579878648210",
-                    "prompt": "Vaa'alla on 3 samanlaista palloa, ja vaaka näyttää 240 g. Vaakaan lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
+                    "id": "word-1ca6fxifdqkeq-d9a45be36137",
+                    "prompt": "Vaa'alla on 3 samanlaista palloa, ja vaaka näyttää 240 g. Vaa'alle lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
                     "hint": "Selvitä ensin, paljonko yksi pallo painaa. Montako palloa vaa'alla on lopuksi?",
                     "explanation": "240 : 3 · (3 + 1) = 320",
                     "answer": {
@@ -2789,15 +2789,15 @@
                                 "n": 3,
                                 "total": 240
                             },
-                            "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaakaan lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
+                            "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaa'alle lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
                             "expression": "{total} / {n} * ({n} + 1)"
                         },
                         "seed": 6355057671347638994
                     }
                 },
                 {
-                    "id": "word-268o7iwxa03hl-a9200366c933",
-                    "prompt": "Vaa'alla on 5 samanlaista palloa, ja vaaka näyttää 350 g. Vaakaan lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
+                    "id": "word-268o7iwxa03hl-45cc19f7246a",
+                    "prompt": "Vaa'alla on 5 samanlaista palloa, ja vaaka näyttää 350 g. Vaa'alle lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
                     "hint": "Selvitä ensin, paljonko yksi pallo painaa. Montako palloa vaa'alla on lopuksi?",
                     "explanation": "350 : 5 · (5 + 1) = 420",
                     "answer": {
@@ -2812,15 +2812,15 @@
                                 "n": 5,
                                 "total": 350
                             },
-                            "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaakaan lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
+                            "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaa'alle lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
                             "expression": "{total} / {n} * ({n} + 1)"
                         },
                         "seed": -8148543237538644055
                     }
                 },
                 {
-                    "id": "word-2ifukcpvm41ij-88ec54c96e6a",
-                    "prompt": "Vaa'alla on 4 samanlaista palloa, ja vaaka näyttää 240 g. Vaakaan lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
+                    "id": "word-2ifukcpvm41ij-fa1eda8d9236",
+                    "prompt": "Vaa'alla on 4 samanlaista palloa, ja vaaka näyttää 240 g. Vaa'alle lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
                     "hint": "Selvitä ensin, paljonko yksi pallo painaa. Montako palloa vaa'alla on lopuksi?",
                     "explanation": "240 : 4 · (4 + 1) = 300",
                     "answer": {
@@ -2835,15 +2835,15 @@
                                 "n": 4,
                                 "total": 240
                             },
-                            "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaakaan lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
+                            "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaa'alle lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
                             "expression": "{total} / {n} * ({n} + 1)"
                         },
                         "seed": -6542844133705243989
                     }
                 },
                 {
-                    "id": "word-22foqcss3bfmq-55b9a0a5ce9a",
-                    "prompt": "Vaa'alla on 3 samanlaista palloa, ja vaaka näyttää 150 g. Vaakaan lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
+                    "id": "word-22foqcss3bfmq-91b18528f57b",
+                    "prompt": "Vaa'alla on 3 samanlaista palloa, ja vaaka näyttää 150 g. Vaa'alle lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
                     "hint": "Selvitä ensin, paljonko yksi pallo painaa. Montako palloa vaa'alla on lopuksi?",
                     "explanation": "150 : 3 · (3 + 1) = 200",
                     "answer": {
@@ -2858,7 +2858,7 @@
                                 "n": 3,
                                 "total": 150
                             },
-                            "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaakaan lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
+                            "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaa'alle lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
                             "expression": "{total} / {n} * ({n} + 1)"
                         },
                         "seed": -8649383821944703262
@@ -3721,8 +3721,8 @@
                     }
                 },
                 {
-                    "id": "word-3qe5el81udbfi-313493d41e77",
-                    "prompt": "Vaa'alla on 4 samanlaista palloa, ja vaaka näyttää 160 g. Vaakaan lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
+                    "id": "word-3qe5el81udbfi-afb323966eed",
+                    "prompt": "Vaa'alla on 4 samanlaista palloa, ja vaaka näyttää 160 g. Vaa'alle lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
                     "hint": "Selvitä ensin, paljonko yksi pallo painaa. Montako palloa vaa'alla on lopuksi?",
                     "explanation": "160 : 4 · (4 + 2) = 240",
                     "answer": {
@@ -3737,15 +3737,15 @@
                                 "n": 4,
                                 "total": 160
                             },
-                            "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaakaan lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
+                            "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaa'alle lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
                             "expression": "{total} / {n} * ({n} + 2)"
                         },
                         "seed": -757700582189646562
                     }
                 },
                 {
-                    "id": "word-3mnksimd27zh2-fd1cfe774d17",
-                    "prompt": "Vaa'alla on 3 samanlaista palloa, ja vaaka näyttää 120 g. Vaakaan lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
+                    "id": "word-3mnksimd27zh2-bc1a1b077011",
+                    "prompt": "Vaa'alla on 3 samanlaista palloa, ja vaaka näyttää 120 g. Vaa'alle lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
                     "hint": "Selvitä ensin, paljonko yksi pallo painaa. Montako palloa vaa'alla on lopuksi?",
                     "explanation": "120 : 3 · (3 + 2) = 200",
                     "answer": {
@@ -3760,15 +3760,15 @@
                                 "n": 3,
                                 "total": 120
                             },
-                            "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaakaan lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
+                            "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaa'alle lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
                             "expression": "{total} / {n} * ({n} + 2)"
                         },
                         "seed": -1249719280648641194
                     }
                 },
                 {
-                    "id": "word-23gz4zu6uvi0t-d3f936df2bdd",
-                    "prompt": "Vaa'alla on 4 samanlaista palloa, ja vaaka näyttää 320 g. Vaakaan lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
+                    "id": "word-23gz4zu6uvi0t-a8dd3505789b",
+                    "prompt": "Vaa'alla on 4 samanlaista palloa, ja vaaka näyttää 320 g. Vaa'alle lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
                     "hint": "Selvitä ensin, paljonko yksi pallo painaa. Montako palloa vaa'alla on lopuksi?",
                     "explanation": "320 : 4 · (4 + 2) = 480",
                     "answer": {
@@ -3783,7 +3783,7 @@
                                 "n": 4,
                                 "total": 320
                             },
-                            "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaakaan lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
+                            "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaa'alle lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
                             "expression": "{total} / {n} * ({n} + 2)"
                         },
                         "seed": -8513049059111615747
@@ -3808,7 +3808,7 @@
                 {
                     "id": "column-1x9tv8mvega0p-cf8398e49d16",
                     "prompt": "Laske allekkain 110 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita kertominen ykkösistä.",
                     "explanation": "110 · 2 = 220",
                     "answer": {
                         "type": "column-multiplication",
@@ -3856,7 +3856,7 @@
                 {
                     "id": "column-15ynvhz1u594d-cf8398e49d16",
                     "prompt": "Laske allekkain 430 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita kertominen ykkösistä.",
                     "explanation": "430 · 2 = 860",
                     "answer": {
                         "type": "column-multiplication",
@@ -3904,7 +3904,7 @@
                 {
                     "id": "column-3req65w1vfu32-cf8398e49d16",
                     "prompt": "Laske allekkain 120 · 3.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita kertominen ykkösistä.",
                     "explanation": "120 · 3 = 360",
                     "answer": {
                         "type": "column-multiplication",
@@ -3952,7 +3952,7 @@
                 {
                     "id": "column-35u8bzzu0b4is-cf8398e49d16",
                     "prompt": "Laske allekkain 422 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita kertominen ykkösistä.",
                     "explanation": "422 · 2 = 844",
                     "answer": {
                         "type": "column-multiplication",
@@ -4000,7 +4000,7 @@
                 {
                     "id": "column-3ox0h68dkb1dt-25a1f73fd8e8",
                     "prompt": "Laske allekkain 307 · 3.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "307 · 3 = 921",
                     "answer": {
                         "type": "column-multiplication",
@@ -4056,7 +4056,7 @@
                 {
                     "id": "column-u9dww50xpvav-25a1f73fd8e8",
                     "prompt": "Laske allekkain 484 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "484 · 2 = 968",
                     "answer": {
                         "type": "column-multiplication",
@@ -4112,7 +4112,7 @@
                 {
                     "id": "column-1wi3yam4iv5se-25a1f73fd8e8",
                     "prompt": "Laske allekkain 192 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "192 · 2 = 384",
                     "answer": {
                         "type": "column-multiplication",
@@ -4168,7 +4168,7 @@
                 {
                     "id": "column-w40dhzfvks99-25a1f73fd8e8",
                     "prompt": "Laske allekkain 392 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "392 · 2 = 784",
                     "answer": {
                         "type": "column-multiplication",
@@ -4224,7 +4224,7 @@
                 {
                     "id": "column-2qp1ei1sw99up-25a1f73fd8e8",
                     "prompt": "Laske allekkain 182 · 4.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "182 · 4 = 728",
                     "answer": {
                         "type": "column-multiplication",
@@ -4280,7 +4280,7 @@
                 {
                     "id": "column-3852lbdj1mjw1-25a1f73fd8e8",
                     "prompt": "Laske allekkain 108 · 6.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "108 · 6 = 648",
                     "answer": {
                         "type": "column-multiplication",
@@ -4336,7 +4336,7 @@
                 {
                     "id": "column-qgvxh9fsgkqz-25a1f73fd8e8",
                     "prompt": "Laske allekkain 103 · 8.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "103 · 8 = 824",
                     "answer": {
                         "type": "column-multiplication",
@@ -4392,7 +4392,7 @@
                 {
                     "id": "column-2wt2b2apmhw52-25a1f73fd8e8",
                     "prompt": "Laske allekkain 480 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "480 · 2 = 960",
                     "answer": {
                         "type": "column-multiplication",
@@ -4448,7 +4448,7 @@
                 {
                     "id": "column-2lytvxl22pn9t-25a1f73fd8e8",
                     "prompt": "Laske allekkain 170 · 3.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "170 · 3 = 510",
                     "answer": {
                         "type": "column-multiplication",
@@ -4504,7 +4504,7 @@
                 {
                     "id": "column-2cut6zfxn12fn-25a1f73fd8e8",
                     "prompt": "Laske allekkain 108 · 9.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "108 · 9 = 972",
                     "answer": {
                         "type": "column-multiplication",
@@ -4560,7 +4560,7 @@
                 {
                     "id": "column-1475210xb2kke-25a1f73fd8e8",
                     "prompt": "Laske allekkain 450 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "450 · 2 = 900",
                     "answer": {
                         "type": "column-multiplication",
@@ -4616,7 +4616,7 @@
                 {
                     "id": "column-ujb2ffw1igxi-25a1f73fd8e8",
                     "prompt": "Laske allekkain 107 · 3.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "107 · 3 = 321",
                     "answer": {
                         "type": "column-multiplication",
@@ -4672,7 +4672,7 @@
                 {
                     "id": "column-3agqe79w7epxc-25a1f73fd8e8",
                     "prompt": "Laske allekkain 447 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "447 · 2 = 894",
                     "answer": {
                         "type": "column-multiplication",
@@ -4728,7 +4728,7 @@
                 {
                     "id": "column-2fw9bnfc5y6s4-25a1f73fd8e8",
                     "prompt": "Laske allekkain 326 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "326 · 2 = 652",
                     "answer": {
                         "type": "column-multiplication",
@@ -4784,7 +4784,7 @@
                 {
                     "id": "column-1x8nktwaawl91-31697bdc07b6",
                     "prompt": "Laske allekkain 343 · 3.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "343 · 3 = 1029",
                     "answer": {
                         "type": "column-multiplication",
@@ -4849,7 +4849,7 @@
                 {
                     "id": "column-qsfw5z8hrwnm-31697bdc07b6",
                     "prompt": "Laske allekkain 591 · 6.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "591 · 6 = 3546",
                     "answer": {
                         "type": "column-multiplication",
@@ -4914,7 +4914,7 @@
                 {
                     "id": "column-r87dajnoafr3-31697bdc07b6",
                     "prompt": "Laske allekkain 362 · 4.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "362 · 4 = 1448",
                     "answer": {
                         "type": "column-multiplication",
@@ -4979,7 +4979,7 @@
                 {
                     "id": "column-2ep22a27w7bjx-31697bdc07b6",
                     "prompt": "Laske allekkain 363 · 3.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "363 · 3 = 1089",
                     "answer": {
                         "type": "column-multiplication",
@@ -5044,7 +5044,7 @@
                 {
                     "id": "column-q2uoap01hzgq-51cec6bfc6e0",
                     "prompt": "Laske allekkain 14 · 3.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "14 · 3 = 42",
                     "answer": {
                         "type": "column-multiplication",
@@ -5092,7 +5092,7 @@
                 {
                     "id": "column-1pu2as5cjblc4-51cec6bfc6e0",
                     "prompt": "Laske allekkain 16 · 5.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "16 · 5 = 80",
                     "answer": {
                         "type": "column-multiplication",
@@ -5140,7 +5140,7 @@
                 {
                     "id": "column-zsh8dmfotvl6-51cec6bfc6e0",
                     "prompt": "Laske allekkain 12 · 6.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "12 · 6 = 72",
                     "answer": {
                         "type": "column-multiplication",
@@ -5188,7 +5188,7 @@
                 {
                     "id": "column-3giv2txq4yo5c-51cec6bfc6e0",
                     "prompt": "Laske allekkain 16 · 3.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "16 · 3 = 48",
                     "answer": {
                         "type": "column-multiplication",
@@ -5236,7 +5236,7 @@
                 {
                     "id": "word-3w4rtvewjuvkh-ebb8d774fdc0",
                     "prompt": "Kirjahylly maksaa 118 euroa. Paljonko 3 samanlaista kirjahyllyä maksaa yhteensä?",
-                    "hint": "Laske allekkain: aloita ykkösistä ja merkitse muistinumero.",
+                    "hint": "Laske allekkain: aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "3 · 118 = 354",
                     "answer": {
                         "type": "numeric",
@@ -5259,7 +5259,7 @@
                 {
                     "id": "word-2epr6dgxt6u70-a9ab76d1fba0",
                     "prompt": "Kirjahylly maksaa 207 euroa. Paljonko 4 samanlaista kirjahyllyä maksaa yhteensä?",
-                    "hint": "Laske allekkain: aloita ykkösistä ja merkitse muistinumero.",
+                    "hint": "Laske allekkain: aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "4 · 207 = 828",
                     "answer": {
                         "type": "numeric",
@@ -5282,7 +5282,7 @@
                 {
                     "id": "word-1c67mszmf2svn-082156e1774b",
                     "prompt": "Kirjahylly maksaa 236 euroa. Paljonko 4 samanlaista kirjahyllyä maksaa yhteensä?",
-                    "hint": "Laske allekkain: aloita ykkösistä ja merkitse muistinumero.",
+                    "hint": "Laske allekkain: aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "4 · 236 = 944",
                     "answer": {
                         "type": "numeric",
@@ -5305,7 +5305,7 @@
                 {
                     "id": "word-3jrjg5abbg21q-a7f59068f9d5",
                     "prompt": "Kirjahylly maksaa 141 euroa. Paljonko 2 samanlaista kirjahyllyä maksaa yhteensä?",
-                    "hint": "Laske allekkain: aloita ykkösistä ja merkitse muistinumero.",
+                    "hint": "Laske allekkain: aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "2 · 141 = 282",
                     "answer": {
                         "type": "numeric",
@@ -5328,7 +5328,7 @@
                 {
                     "id": "word-29592rws79w88-0984b10263f6",
                     "prompt": "Kirjahylly maksaa 204 euroa. Paljonko 4 samanlaista kirjahyllyä maksaa yhteensä?",
-                    "hint": "Laske allekkain: aloita ykkösistä ja merkitse muistinumero.",
+                    "hint": "Laske allekkain: aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "4 · 204 = 816",
                     "answer": {
                         "type": "numeric",
@@ -5349,8 +5349,8 @@
                     }
                 },
                 {
-                    "id": "word-20sx7g0bdvgk2-e292f718564a",
-                    "prompt": "Polkupyörä maksaa 145 euroa ja kypärä 37 euroa. Paljonko maksavat 2 kypärää ja yksi polkupyörä yhteensä?",
+                    "id": "word-20sx7g0bdvgk2-fc4f099654ef",
+                    "prompt": "Polkupyörä maksaa 145 euroa ja kypärä 37 euroa. Paljonko 2 kypärää ja yksi polkupyörä maksavat yhteensä?",
                     "hint": "Kerro ensin kypärien hinta. Lisää sitten polkupyörän hinta.",
                     "explanation": "2 · 37 + 145 = 219",
                     "answer": {
@@ -5366,15 +5366,15 @@
                                 "small": 37,
                                 "n": 2
                             },
-                            "text": "Polkupyörä maksaa {big} euroa ja kypärä {small} euroa. Paljonko maksavat {n} kypärää ja yksi polkupyörä yhteensä?",
+                            "text": "Polkupyörä maksaa {big} euroa ja kypärä {small} euroa. Paljonko {n} kypärää ja yksi polkupyörä maksavat yhteensä?",
                             "expression": "{n} * {small} + {big}"
                         },
                         "seed": -8864236479890088302
                     }
                 },
                 {
-                    "id": "word-6sqnyhhl86lh-5fb7703c9e63",
-                    "prompt": "Polkupyörä maksaa 175 euroa ja kypärä 69 euroa. Paljonko maksavat 3 kypärää ja yksi polkupyörä yhteensä?",
+                    "id": "word-6sqnyhhl86lh-a21280d92834",
+                    "prompt": "Polkupyörä maksaa 175 euroa ja kypärä 69 euroa. Paljonko 3 kypärää ja yksi polkupyörä maksavat yhteensä?",
                     "hint": "Kerro ensin kypärien hinta. Lisää sitten polkupyörän hinta.",
                     "explanation": "3 · 69 + 175 = 382",
                     "answer": {
@@ -5390,15 +5390,15 @@
                                 "small": 69,
                                 "n": 3
                             },
-                            "text": "Polkupyörä maksaa {big} euroa ja kypärä {small} euroa. Paljonko maksavat {n} kypärää ja yksi polkupyörä yhteensä?",
+                            "text": "Polkupyörä maksaa {big} euroa ja kypärä {small} euroa. Paljonko {n} kypärää ja yksi polkupyörä maksavat yhteensä?",
                             "expression": "{n} * {small} + {big}"
                         },
                         "seed": 894810806227074149
                     }
                 },
                 {
-                    "id": "word-2a6f63slbye88-15babb2715d7",
-                    "prompt": "Polkupyörä maksaa 205 euroa ja kypärä 77 euroa. Paljonko maksavat 3 kypärää ja yksi polkupyörä yhteensä?",
+                    "id": "word-2a6f63slbye88-25b3e0cdb3d8",
+                    "prompt": "Polkupyörä maksaa 205 euroa ja kypärä 77 euroa. Paljonko 3 kypärää ja yksi polkupyörä maksavat yhteensä?",
                     "hint": "Kerro ensin kypärien hinta. Lisää sitten polkupyörän hinta.",
                     "explanation": "3 · 77 + 205 = 436",
                     "answer": {
@@ -5414,15 +5414,15 @@
                                 "small": 77,
                                 "n": 3
                             },
-                            "text": "Polkupyörä maksaa {big} euroa ja kypärä {small} euroa. Paljonko maksavat {n} kypärää ja yksi polkupyörä yhteensä?",
+                            "text": "Polkupyörä maksaa {big} euroa ja kypärä {small} euroa. Paljonko {n} kypärää ja yksi polkupyörä maksavat yhteensä?",
                             "expression": "{n} * {small} + {big}"
                         },
                         "seed": -7630286784661529720
                     }
                 },
                 {
-                    "id": "word-3ceavxuvdypgp-86089babb525",
-                    "prompt": "Polkupyörä maksaa 260 euroa ja kypärä 55 euroa. Paljonko maksavat 3 kypärää ja yksi polkupyörä yhteensä?",
+                    "id": "word-3ceavxuvdypgp-5a9fa7fec3e1",
+                    "prompt": "Polkupyörä maksaa 260 euroa ja kypärä 55 euroa. Paljonko 3 kypärää ja yksi polkupyörä maksavat yhteensä?",
                     "hint": "Kerro ensin kypärien hinta. Lisää sitten polkupyörän hinta.",
                     "explanation": "3 · 55 + 260 = 425",
                     "answer": {
@@ -5438,7 +5438,7 @@
                                 "small": 55,
                                 "n": 3
                             },
-                            "text": "Polkupyörä maksaa {big} euroa ja kypärä {small} euroa. Paljonko maksavat {n} kypärää ja yksi polkupyörä yhteensä?",
+                            "text": "Polkupyörä maksaa {big} euroa ja kypärä {small} euroa. Paljonko {n} kypärää ja yksi polkupyörä maksavat yhteensä?",
                             "expression": "{n} * {small} + {big}"
                         },
                         "seed": -2599847687284007319
@@ -5447,7 +5447,7 @@
                 {
                     "id": "l20-steps-3jhy7fqijmzh7",
                     "prompt": "Laske vaiheittain: 8 · (18 - 13)",
-                    "hint": "Laske ensin sulkeiden sisällä. Kerro vasta sitten.",
+                    "hint": "Laske ensin sulkeissa oleva lasku. Kerro vasta sitten.",
                     "explanation": "8 · (18 - 13): välitulokset 5, 40. Vastaus 40.",
                     "answer": {
                         "type": "steps",
@@ -5462,7 +5462,7 @@
                 {
                     "id": "l20-steps-1n1gzo9a8ef9z",
                     "prompt": "Laske vaiheittain: 2 · (18 - 11)",
-                    "hint": "Laske ensin sulkeiden sisällä. Kerro vasta sitten.",
+                    "hint": "Laske ensin sulkeissa oleva lasku. Kerro vasta sitten.",
                     "explanation": "2 · (18 - 11): välitulokset 7, 14. Vastaus 14.",
                     "answer": {
                         "type": "steps",
@@ -5477,7 +5477,7 @@
                 {
                     "id": "l20-steps-1o4tmomz4ktgs",
                     "prompt": "Laske vaiheittain: 6 · (14 - 7)",
-                    "hint": "Laske ensin sulkeiden sisällä. Kerro vasta sitten.",
+                    "hint": "Laske ensin sulkeissa oleva lasku. Kerro vasta sitten.",
                     "explanation": "6 · (14 - 7): välitulokset 7, 42. Vastaus 42.",
                     "answer": {
                         "type": "steps",
@@ -5492,7 +5492,7 @@
                 {
                     "id": "l20-steps-393qrjdg3zi6q",
                     "prompt": "Laske vaiheittain: 7 · (10 - 6)",
-                    "hint": "Laske ensin sulkeiden sisällä. Kerro vasta sitten.",
+                    "hint": "Laske ensin sulkeissa oleva lasku. Kerro vasta sitten.",
                     "explanation": "7 · (10 - 6): välitulokset 4, 28. Vastaus 28.",
                     "answer": {
                         "type": "steps",
@@ -5507,7 +5507,7 @@
                 {
                     "id": "l20-steps-3fw6hr9kdpx53",
                     "prompt": "Laske vaiheittain: 9 · (10 - 5)",
-                    "hint": "Laske ensin sulkeiden sisällä. Kerro vasta sitten.",
+                    "hint": "Laske ensin sulkeissa oleva lasku. Kerro vasta sitten.",
                     "explanation": "9 · (10 - 5): välitulokset 5, 45. Vastaus 45.",
                     "answer": {
                         "type": "steps",
@@ -5522,7 +5522,7 @@
                 {
                     "id": "l20-steps-33dodizhtr9h9",
                     "prompt": "Laske vaiheittain: (19 - 16) · 8",
-                    "hint": "Laske ensin sulkeiden sisällä. Kerro vasta sitten.",
+                    "hint": "Laske ensin sulkeissa oleva lasku. Kerro vasta sitten.",
                     "explanation": "(19 - 16) · 8: välitulokset 3, 24. Vastaus 24.",
                     "answer": {
                         "type": "steps",
@@ -5537,7 +5537,7 @@
                 {
                     "id": "l20-steps-3cob9c38pfg79",
                     "prompt": "Laske vaiheittain: (24 - 16) · 4",
-                    "hint": "Laske ensin sulkeiden sisällä. Kerro vasta sitten.",
+                    "hint": "Laske ensin sulkeissa oleva lasku. Kerro vasta sitten.",
                     "explanation": "(24 - 16) · 4: välitulokset 8, 32. Vastaus 32.",
                     "answer": {
                         "type": "steps",
@@ -5552,7 +5552,7 @@
                 {
                     "id": "l20-steps-3f1usrv4qnx26",
                     "prompt": "Laske vaiheittain: (14 - 5) · 4",
-                    "hint": "Laske ensin sulkeiden sisällä. Kerro vasta sitten.",
+                    "hint": "Laske ensin sulkeissa oleva lasku. Kerro vasta sitten.",
                     "explanation": "(14 - 5) · 4: välitulokset 9, 36. Vastaus 36.",
                     "answer": {
                         "type": "steps",
@@ -5567,7 +5567,7 @@
                 {
                     "id": "l20-steps-1limsfcvol6kq",
                     "prompt": "Laske vaiheittain: (21 - 19) · 6",
-                    "hint": "Laske ensin sulkeiden sisällä. Kerro vasta sitten.",
+                    "hint": "Laske ensin sulkeissa oleva lasku. Kerro vasta sitten.",
                     "explanation": "(21 - 19) · 6: välitulokset 2, 12. Vastaus 12.",
                     "answer": {
                         "type": "steps",
@@ -5581,8 +5581,8 @@
                 },
                 {
                     "id": "letter-code-1clijz2hy5pd1-44136fa355b3",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 20=K, 32=I, 18=S, 24=A",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 20=K, 32=I, 18=S, 24=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -5651,8 +5651,8 @@
                 },
                 {
                     "id": "letter-code-7dqvfun2q48g-44136fa355b3",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 4=K, 45=I, 28=S, 10=A",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 4=K, 45=I, 28=S, 10=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -5738,7 +5738,7 @@
                 {
                     "id": "column-g349kt4afg4d-b884c45532db",
                     "prompt": "Laske allekkain 277 · 2.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "277 · 2 = 554",
                     "answer": {
                         "type": "column-multiplication",
@@ -5802,7 +5802,7 @@
                 {
                     "id": "column-23pqo1s1tkq2r-b884c45532db",
                     "prompt": "Laske allekkain 358 · 2.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "358 · 2 = 716",
                     "answer": {
                         "type": "column-multiplication",
@@ -5866,7 +5866,7 @@
                 {
                     "id": "column-2vsyixhri2wdj-b884c45532db",
                     "prompt": "Laske allekkain 127 · 6.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "127 · 6 = 762",
                     "answer": {
                         "type": "column-multiplication",
@@ -5930,7 +5930,7 @@
                 {
                     "id": "column-2t5sfub2z7mia-b884c45532db",
                     "prompt": "Laske allekkain 266 · 3.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "266 · 3 = 798",
                     "answer": {
                         "type": "column-multiplication",
@@ -5994,7 +5994,7 @@
                 {
                     "id": "column-2y11vjrt0lhkn-b884c45532db",
                     "prompt": "Laske allekkain 145 · 4.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "145 · 4 = 580",
                     "answer": {
                         "type": "column-multiplication",
@@ -6058,7 +6058,7 @@
                 {
                     "id": "column-1q48ff5ukazu2-b884c45532db",
                     "prompt": "Laske allekkain 477 · 2.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "477 · 2 = 954",
                     "answer": {
                         "type": "column-multiplication",
@@ -6122,7 +6122,7 @@
                 {
                     "id": "column-3mxojccbdyhju-b884c45532db",
                     "prompt": "Laske allekkain 173 · 5.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "173 · 5 = 865",
                     "answer": {
                         "type": "column-multiplication",
@@ -6186,7 +6186,7 @@
                 {
                     "id": "column-1jl60zw5wmbam-b884c45532db",
                     "prompt": "Laske allekkain 156 · 2.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "156 · 2 = 312",
                     "answer": {
                         "type": "column-multiplication",
@@ -6250,7 +6250,7 @@
                 {
                     "id": "column-1lmc9ym5dde4t-b884c45532db",
                     "prompt": "Laske allekkain 387 · 2.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "387 · 2 = 774",
                     "answer": {
                         "type": "column-multiplication",
@@ -6314,7 +6314,7 @@
                 {
                     "id": "column-1bc6wvg3m8hgn-b884c45532db",
                     "prompt": "Laske allekkain 179 · 3.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "179 · 3 = 537",
                     "answer": {
                         "type": "column-multiplication",
@@ -6378,7 +6378,7 @@
                 {
                     "id": "column-39iteoyu0251l-296c2a29b3dd",
                     "prompt": "Laske allekkain 187 · 6.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "187 · 6 = 1122",
                     "answer": {
                         "type": "column-multiplication",
@@ -6451,7 +6451,7 @@
                 {
                     "id": "column-ab8nsdw37hep-296c2a29b3dd",
                     "prompt": "Laske allekkain 632 · 5.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "632 · 5 = 3160",
                     "answer": {
                         "type": "column-multiplication",
@@ -6524,7 +6524,7 @@
                 {
                     "id": "column-2forggrwjhef0-296c2a29b3dd",
                     "prompt": "Laske allekkain 363 · 4.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "363 · 4 = 1452",
                     "answer": {
                         "type": "column-multiplication",
@@ -6597,7 +6597,7 @@
                 {
                     "id": "column-2vmkyc3f169qx-296c2a29b3dd",
                     "prompt": "Laske allekkain 277 · 7.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "277 · 7 = 1939",
                     "answer": {
                         "type": "column-multiplication",
@@ -6670,7 +6670,7 @@
                 {
                     "id": "column-u1y3u2a2cro4-296c2a29b3dd",
                     "prompt": "Laske allekkain 587 · 8.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "587 · 8 = 4696",
                     "answer": {
                         "type": "column-multiplication",
@@ -6743,7 +6743,7 @@
                 {
                     "id": "column-2mb3jtgfv5w00-296c2a29b3dd",
                     "prompt": "Laske allekkain 556 · 2.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "556 · 2 = 1112",
                     "answer": {
                         "type": "column-multiplication",
@@ -6816,7 +6816,7 @@
                 {
                     "id": "column-sep2rghyvag3-296c2a29b3dd",
                     "prompt": "Laske allekkain 793 · 6.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "793 · 6 = 4758",
                     "answer": {
                         "type": "column-multiplication",
@@ -6889,7 +6889,7 @@
                 {
                     "id": "column-8txm93dtldbk-296c2a29b3dd",
                     "prompt": "Laske allekkain 569 · 3.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "569 · 3 = 1707",
                     "answer": {
                         "type": "column-multiplication",
@@ -6962,7 +6962,7 @@
                 {
                     "id": "column-1kbt478pfg2ji-296c2a29b3dd",
                     "prompt": "Laske allekkain 464 · 3.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "464 · 3 = 1392",
                     "answer": {
                         "type": "column-multiplication",
@@ -7035,7 +7035,7 @@
                 {
                     "id": "column-61hdh4od4iig-296c2a29b3dd",
                     "prompt": "Laske allekkain 624 · 7.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "624 · 7 = 4368",
                     "answer": {
                         "type": "column-multiplication",
@@ -7108,7 +7108,7 @@
                 {
                     "id": "column-blcg1825c950-296c2a29b3dd",
                     "prompt": "Laske allekkain 363 · 8.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "363 · 8 = 2904",
                     "answer": {
                         "type": "column-multiplication",
@@ -7181,7 +7181,7 @@
                 {
                     "id": "column-37dqc9v385om7-296c2a29b3dd",
                     "prompt": "Laske allekkain 358 · 3.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "358 · 3 = 1074",
                     "answer": {
                         "type": "column-multiplication",
@@ -7254,7 +7254,7 @@
                 {
                     "id": "column-3a9nvodifi3ju-296c2a29b3dd",
                     "prompt": "Laske allekkain 133 · 9.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "133 · 9 = 1197",
                     "answer": {
                         "type": "column-multiplication",
@@ -7327,7 +7327,7 @@
                 {
                     "id": "column-425xng8lt3rn-296c2a29b3dd",
                     "prompt": "Laske allekkain 795 · 9.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "795 · 9 = 7155",
                     "answer": {
                         "type": "column-multiplication",
@@ -7400,7 +7400,7 @@
                 {
                     "id": "column-1owtqsyoty52v-296c2a29b3dd",
                     "prompt": "Laske allekkain 978 · 7.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "978 · 7 = 6846",
                     "answer": {
                         "type": "column-multiplication",
@@ -7473,7 +7473,7 @@
                 {
                     "id": "column-36r8bcaf7nzdh-296c2a29b3dd",
                     "prompt": "Laske allekkain 394 · 4.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "394 · 4 = 1576",
                     "answer": {
                         "type": "column-multiplication",
@@ -7546,7 +7546,7 @@
                 {
                     "id": "column-11yo0qncxcqwp-31697bdc07b6",
                     "prompt": "Laske allekkain 303 · 9.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "303 · 9 = 2727",
                     "answer": {
                         "type": "column-multiplication",
@@ -7611,7 +7611,7 @@
                 {
                     "id": "column-3rylb9z3otwlg-31697bdc07b6",
                     "prompt": "Laske allekkain 616 · 2.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "616 · 2 = 1232",
                     "answer": {
                         "type": "column-multiplication",
@@ -7676,7 +7676,7 @@
                 {
                     "id": "column-2qin6uq62hkup-31697bdc07b6",
                     "prompt": "Laske allekkain 626 · 2.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "626 · 2 = 1252",
                     "answer": {
                         "type": "column-multiplication",
@@ -7741,7 +7741,7 @@
                 {
                     "id": "column-26eot7w1n7lc4-31697bdc07b6",
                     "prompt": "Laske allekkain 307 · 5.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "307 · 5 = 1535",
                     "answer": {
                         "type": "column-multiplication",
@@ -7806,7 +7806,7 @@
                 {
                     "id": "column-fb5rpt613xeu-bbcc6e8f6c0c",
                     "prompt": "Laske allekkain 95 · 2.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "95 · 2 = 190",
                     "answer": {
                         "type": "column-multiplication",
@@ -7863,7 +7863,7 @@
                 {
                     "id": "column-2lx7zwtu9th1n-bbcc6e8f6c0c",
                     "prompt": "Laske allekkain 72 · 5.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "72 · 5 = 360",
                     "answer": {
                         "type": "column-multiplication",
@@ -7920,7 +7920,7 @@
                 {
                     "id": "column-3v87k5hnwl90v-bbcc6e8f6c0c",
                     "prompt": "Laske allekkain 64 · 4.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "64 · 4 = 256",
                     "answer": {
                         "type": "column-multiplication",
@@ -7977,7 +7977,7 @@
                 {
                     "id": "column-3mikoalay8n78-bbcc6e8f6c0c",
                     "prompt": "Laske allekkain 78 · 3.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "78 · 3 = 234",
                     "answer": {
                         "type": "column-multiplication",
@@ -8034,7 +8034,7 @@
                 {
                     "id": "word-99yzi9vks2zv-c0265124f798",
                     "prompt": "Leipäpaketti painaa 355 grammaa. Paljonko 7 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin ja lisää muistinumero vasta kertomisen jälkeen.",
+                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "7 · 355 = 2485",
                     "answer": {
                         "type": "numeric",
@@ -8057,7 +8057,7 @@
                 {
                     "id": "word-2vstyx22efr2j-2f2b9aef78f3",
                     "prompt": "Leipäpaketti painaa 245 grammaa. Paljonko 5 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin ja lisää muistinumero vasta kertomisen jälkeen.",
+                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "5 · 245 = 1225",
                     "answer": {
                         "type": "numeric",
@@ -8080,7 +8080,7 @@
                 {
                     "id": "word-2xjdhkjfbvqlr-44e9c3635c59",
                     "prompt": "Leipäpaketti painaa 170 grammaa. Paljonko 5 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin ja lisää muistinumero vasta kertomisen jälkeen.",
+                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "5 · 170 = 850",
                     "answer": {
                         "type": "numeric",
@@ -8103,7 +8103,7 @@
                 {
                     "id": "word-3vd4g5rnvhus6-eb67920425ff",
                     "prompt": "Leipäpaketti painaa 360 grammaa. Paljonko 7 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin ja lisää muistinumero vasta kertomisen jälkeen.",
+                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "7 · 360 = 2520",
                     "answer": {
                         "type": "numeric",
@@ -8126,7 +8126,7 @@
                 {
                     "id": "word-3kehaeghhcu30-3e924d1e6149",
                     "prompt": "Leipäpaketti painaa 225 grammaa. Paljonko 8 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin ja lisää muistinumero vasta kertomisen jälkeen.",
+                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "8 · 225 = 1800",
                     "answer": {
                         "type": "numeric",
@@ -8149,7 +8149,7 @@
                 {
                     "id": "word-2j1oh4emvrbyb-a07e182997f7",
                     "prompt": "Leipäpaketti painaa 330 grammaa. Paljonko 4 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin ja lisää muistinumero vasta kertomisen jälkeen.",
+                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "4 · 330 = 1320",
                     "answer": {
                         "type": "numeric",
@@ -8170,8 +8170,8 @@
                     }
                 },
                 {
-                    "id": "word-3e8o2q1a4ipnk-e9825a4c0f48",
-                    "prompt": "Keksipaketti painaa 160 grammaa ja hillopurkki 355 grammaa. Paljonko painavat 3 keksipakettia ja yksi hillopurkki yhteensä?",
+                    "id": "word-3e8o2q1a4ipnk-e9f12c44cf7b",
+                    "prompt": "Keksipaketti painaa 160 grammaa ja hillopurkki 355 grammaa. Paljonko 3 keksipakettia ja yksi hillopurkki painavat yhteensä?",
                     "hint": "Kerro ensin keksipakettien paino. Lisää sitten hillopurkin paino.",
                     "explanation": "3 · 160 + 355 = 835",
                     "answer": {
@@ -8187,15 +8187,15 @@
                                 "b": 355,
                                 "n": 3
                             },
-                            "text": "Keksipaketti painaa {a} grammaa ja hillopurkki {b} grammaa. Paljonko painavat {n} keksipakettia ja yksi hillopurkki yhteensä?",
+                            "text": "Keksipaketti painaa {a} grammaa ja hillopurkki {b} grammaa. Paljonko {n} keksipakettia ja yksi hillopurkki painavat yhteensä?",
                             "expression": "{n} * {a} + {b}"
                         },
                         "seed": -2357201815995298208
                     }
                 },
                 {
-                    "id": "word-34jgdfgjc0lo5-d1dc49d5c415",
-                    "prompt": "Keksipaketti painaa 185 grammaa ja hillopurkki 460 grammaa. Paljonko painavat 3 keksipakettia ja yksi hillopurkki yhteensä?",
+                    "id": "word-34jgdfgjc0lo5-6682c2e4426b",
+                    "prompt": "Keksipaketti painaa 185 grammaa ja hillopurkki 460 grammaa. Paljonko 3 keksipakettia ja yksi hillopurkki painavat yhteensä?",
                     "hint": "Kerro ensin keksipakettien paino. Lisää sitten hillopurkin paino.",
                     "explanation": "3 · 185 + 460 = 1015",
                     "answer": {
@@ -8211,15 +8211,15 @@
                                 "b": 460,
                                 "n": 3
                             },
-                            "text": "Keksipaketti painaa {a} grammaa ja hillopurkki {b} grammaa. Paljonko painavat {n} keksipakettia ja yksi hillopurkki yhteensä?",
+                            "text": "Keksipaketti painaa {a} grammaa ja hillopurkki {b} grammaa. Paljonko {n} keksipakettia ja yksi hillopurkki painavat yhteensä?",
                             "expression": "{n} * {a} + {b}"
                         },
                         "seed": -3633983387818924619
                     }
                 },
                 {
-                    "id": "word-2ltjjjhpsd6rr-79d566e2c7da",
-                    "prompt": "Keksipaketti painaa 380 grammaa ja hillopurkki 245 grammaa. Paljonko painavat 2 keksipakettia ja yksi hillopurkki yhteensä?",
+                    "id": "word-2ltjjjhpsd6rr-96460dada354",
+                    "prompt": "Keksipaketti painaa 380 grammaa ja hillopurkki 245 grammaa. Paljonko 2 keksipakettia ja yksi hillopurkki painavat yhteensä?",
                     "hint": "Kerro ensin keksipakettien paino. Lisää sitten hillopurkin paino.",
                     "explanation": "2 · 380 + 245 = 1005",
                     "answer": {
@@ -8235,15 +8235,15 @@
                                 "b": 245,
                                 "n": 2
                             },
-                            "text": "Keksipaketti painaa {a} grammaa ja hillopurkki {b} grammaa. Paljonko painavat {n} keksipakettia ja yksi hillopurkki yhteensä?",
+                            "text": "Keksipaketti painaa {a} grammaa ja hillopurkki {b} grammaa. Paljonko {n} keksipakettia ja yksi hillopurkki painavat yhteensä?",
                             "expression": "{n} * {a} + {b}"
                         },
                         "seed": -6097912253868223609
                     }
                 },
                 {
-                    "id": "word-20hlw0776w2lk-c4e2bcd8a765",
-                    "prompt": "Keksipaketti painaa 350 grammaa ja hillopurkki 285 grammaa. Paljonko painavat 2 keksipakettia ja yksi hillopurkki yhteensä?",
+                    "id": "word-20hlw0776w2lk-e98d2b6f7207",
+                    "prompt": "Keksipaketti painaa 350 grammaa ja hillopurkki 285 grammaa. Paljonko 2 keksipakettia ja yksi hillopurkki painavat yhteensä?",
                     "hint": "Kerro ensin keksipakettien paino. Lisää sitten hillopurkin paino.",
                     "explanation": "2 · 350 + 285 = 985",
                     "answer": {
@@ -8259,7 +8259,7 @@
                                 "b": 285,
                                 "n": 2
                             },
-                            "text": "Keksipaketti painaa {a} grammaa ja hillopurkki {b} grammaa. Paljonko painavat {n} keksipakettia ja yksi hillopurkki yhteensä?",
+                            "text": "Keksipaketti painaa {a} grammaa ja hillopurkki {b} grammaa. Paljonko {n} keksipakettia ja yksi hillopurkki painavat yhteensä?",
                             "expression": "{n} * {a} + {b}"
                         },
                         "seed": -8905603653305858264
@@ -8397,7 +8397,7 @@
                 {
                     "id": "order-of-ops-2bbtpahgxdvkn-6466db0d7b4d",
                     "prompt": "Laske vaiheittain 2 + 2 · (6 + 6).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "2 + 2 · (6 + 6): välitulokset 12, 24, 26. Vastaus 26.",
                     "answer": {
                         "type": "steps",
@@ -8421,7 +8421,7 @@
                 {
                     "id": "order-of-ops-w7d5b7jjf7qv-6466db0d7b4d",
                     "prompt": "Laske vaiheittain 7 + 8 · (3 + 9).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "7 + 8 · (3 + 9): välitulokset 12, 96, 103. Vastaus 103.",
                     "answer": {
                         "type": "steps",
@@ -8445,7 +8445,7 @@
                 {
                     "id": "order-of-ops-1a5aygvi1fo3o-6466db0d7b4d",
                     "prompt": "Laske vaiheittain 2 + 4 · (3 + 8).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "2 + 4 · (3 + 8): välitulokset 11, 44, 46. Vastaus 46.",
                     "answer": {
                         "type": "steps",
@@ -8469,7 +8469,7 @@
                 {
                     "id": "order-of-ops-2yvmr3zemsfjj-6466db0d7b4d",
                     "prompt": "Laske vaiheittain 7 + 8 · (9 + 7).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "7 + 8 · (9 + 7): välitulokset 16, 128, 135. Vastaus 135.",
                     "answer": {
                         "type": "steps",
@@ -8493,7 +8493,7 @@
                 {
                     "id": "order-of-ops-1lpbscmzjeidy-d31229b01d9d",
                     "prompt": "Laske vaiheittain 2 + 11 · 4 · (2 + 2).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "2 + 11 · 4 · (2 + 2): välitulokset 4, 44, 176, 178. Vastaus 178.",
                     "answer": {
                         "type": "steps",
@@ -8518,7 +8518,7 @@
                 {
                     "id": "order-of-ops-33lkzgjvgpk3r-d31229b01d9d",
                     "prompt": "Laske vaiheittain 9 + 5 · 5 · (17 + 6).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "9 + 5 · 5 · (17 + 6): välitulokset 23, 25, 575, 584. Vastaus 584.",
                     "answer": {
                         "type": "steps",
@@ -8543,7 +8543,7 @@
                 {
                     "id": "order-of-ops-2iezpkbjw142v-d31229b01d9d",
                     "prompt": "Laske vaiheittain 4 + 9 · 15 · (17 + 9).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "4 + 9 · 15 · (17 + 9): välitulokset 26, 135, 3510, 3514. Vastaus 3514.",
                     "answer": {
                         "type": "steps",
@@ -8568,7 +8568,7 @@
                 {
                     "id": "order-of-ops-emu462zjnvv7-d31229b01d9d",
                     "prompt": "Laske vaiheittain 5 + 4 · 7 · (11 + 6).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "5 + 4 · 7 · (11 + 6): välitulokset 17, 28, 476, 481. Vastaus 481.",
                     "answer": {
                         "type": "steps",
@@ -8951,7 +8951,7 @@
                 {
                     "id": "column-3huwobbg5lo1i-31697bdc07b6",
                     "prompt": "Laske allekkain 204 · 5.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "204 · 5 = 1020",
                     "answer": {
                         "type": "column-multiplication",
@@ -9016,7 +9016,7 @@
                 {
                     "id": "column-3g32rqbotrrkd-296c2a29b3dd",
                     "prompt": "Laske allekkain 276 · 7.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "276 · 7 = 1932",
                     "answer": {
                         "type": "column-multiplication",
@@ -9089,7 +9089,7 @@
                 {
                     "id": "column-2oaw2f89cxio4-31697bdc07b6",
                     "prompt": "Laske allekkain 212 · 5.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "212 · 5 = 1060",
                     "answer": {
                         "type": "column-multiplication",
@@ -9154,7 +9154,7 @@
                 {
                     "id": "column-165qerh9bee6l-296c2a29b3dd",
                     "prompt": "Laske allekkain 745 · 8.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "745 · 8 = 5960",
                     "answer": {
                         "type": "column-multiplication",
@@ -9227,7 +9227,7 @@
                 {
                     "id": "column-3i4z41jz3f65d-31697bdc07b6",
                     "prompt": "Laske allekkain 631 · 9.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "631 · 9 = 5679",
                     "answer": {
                         "type": "column-multiplication",
@@ -9292,7 +9292,7 @@
                 {
                     "id": "column-1jme320oa8h2z-296c2a29b3dd",
                     "prompt": "Laske allekkain 629 · 7.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "629 · 7 = 4403",
                     "answer": {
                         "type": "column-multiplication",
@@ -9379,7 +9379,7 @@
                 {
                     "id": "missing-factor-2qs0slyfz317o-eb724dad7995",
                     "prompt": "Mikä luku puuttuu? 5 · ☐ = 250",
-                    "hint": "Jätä nollat hetkeksi pois ja mieti kertotaulua.",
+                    "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 50: 5 · 50 = 250",
                     "answer": {
                         "type": "missing-factor",
@@ -9403,7 +9403,7 @@
                 {
                     "id": "missing-factor-s4gk983m79oo-eb724dad7995",
                     "prompt": "Mikä luku puuttuu? ☐ · 2 = 120",
-                    "hint": "Jätä nollat hetkeksi pois ja mieti kertotaulua.",
+                    "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 60: 60 · 2 = 120",
                     "answer": {
                         "type": "missing-factor",
@@ -9427,7 +9427,7 @@
                 {
                     "id": "missing-factor-3uo3ywuzi0gpe-eb724dad7995",
                     "prompt": "Mikä luku puuttuu? 70 · ☐ = 280",
-                    "hint": "Jätä nollat hetkeksi pois ja mieti kertotaulua.",
+                    "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 4: 70 · 4 = 280",
                     "answer": {
                         "type": "missing-factor",
@@ -9451,7 +9451,7 @@
                 {
                     "id": "missing-factor-9s4upe2uq3jg-eb724dad7995",
                     "prompt": "Mikä luku puuttuu? 30 · ☐ = 240",
-                    "hint": "Jätä nollat hetkeksi pois ja mieti kertotaulua.",
+                    "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 8: 30 · 8 = 240",
                     "answer": {
                         "type": "missing-factor",
@@ -9475,7 +9475,7 @@
                 {
                     "id": "missing-factor-jc9ylsd0sltl-eb724dad7995",
                     "prompt": "Mikä luku puuttuu? ☐ · 2 = 40",
-                    "hint": "Jätä nollat hetkeksi pois ja mieti kertotaulua.",
+                    "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 20: 20 · 2 = 40",
                     "answer": {
                         "type": "missing-factor",
@@ -9499,7 +9499,7 @@
                 {
                     "id": "missing-factor-38q0eogybag1b-eb724dad7995",
                     "prompt": "Mikä luku puuttuu? 9 · ☐ = 810",
-                    "hint": "Jätä nollat hetkeksi pois ja mieti kertotaulua.",
+                    "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 90: 9 · 90 = 810",
                     "answer": {
                         "type": "missing-factor",
@@ -9523,7 +9523,7 @@
                 {
                     "id": "missing-factor-1ypj7v23py86p-eb724dad7995",
                     "prompt": "Mikä luku puuttuu? ☐ · 6 = 420",
-                    "hint": "Jätä nollat hetkeksi pois ja mieti kertotaulua.",
+                    "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 70: 70 · 6 = 420",
                     "answer": {
                         "type": "missing-factor",
@@ -9547,7 +9547,7 @@
                 {
                     "id": "missing-factor-56v59jffkr0t-eb724dad7995",
                     "prompt": "Mikä luku puuttuu? ☐ · 10 = 20",
-                    "hint": "Jätä nollat hetkeksi pois ja mieti kertotaulua.",
+                    "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 2: 2 · 10 = 20",
                     "answer": {
                         "type": "missing-factor",
@@ -9571,7 +9571,7 @@
                 {
                     "id": "missing-factor-12de8xbas1urs-eb724dad7995",
                     "prompt": "Mikä luku puuttuu? 20 · ☐ = 180",
-                    "hint": "Jätä nollat hetkeksi pois ja mieti kertotaulua.",
+                    "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 9: 20 · 9 = 180",
                     "answer": {
                         "type": "missing-factor",
@@ -9595,7 +9595,7 @@
                 {
                     "id": "missing-factor-5htiszveyi6e-eb724dad7995",
                     "prompt": "Mikä luku puuttuu? ☐ · 7 = 140",
-                    "hint": "Jätä nollat hetkeksi pois ja mieti kertotaulua.",
+                    "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 20: 20 · 7 = 140",
                     "answer": {
                         "type": "missing-factor",
@@ -9619,7 +9619,7 @@
                 {
                     "id": "missing-factor-1m8q31maok3r2-eb724dad7995",
                     "prompt": "Mikä luku puuttuu? ☐ · 4 = 240",
-                    "hint": "Jätä nollat hetkeksi pois ja mieti kertotaulua.",
+                    "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 60: 60 · 4 = 240",
                     "answer": {
                         "type": "missing-factor",
@@ -9643,7 +9643,7 @@
                 {
                     "id": "missing-factor-2dzk6ym6hlm3u-eb724dad7995",
                     "prompt": "Mikä luku puuttuu? ☐ · 60 = 240",
-                    "hint": "Jätä nollat hetkeksi pois ja mieti kertotaulua.",
+                    "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 4: 4 · 60 = 240",
                     "answer": {
                         "type": "missing-factor",
@@ -9667,7 +9667,7 @@
                 {
                     "id": "column-tens-226ucd9o853tr-3b1d8fd3c301",
                     "prompt": "Laske allekkain 404 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "404 · 20 = 8080",
                     "answer": {
                         "type": "column-multiplication",
@@ -9676,38 +9676,6 @@
                             20
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 8,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 8,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -9756,7 +9724,7 @@
                 {
                     "id": "column-tens-37wdbkdf3lsqb-31697bdc07b6",
                     "prompt": "Laske allekkain 961 · 90.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "961 · 90 = 86490",
                     "answer": {
                         "type": "column-multiplication",
@@ -9765,54 +9733,6 @@
                             90
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 9,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 4,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 5,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.4",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 4,
-                                "expected": 8,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -9836,6 +9756,14 @@
                                 "column": 2,
                                 "expected": 4,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.3",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 5,
+                                "required": false
                             },
                             {
                                 "id": "r3",
@@ -9869,7 +9797,7 @@
                 {
                     "id": "column-tens-9otiso76ctj6-dcf6c37cca1f",
                     "prompt": "Laske allekkain 356 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "356 · 20 = 7120",
                     "answer": {
                         "type": "column-multiplication",
@@ -9878,54 +9806,6 @@
                             20
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 2,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 1,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 7,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -9943,12 +9823,28 @@
                                 "required": true
                             },
                             {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
                                 "id": "r2",
                                 "kind": "result",
                                 "row": 0,
                                 "column": 2,
                                 "expected": 1,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.3",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 1,
+                                "required": false
                             },
                             {
                                 "id": "r3",
@@ -9974,7 +9870,7 @@
                 {
                     "id": "column-tens-pjeb27snvecx-f95a682c8fb7",
                     "prompt": "Laske allekkain 921 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "921 · 20 = 18420",
                     "answer": {
                         "type": "column-multiplication",
@@ -9983,46 +9879,6 @@
                             20
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 2,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 4,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 8,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.4",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 4,
-                                "expected": 1,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -10079,7 +9935,7 @@
                 {
                     "id": "column-tens-2kq1590m9apo1-cc60e70ab113",
                     "prompt": "Laske allekkain 127 · 30.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "127 · 30 = 3810",
                     "answer": {
                         "type": "column-multiplication",
@@ -10088,46 +9944,6 @@
                             30
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 1,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 2,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 8,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 3,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -10143,6 +9959,14 @@
                                 "column": 1,
                                 "expected": 1,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 2,
+                                "required": false
                             },
                             {
                                 "id": "r2",
@@ -10176,7 +10000,7 @@
                 {
                     "id": "column-tens-1id263i6lq70u-296c2a29b3dd",
                     "prompt": "Laske allekkain 546 · 60.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "546 · 60 = 32760",
                     "answer": {
                         "type": "column-multiplication",
@@ -10185,62 +10009,6 @@
                             60
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 3,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 7,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 2,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 2,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.4",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 4,
-                                "expected": 3,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -10258,12 +10026,28 @@
                                 "required": true
                             },
                             {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 3,
+                                "required": false
+                            },
+                            {
                                 "id": "r2",
                                 "kind": "result",
                                 "row": 0,
                                 "column": 2,
                                 "expected": 7,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.3",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 2,
+                                "required": false
                             },
                             {
                                 "id": "r3",
@@ -10297,7 +10081,7 @@
                 {
                     "id": "column-tens-k1xrv4vlmqb4-3b1d8fd3c301",
                     "prompt": "Laske allekkain 303 · 30.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "303 · 30 = 9090",
                     "answer": {
                         "type": "column-multiplication",
@@ -10306,38 +10090,6 @@
                             30
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 9,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 9,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -10386,7 +10138,7 @@
                 {
                     "id": "column-tens-337c3e0b9pg7b-31697bdc07b6",
                     "prompt": "Laske allekkain 893 · 30.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "893 · 30 = 26790",
                     "answer": {
                         "type": "column-multiplication",
@@ -10395,54 +10147,6 @@
                             30
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 9,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 7,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 2,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.4",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 4,
-                                "expected": 2,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -10466,6 +10170,14 @@
                                 "column": 2,
                                 "expected": 7,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.3",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 2,
+                                "required": false
                             },
                             {
                                 "id": "r3",
@@ -10499,7 +10211,7 @@
                 {
                     "id": "column-tens-2xmnpq7awbpz3-dcf6c37cca1f",
                     "prompt": "Laske allekkain 139 · 60.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "139 · 60 = 8340",
                     "answer": {
                         "type": "column-multiplication",
@@ -10508,54 +10220,6 @@
                             60
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 4,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 5,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 3,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 2,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 8,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -10573,12 +10237,28 @@
                                 "required": true
                             },
                             {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 5,
+                                "required": false
+                            },
+                            {
                                 "id": "r2",
                                 "kind": "result",
                                 "row": 0,
                                 "column": 2,
                                 "expected": 3,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.3",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 2,
+                                "required": false
                             },
                             {
                                 "id": "r3",
@@ -10604,7 +10284,7 @@
                 {
                     "id": "column-tens-rjyn6aa1ss3y-f95a682c8fb7",
                     "prompt": "Laske allekkain 723 · 30.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "723 · 30 = 21690",
                     "answer": {
                         "type": "column-multiplication",
@@ -10613,46 +10293,6 @@
                             30
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 9,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 1,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.4",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 4,
-                                "expected": 2,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -10709,7 +10349,7 @@
                 {
                     "id": "column-tens-11h435i5q4jsk-cc60e70ab113",
                     "prompt": "Laske allekkain 473 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "473 · 20 = 9460",
                     "answer": {
                         "type": "column-multiplication",
@@ -10718,46 +10358,6 @@
                             20
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 4,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 9,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -10781,6 +10381,14 @@
                                 "column": 2,
                                 "expected": 4,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.3",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 1,
+                                "required": false
                             },
                             {
                                 "id": "r3",
@@ -10806,7 +10414,7 @@
                 {
                     "id": "column-tens-11b5ieljbhwoo-296c2a29b3dd",
                     "prompt": "Laske allekkain 924 · 80.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "924 · 80 = 73920",
                     "answer": {
                         "type": "column-multiplication",
@@ -10815,62 +10423,6 @@
                             80
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 2,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 3,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 9,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 3,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.4",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 4,
-                                "expected": 7,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -10888,12 +10440,28 @@
                                 "required": true
                             },
                             {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 3,
+                                "required": false
+                            },
+                            {
                                 "id": "r2",
                                 "kind": "result",
                                 "row": 0,
                                 "column": 2,
                                 "expected": 9,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.3",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 1,
+                                "required": false
                             },
                             {
                                 "id": "r3",
@@ -10927,7 +10495,7 @@
                 {
                     "id": "column-tens-30o7k63mpmru8-f8c63e30f874",
                     "prompt": "Laske allekkain 60 · 70.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "60 · 70 = 4200",
                     "answer": {
                         "type": "column-multiplication",
@@ -10936,38 +10504,6 @@
                             70
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 2,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 4,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -11016,7 +10552,7 @@
                 {
                     "id": "column-tens-oduk1i35g956-bbcc6e8f6c0c",
                     "prompt": "Laske allekkain 89 · 90.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "89 · 90 = 8010",
                     "answer": {
                         "type": "column-multiplication",
@@ -11025,46 +10561,6 @@
                             90
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 1,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 8,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 8,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -11080,6 +10576,14 @@
                                 "column": 1,
                                 "expected": 1,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 8,
+                                "required": false
                             },
                             {
                                 "id": "r2",
@@ -11113,7 +10617,7 @@
                 {
                     "id": "column-tens-lnwnq4q1y192-f8c63e30f874",
                     "prompt": "Laske allekkain 20 · 70.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "20 · 70 = 1400",
                     "answer": {
                         "type": "column-multiplication",
@@ -11122,38 +10626,6 @@
                             70
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 4,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 1,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -11202,7 +10674,7 @@
                 {
                     "id": "column-tens-3cydjcie27a1i-bbcc6e8f6c0c",
                     "prompt": "Laske allekkain 74 · 70.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "74 · 70 = 5180",
                     "answer": {
                         "type": "column-multiplication",
@@ -11211,46 +10683,6 @@
                             70
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 8,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 2,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 1,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 5,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -11266,6 +10698,14 @@
                                 "column": 1,
                                 "expected": 8,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 2,
+                                "required": false
                             },
                             {
                                 "id": "r2",
@@ -11451,7 +10891,7 @@
                 {
                     "id": "tens-hundreds-106ytmfjv1w2l-6665c128cbf4",
                     "prompt": "Laske 9 · 80.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
                     "explanation": "9 · 80 = 720",
                     "answer": {
                         "type": "numeric",
@@ -11487,7 +10927,7 @@
                 {
                     "id": "tens-hundreds-nyzvc0mapsd9-6665c128cbf4",
                     "prompt": "Laske 9 · 30.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
                     "explanation": "9 · 30 = 270",
                     "answer": {
                         "type": "numeric",
@@ -11675,7 +11115,7 @@
                 {
                     "id": "order-of-ops-13fqgao751c-6466db0d7b4d",
                     "prompt": "Laske vaiheittain 1 + 3 · (2 + 7).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "1 + 3 · (2 + 7): välitulokset 9, 27, 28. Vastaus 28.",
                     "answer": {
                         "type": "steps",
@@ -11699,7 +11139,7 @@
                 {
                     "id": "order-of-ops-a5yxg54989w7-4ef9c8fb75c8",
                     "prompt": "Laske vaiheittain 5 + 9 · 7 · (7 + 1).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "5 + 9 · 7 · (7 + 1): välitulokset 8, 63, 504, 509. Vastaus 509.",
                     "answer": {
                         "type": "steps",
@@ -11724,7 +11164,7 @@
                 {
                     "id": "order-of-ops-31ezs362j74p1-6466db0d7b4d",
                     "prompt": "Laske vaiheittain 1 + 2 · (7 + 7).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "1 + 2 · (7 + 7): välitulokset 14, 28, 29. Vastaus 29.",
                     "answer": {
                         "type": "steps",
@@ -11748,7 +11188,7 @@
                 {
                     "id": "order-of-ops-21vb0u1azh20m-4ef9c8fb75c8",
                     "prompt": "Laske vaiheittain 5 + 3 · 9 · (9 + 3).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "5 + 3 · 9 · (9 + 3): välitulokset 12, 27, 324, 329. Vastaus 329.",
                     "answer": {
                         "type": "steps",
@@ -11853,7 +11293,7 @@
                 {
                     "id": "column-3iu20pzm63egm-296c2a29b3dd",
                     "prompt": "Laske allekkain 334 · 9.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "334 · 9 = 3006",
                     "answer": {
                         "type": "column-multiplication",
@@ -11926,7 +11366,7 @@
                 {
                     "id": "column-2qjupxuuu99fj-296c2a29b3dd",
                     "prompt": "Laske allekkain 279 · 7.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "279 · 7 = 1953",
                     "answer": {
                         "type": "column-multiplication",
@@ -11999,7 +11439,7 @@
                 {
                     "id": "column-1rfj7egfryqna-296c2a29b3dd",
                     "prompt": "Laske allekkain 842 · 7.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "842 · 7 = 5894",
                     "answer": {
                         "type": "column-multiplication",
@@ -12072,7 +11512,7 @@
                 {
                     "id": "column-kdxz8esx2drl-296c2a29b3dd",
                     "prompt": "Laske allekkain 546 · 5.",
-                    "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "546 · 5 = 2730",
                     "answer": {
                         "type": "column-multiplication",
@@ -12145,7 +11585,7 @@
                 {
                     "id": "column-tens-u1ddnrs9dwrx-25a1f73fd8e8",
                     "prompt": "Laske allekkain 248 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "248 · 20 = 4960",
                     "answer": {
                         "type": "column-multiplication",
@@ -12154,46 +11594,6 @@
                             20
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 9,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 4,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -12209,6 +11609,14 @@
                                 "column": 1,
                                 "expected": 6,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
                             },
                             {
                                 "id": "r2",
@@ -12241,7 +11649,7 @@
                 {
                     "id": "column-tens-2xcetx96s1lcn-b884c45532db",
                     "prompt": "Laske allekkain 189 · 50.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "189 · 50 = 9450",
                     "answer": {
                         "type": "column-multiplication",
@@ -12250,54 +11658,6 @@
                             50
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 5,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 4,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 4,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 4,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 9,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -12315,12 +11675,28 @@
                                 "required": true
                             },
                             {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 4,
+                                "required": false
+                            },
+                            {
                                 "id": "r2",
                                 "kind": "result",
                                 "row": 0,
                                 "column": 2,
                                 "expected": 4,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.3",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 4,
+                                "required": false
                             },
                             {
                                 "id": "r3",
@@ -12345,7 +11721,7 @@
                 {
                     "id": "column-tens-198cw0kzcjsl2-25a1f73fd8e8",
                     "prompt": "Laske allekkain 152 · 40.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "152 · 40 = 6080",
                     "answer": {
                         "type": "column-multiplication",
@@ -12354,46 +11730,6 @@
                             40
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 8,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 2,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 6,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -12419,6 +11755,14 @@
                                 "required": true
                             },
                             {
+                                "id": "c0.3",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 2,
+                                "required": false
+                            },
+                            {
                                 "id": "r3",
                                 "kind": "result",
                                 "row": 0,
@@ -12441,7 +11785,7 @@
                 {
                     "id": "word-8kwjjk1aoojh-411e04482491",
                     "prompt": "Leipäpaketti painaa 255 grammaa. Paljonko 7 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin ja lisää muistinumero vasta kertomisen jälkeen.",
+                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "7 · 255 = 1785",
                     "answer": {
                         "type": "numeric",
@@ -12464,7 +11808,7 @@
                 {
                     "id": "word-1r77v16c5msdf-0bcbeb1d6dad",
                     "prompt": "Leipäpaketti painaa 335 grammaa. Paljonko 7 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin ja lisää muistinumero vasta kertomisen jälkeen.",
+                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "7 · 335 = 2345",
                     "answer": {
                         "type": "numeric",

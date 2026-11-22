@@ -870,7 +870,7 @@
                 },
                 {
                     "id": "multiples-of-s2-44136fa355b3",
-                    "prompt": "Mihin kertotauluihin luku 20 kuuluu? Merkitse 1 jos kuuluu, muuten 0.",
+                    "prompt": "Mihin kertotauluihin luku 20 kuuluu? Merkitse 1, jos kuuluu, muuten 0.",
                     "hint": "Käytä kunkin kertotaulun kertoimia 1–10.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -971,7 +971,7 @@
                 },
                 {
                     "id": "multiples-of-s3-44136fa355b3",
-                    "prompt": "Mihin kertotauluihin luku 12 kuuluu? Merkitse 1 jos kuuluu, muuten 0.",
+                    "prompt": "Mihin kertotauluihin luku 12 kuuluu? Merkitse 1, jos kuuluu, muuten 0.",
                     "hint": "Käytä kunkin kertotaulun kertoimia 1–10.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1072,7 +1072,7 @@
                 },
                 {
                     "id": "multiples-of-s4-44136fa355b3",
-                    "prompt": "Mihin kertotauluihin luku 35 kuuluu? Merkitse 1 jos kuuluu, muuten 0.",
+                    "prompt": "Mihin kertotauluihin luku 35 kuuluu? Merkitse 1, jos kuuluu, muuten 0.",
                     "hint": "Käytä kunkin kertotaulun kertoimia 1–10.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1409,7 +1409,7 @@
                 {
                     "id": "tens-hundreds-sb-44136fa355b3",
                     "prompt": "Laske 7 · 70.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1425,7 +1425,7 @@
                 {
                     "id": "tens-hundreds-sc-44136fa355b3",
                     "prompt": "Laske 7 · 20.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1441,7 +1441,7 @@
                 {
                     "id": "tens-hundreds-sd-44136fa355b3",
                     "prompt": "Laske 7 · 40.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1457,7 +1457,7 @@
                 {
                     "id": "tens-hundreds-se-44136fa355b3",
                     "prompt": "Laske 7 · 50.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1473,7 +1473,7 @@
                 {
                     "id": "tens-hundreds-sf-44136fa355b3",
                     "prompt": "Laske 7 · 70.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1489,7 +1489,7 @@
                 {
                     "id": "tens-hundreds-sg-44136fa355b3",
                     "prompt": "Laske 7 · 40.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1505,7 +1505,7 @@
                 {
                     "id": "tens-hundreds-sh-1ba109d68c31",
                     "prompt": "Laske 7 · 600.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1523,7 +1523,7 @@
                 {
                     "id": "tens-hundreds-si-1ba109d68c31",
                     "prompt": "Laske 7 · 800.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1541,7 +1541,7 @@
                 {
                     "id": "tens-hundreds-sj-1ba109d68c31",
                     "prompt": "Laske 7 · 200.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1559,7 +1559,7 @@
                 {
                     "id": "tens-hundreds-sk-1ba109d68c31",
                     "prompt": "Laske 7 · 500.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1577,7 +1577,7 @@
                 {
                     "id": "tens-hundreds-sl-1ba109d68c31",
                     "prompt": "Laske 7 · 700.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1595,7 +1595,7 @@
                 {
                     "id": "tens-hundreds-sm-877d8b69c852",
                     "prompt": "Laske 70 · 80.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1614,7 +1614,7 @@
                 {
                     "id": "tens-hundreds-sn-877d8b69c852",
                     "prompt": "Laske 70 · 30.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1633,7 +1633,7 @@
                 {
                     "id": "tens-hundreds-so-877d8b69c852",
                     "prompt": "Laske 70 · 50.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1652,7 +1652,7 @@
                 {
                     "id": "tens-hundreds-sp-877d8b69c852",
                     "prompt": "Laske 70 · 70.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1671,7 +1671,7 @@
                 {
                     "id": "tens-hundreds-sq-877d8b69c852",
                     "prompt": "Laske 70 · 90.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -2272,7 +2272,7 @@
                 {
                     "id": "column-tb-87d2dd629f44",
                     "prompt": "Laske allekkain 30 · 3.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita kertominen ykkösistä.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2312,7 +2312,7 @@
                 {
                     "id": "column-tc-87d2dd629f44",
                     "prompt": "Laske allekkain 10 · 6.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita kertominen ykkösistä.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2352,7 +2352,7 @@
                 {
                     "id": "column-td-87d2dd629f44",
                     "prompt": "Laske allekkain 11 · 8.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita kertominen ykkösistä.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2392,7 +2392,7 @@
                 {
                     "id": "column-te-87d2dd629f44",
                     "prompt": "Laske allekkain 24 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita kertominen ykkösistä.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2432,7 +2432,7 @@
                 {
                     "id": "column-tf-cf8398e49d16",
                     "prompt": "Laske allekkain 221 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita kertominen ykkösistä.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2480,7 +2480,7 @@
                 {
                     "id": "column-tg-cf8398e49d16",
                     "prompt": "Laske allekkain 111 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita kertominen ykkösistä.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2528,7 +2528,7 @@
                 {
                     "id": "column-th-cf8398e49d16",
                     "prompt": "Laske allekkain 410 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita kertominen ykkösistä.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2576,7 +2576,7 @@
                 {
                     "id": "column-ti-cf8398e49d16",
                     "prompt": "Laske allekkain 311 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita kertominen ykkösistä.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2624,7 +2624,7 @@
                 {
                     "id": "column-tj-51cec6bfc6e0",
                     "prompt": "Laske allekkain 13 · 5.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2672,7 +2672,7 @@
                 {
                     "id": "column-tk-51cec6bfc6e0",
                     "prompt": "Laske allekkain 13 · 5.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2720,7 +2720,7 @@
                 {
                     "id": "column-tl-51cec6bfc6e0",
                     "prompt": "Laske allekkain 15 · 5.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2768,7 +2768,7 @@
                 {
                     "id": "column-tm-51cec6bfc6e0",
                     "prompt": "Laske allekkain 26 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2816,7 +2816,7 @@
                 {
                     "id": "column-tn-25a1f73fd8e8",
                     "prompt": "Laske allekkain 262 · 3.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2872,7 +2872,7 @@
                 {
                     "id": "column-to-25a1f73fd8e8",
                     "prompt": "Laske allekkain 248 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2928,7 +2928,7 @@
                 {
                     "id": "column-tp-25a1f73fd8e8",
                     "prompt": "Laske allekkain 104 · 4.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -2984,7 +2984,7 @@
                 {
                     "id": "column-tq-25a1f73fd8e8",
                     "prompt": "Laske allekkain 362 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -3195,7 +3195,7 @@
                 {
                     "id": "column-tt-b884c45532db",
                     "prompt": "Laske allekkain 278 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -3259,7 +3259,7 @@
                 {
                     "id": "column-tu-b884c45532db",
                     "prompt": "Laske allekkain 155 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -3323,7 +3323,7 @@
                 {
                     "id": "column-tv-b884c45532db",
                     "prompt": "Laske allekkain 279 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -3387,7 +3387,7 @@
                 {
                     "id": "column-tw-b884c45532db",
                     "prompt": "Laske allekkain 153 · 6.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -3451,7 +3451,7 @@
                 {
                     "id": "column-tx-b884c45532db",
                     "prompt": "Laske allekkain 276 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -3515,7 +3515,7 @@
                 {
                     "id": "column-ty-b884c45532db",
                     "prompt": "Laske allekkain 154 · 4.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -3579,7 +3579,7 @@
                 {
                     "id": "column-tz-31697bdc07b6",
                     "prompt": "Laske allekkain 363 · 3.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -3644,7 +3644,7 @@
                 {
                     "id": "column-u0-31697bdc07b6",
                     "prompt": "Laske allekkain 906 · 4.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -3709,7 +3709,7 @@
                 {
                     "id": "column-u1-31697bdc07b6",
                     "prompt": "Laske allekkain 854 · 2.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -3774,7 +3774,7 @@
                 {
                     "id": "column-u2-31697bdc07b6",
                     "prompt": "Laske allekkain 992 · 3.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -3839,7 +3839,7 @@
                 {
                     "id": "column-u3-31697bdc07b6",
                     "prompt": "Laske allekkain 941 · 6.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -3904,7 +3904,7 @@
                 {
                     "id": "column-u4-bbcc6e8f6c0c",
                     "prompt": "Laske allekkain 97 · 8.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -3961,7 +3961,7 @@
                 {
                     "id": "column-u5-bbcc6e8f6c0c",
                     "prompt": "Laske allekkain 49 · 4.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -4018,7 +4018,7 @@
                 {
                     "id": "column-u6-bbcc6e8f6c0c",
                     "prompt": "Laske allekkain 33 · 6.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -4075,7 +4075,7 @@
                 {
                     "id": "column-u7-bbcc6e8f6c0c",
                     "prompt": "Laske allekkain 66 · 5.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -4132,7 +4132,7 @@
                 {
                     "id": "column-u8-bbcc6e8f6c0c",
                     "prompt": "Laske allekkain 48 · 9.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -4344,7 +4344,7 @@
                 {
                     "id": "order-of-ops-ub-44136fa355b3",
                     "prompt": "Laske vaiheittain 1 + 5 · (6 + 2).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "steps",
@@ -4365,7 +4365,7 @@
                 {
                     "id": "order-of-ops-uc-44136fa355b3",
                     "prompt": "Laske vaiheittain 4 + 5 · (5 + 7).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "steps",
@@ -4386,7 +4386,7 @@
                 {
                     "id": "order-of-ops-ud-44136fa355b3",
                     "prompt": "Laske vaiheittain 5 + 3 · (6 + 3).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "steps",
@@ -4407,7 +4407,7 @@
                 {
                     "id": "order-of-ops-ue-44136fa355b3",
                     "prompt": "Laske vaiheittain 3 + 8 · (2 + 6).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "steps",
@@ -4428,7 +4428,7 @@
                 {
                     "id": "order-of-ops-uf-44136fa355b3",
                     "prompt": "Laske vaiheittain 4 + 6 · (3 + 2).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "steps",
@@ -4449,7 +4449,7 @@
                 {
                     "id": "order-of-ops-ug-44136fa355b3",
                     "prompt": "Laske vaiheittain 6 + 6 · (2 + 7).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "steps",
@@ -4470,7 +4470,7 @@
                 {
                     "id": "order-of-ops-uh-44136fa355b3",
                     "prompt": "Laske vaiheittain 7 + 5 · (3 + 3).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "steps",
@@ -4491,7 +4491,7 @@
                 {
                     "id": "order-of-ops-ui-44136fa355b3",
                     "prompt": "Laske vaiheittain 5 + 2 · (7 + 6).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "steps",
@@ -4795,7 +4795,7 @@
                 {
                     "id": "column-tens-ut-51cec6bfc6e0",
                     "prompt": "Laske allekkain 25 · 30.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -4851,7 +4851,7 @@
                 {
                     "id": "column-tens-uu-51cec6bfc6e0",
                     "prompt": "Laske allekkain 13 · 40.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -4907,7 +4907,7 @@
                 {
                     "id": "column-tens-uv-51cec6bfc6e0",
                     "prompt": "Laske allekkain 15 · 50.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -4963,7 +4963,7 @@
                 {
                     "id": "column-tens-uw-51cec6bfc6e0",
                     "prompt": "Laske allekkain 15 · 40.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -5019,7 +5019,7 @@
                 {
                     "id": "column-tens-ux-51cec6bfc6e0",
                     "prompt": "Laske allekkain 18 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -5075,7 +5075,7 @@
                 {
                     "id": "column-tens-uy-51cec6bfc6e0",
                     "prompt": "Laske allekkain 37 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -5131,7 +5131,7 @@
                 {
                     "id": "column-tens-uz-51cec6bfc6e0",
                     "prompt": "Laske allekkain 13 · 40.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -5187,7 +5187,7 @@
                 {
                     "id": "column-tens-v0-51cec6bfc6e0",
                     "prompt": "Laske allekkain 13 · 40.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -5243,7 +5243,7 @@
                 {
                     "id": "column-tens-v1-25a1f73fd8e8",
                     "prompt": "Laske allekkain 145 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -5307,7 +5307,7 @@
                 {
                     "id": "column-tens-v2-25a1f73fd8e8",
                     "prompt": "Laske allekkain 112 · 80.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -5371,7 +5371,7 @@
                 {
                     "id": "column-tens-v3-25a1f73fd8e8",
                     "prompt": "Laske allekkain 213 · 40.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -5435,7 +5435,7 @@
                 {
                     "id": "column-tens-v4-25a1f73fd8e8",
                     "prompt": "Laske allekkain 106 · 30.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -5499,7 +5499,7 @@
                 {
                     "id": "column-tens-v5-25a1f73fd8e8",
                     "prompt": "Laske allekkain 184 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -5563,7 +5563,7 @@
                 {
                     "id": "column-tens-v6-25a1f73fd8e8",
                     "prompt": "Laske allekkain 136 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -5627,7 +5627,7 @@
                 {
                     "id": "column-tens-v7-25a1f73fd8e8",
                     "prompt": "Laske allekkain 262 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -5691,7 +5691,7 @@
                 {
                     "id": "column-tens-v8-25a1f73fd8e8",
                     "prompt": "Laske allekkain 247 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -6050,7 +6050,7 @@
                 {
                     "id": "tens-hundreds-vd-44136fa355b3",
                     "prompt": "Laske 7 · 60.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -6066,7 +6066,7 @@
                 {
                     "id": "tens-hundreds-ve-44136fa355b3",
                     "prompt": "Laske 7 · 80.",
-                    "hint": "Kerro luvut.",
+                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -6114,7 +6114,7 @@
                 {
                     "id": "column-vh-b884c45532db",
                     "prompt": "Laske allekkain 189 · 5.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -6178,7 +6178,7 @@
                 {
                     "id": "column-vi-b884c45532db",
                     "prompt": "Laske allekkain 127 · 5.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -6242,7 +6242,7 @@
                 {
                     "id": "column-vj-b884c45532db",
                     "prompt": "Laske allekkain 193 · 4.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -6306,7 +6306,7 @@
                 {
                     "id": "column-tens-vk-44136fa355b3",
                     "prompt": "Laske allekkain 317 · 30.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -6367,7 +6367,7 @@
                 {
                     "id": "column-tens-vl-44136fa355b3",
                     "prompt": "Laske allekkain 116 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -6428,7 +6428,7 @@
                 {
                     "id": "order-of-ops-vm-44136fa355b3",
                     "prompt": "Laske vaiheittain 1 + 5 · (2 + 5).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "steps",
@@ -6449,7 +6449,7 @@
                 {
                     "id": "order-of-ops-vn-44136fa355b3",
                     "prompt": "Laske vaiheittain 1 + 3 · (3 + 1).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "steps",

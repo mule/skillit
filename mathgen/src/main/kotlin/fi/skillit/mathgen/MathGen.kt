@@ -103,6 +103,7 @@ object MathGen {
                 factors = if (split) listOf(draw(2, 9) * 10, draw(2, 9) * 10)
                     else listOf(draw(2, 9), draw(2, 9) * scale)
                 prompt = "Laske ${factors.joinToString(" · ")}."
+                hint = tensHundredsHint(zeros, split)
                 answer = numeric(factors.joinToString(" * "))
             }
             "multi-factor" -> {
@@ -141,8 +142,7 @@ object MathGen {
                 answer = AnswerSpec.ColumnMultiplication.layout(a, multiplier)
                 expression = "$a * $multiplier"
                 prompt = "Laske allekkain $a · $multiplier."
-                hint = if (ref.family == "column-tens") "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot."
-                    else "Aloita ykkösistä ja merkitse muistinumerot."
+                hint = columnHint(carry.carries, tens = ref.family == "column-tens")
             }
             "order-of-ops" -> {
                 val count = p.int("factorCount", 2..4, 2)
@@ -160,7 +160,7 @@ object MathGen {
                 expression = "$outside + " + prefix.joinToString(" * ") + " * ($last + $inside)"
                 answer = AnswerSpec.Steps(Expression.parse(expression).steps())
                 prompt = "Laske vaiheittain ${display(expression)}."
-                hint = "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut."
+                hint = "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku."
             }
             "missing-factor" -> {
                 val count = p.int("factorCount", 2..4, 2)
@@ -190,7 +190,7 @@ object MathGen {
                     (2..max).map { TableEntry.Given("$it:n kertotaulu") },
                     (2..max).map { TableEntry.Blank("t$it", if (n % it == 0 && n / it in 1..10) 1 else 0) },
                 ))
-                prompt = "Mihin kertotauluihin luku $n kuuluu? Merkitse 1 jos kuuluu, muuten 0."
+                prompt = "Mihin kertotauluihin luku $n kuuluu? Merkitse 1, jos kuuluu, muuten 0."
                 hint = "Käytä kunkin kertotaulun kertoimia 1–10."
             }
             "word" -> {
@@ -279,6 +279,22 @@ object MathGen {
             exercises = families.mapIndexed { i, family -> generate(GeneratorRef(family, seed = i.toLong())).exercise })))
 
     const val MAX_PRODUCT = 10_000
+
+    /** Singular/plural must match the number of zeros: "Lisää nolla" for 9 · 80, "Lisää nollat" for 9 · 800. */
+    internal fun tensHundredsHint(zeros: Int, split: Boolean): String = when {
+        split -> "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi."
+        zeros == 1 -> "Kerro ensin ilman nollaa. Lisää nolla lopuksi."
+        else -> "Kerro ensin ilman nollia. Lisää nollat lopuksi."
+    }
+
+    /** One short rule for every carry: multiply first, then add the carry (never add it before multiplying). */
+    /** Column hints; the tens method (234 · 20) writes the zero first, as in the workbook. */
+    internal fun columnHint(carries: Int, tens: Boolean = false): String = when {
+        tens && carries == 0 -> "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla."
+        tens -> "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten."
+        carries == 0 -> "Aloita kertominen ykkösistä."
+        else -> "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten."
+    }
 
     private fun minimumProduct(tens: Int, ones: Int): Int =
         (List(tens) { 10 } + List(ones) { 2 }).fold(1, Int::times)

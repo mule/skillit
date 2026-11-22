@@ -111,4 +111,20 @@ class PackBuilderTest {
         val noAnalysis = PackPreview.render(built, null)
         assertFalse(noAnalysis.contains("Heikot kohdat"))
     }
+
+    @Test fun columnAndTensHintsMatchEachItem() {
+        built.items.forEach { item ->
+            val g = item.generated ?: return@forEach
+            when (item.source) {
+                "column" -> assertEquals(item.exercise.id, fi.skillit.mathgen.MathGen.columnHint(g.carries), item.exercise.hint)
+                "tens-hundreds" -> {
+                    val p = item.exercise.generator!!.params
+                    val zeros = p["zeros"]?.toString()?.toInt() ?: 1
+                    val split = p["split"]?.toString() == "true"
+                    assertEquals(item.exercise.id, fi.skillit.mathgen.MathGen.tensHundredsHint(zeros, split), item.exercise.hint)
+                }
+            }
+        }
+        assertFalse(built.json.contains("sulut"))
+    }
 }
