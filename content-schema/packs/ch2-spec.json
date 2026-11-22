@@ -1,0 +1,310 @@
+{
+  "id": "math-ch2",
+  "version": 1,
+  "grade": 4,
+  "chapter": 2,
+  "title": "Luku 2: Kertolaskua",
+  "seed": 20261122,
+  "templates": {
+    "money-left": {
+      "kind": "word",
+      "slots": {"total": {"min": 20, "max": 60, "step": 5}, "count": {"min": 2, "max": 5}, "price": {"min": 2, "max": 9}},
+      "text": "Sinulla on {total} euroa. Ostat {count} kirjaa, ja jokainen maksaa {price} euroa. Paljonko rahaa jää?",
+      "expression": "{total} - {count} * {price}",
+      "hint": "Laske ensin, paljonko kirjat maksavat yhteensä. Vähennä se sitten rahoistasi.",
+      "minAnswer": 1
+    },
+    "money-left-two": {
+      "kind": "word",
+      "slots": {"total": {"min": 40, "max": 90, "step": 10}, "a": {"min": 2, "max": 3}, "p": {"min": 3, "max": 9}, "b": {"min": 2, "max": 3}, "q": {"min": 3, "max": 9}},
+      "text": "Sinulla on {total} euroa. Ostat {a} palapeliä, jotka maksavat {p} euroa kappale, ja {b} sarjakuvaa, jotka maksavat {q} euroa kappale. Paljonko rahaa jää?",
+      "expression": "{total} - {a} * {p} - {b} * {q}",
+      "hint": "Laske palapelien hinta ja sarjakuvien hinta erikseen. Vähennä molemmat rahoistasi.",
+      "minAnswer": 1
+    },
+    "groups-plus": {
+      "kind": "word",
+      "slots": {"count": {"min": 3, "max": 9}, "amount": {"min": 2, "max": 5}, "extra": {"min": 2, "max": 5}},
+      "text": "Kennossa on {count} riviä munia, ja jokaisessa rivissä on {amount} munaa. Lisäksi pöydällä on {extra} munaa. Montako munaa on yhteensä?",
+      "expression": "{count} * {amount} + {extra}",
+      "hint": "Kerro ensin rivien munat. Muista lopuksi lisätä pöydällä olevat munat.",
+      "minAnswer": 1
+    },
+    "two-groups": {
+      "kind": "word",
+      "slots": {"a": {"min": 2, "max": 7}, "p": {"min": 6, "max": 9}, "b": {"min": 2, "max": 4}, "q": {"min": 6, "max": 9}},
+      "text": "Ostat {a} tarra-arkkia, joissa on {p} tarraa, ja {b} tarra-arkkia, joissa on {q} tarraa. Montako tarraa saat yhteensä?",
+      "expression": "{a} * {p} + {b} * {q}",
+      "hint": "Laske kummankin arkkityypin tarrat kertolaskulla ja laske ne lopuksi yhteen."
+    },
+    "table-minus": {
+      "kind": "steps",
+      "slots": {"a": {"min": 4, "max": 10}, "b": {"min": 4, "max": 9}},
+      "expression": "{a} * {b} - {b}",
+      "hint": "Kerro ensin. Vähennä vasta sitten."
+    },
+    "table-plus": {
+      "kind": "steps",
+      "slots": {"a": {"min": 4, "max": 10}, "b": {"min": 4, "max": 9}},
+      "expression": "{a} * {b} + {b}",
+      "hint": "Kerro ensin. Lisää vasta sitten."
+    },
+    "tens-packages": {
+      "kind": "word",
+      "slots": {"amount": {"min": 20, "max": 60, "step": 10}, "count": {"min": 20, "max": 90, "step": 10}},
+      "text": "Paketissa on {amount} näkkileipää. Kauppaan tilataan {count} pakettia. Montako näkkileipää tilataan yhteensä?",
+      "expression": "{count} * {amount}",
+      "hint": "Kerro luvut ilman nollia ja lisää nollat lopuksi."
+    },
+    "tens-plus": {
+      "kind": "steps",
+      "slots": {"a": {"min": 3, "max": 9}, "b": {"min": 20, "max": 90, "step": 10}, "c": {"min": 100, "max": 400, "step": 100}},
+      "expression": "{a} * {b} + {c}",
+      "hint": "Kerro ensin. Lisää vasta sitten. Kertolaskun tulos lisätään, sitä ei kerrota."
+    },
+    "distributive": {
+      "kind": "word",
+      "slots": {"per": {"min": 6, "max": 9}, "a": {"min": 20, "max": 60, "step": 10}, "b": {"min": 10, "max": 50, "step": 10}},
+      "text": "Laatikossa on {per} mehupurkkia. Omenamehua tilataan {a} laatikkoa ja appelsiinimehua {b} laatikkoa. Montako mehupurkkia tilataan yhteensä?",
+      "expression": "{per} * {a} + {per} * {b}",
+      "hint": "Laske omenamehupurkit ja appelsiinimehupurkit erikseen. Kumpaakin laatikkoa on monta!"
+    },
+    "scale-add-one": {
+      "kind": "word",
+      "slots": {"n": {"min": 3, "max": 5}, "each": {"min": 20, "max": 90, "step": 10}, "total": "{n} * {each}"},
+      "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaakaan lisätään yksi samanlainen pallo. Mitä vaaka nyt näyttää?",
+      "expression": "{total} / {n} * ({n} + 1)",
+      "hint": "Selvitä ensin, paljonko yksi pallo painaa. Montako palloa vaa'alla on lopuksi?"
+    },
+    "scale-add-two": {
+      "kind": "word",
+      "slots": {"n": {"min": 3, "max": 4}, "each": {"min": 30, "max": 90, "step": 10}, "total": "{n} * {each}"},
+      "text": "Vaa'alla on {n} samanlaista palloa, ja vaaka näyttää {total} g. Vaakaan lisätään kaksi samanlaista palloa. Mitä vaaka nyt näyttää?",
+      "expression": "{total} / {n} * ({n} + 2)",
+      "hint": "Selvitä ensin, paljonko yksi pallo painaa. Montako palloa vaa'alla on lopuksi?"
+    },
+    "daily-days": {
+      "kind": "word",
+      "slots": {"a": {"min": 2, "max": 3}, "b": {"min": 2, "max": 5}, "c": {"min": 4, "max": 10}},
+      "text": "Juot {a} kertaa päivässä {b} lasillista vettä. Montako lasillista juot {c} päivässä?",
+      "expression": "{a} * {b} * {c}",
+      "hint": "Laske ensin yhden päivän lasilliset. Kerro sitten päivien määrällä."
+    },
+    "weekly-weeks": {
+      "kind": "word",
+      "slots": {"a": {"min": 2, "max": 5}, "b": {"min": 2, "max": 8}, "c": {"min": 2, "max": 10}},
+      "text": "Perhe syö {a} kertaa viikossa {b} omenaa. Montako omenaa perhe syö {c} viikossa?",
+      "expression": "{a} * {b} * {c}",
+      "hint": "Kertolaskuja voi laskea missä järjestyksessä tahansa. Valitse helppo pari ensin."
+    },
+    "price-times": {
+      "kind": "word",
+      "slots": {"price": {"min": 105, "max": 245}, "count": {"min": 2, "max": 4}},
+      "text": "Kirjahylly maksaa {price} euroa. Paljonko {count} samanlaista kirjahyllyä maksaa yhteensä?",
+      "expression": "{count} * {price}",
+      "hint": "Laske allekkain: aloita ykkösistä ja merkitse muistinumero."
+    },
+    "two-items": {
+      "kind": "word",
+      "slots": {"big": {"min": 120, "max": 290, "step": 5}, "small": {"min": 25, "max": 79}, "n": {"min": 2, "max": 3}},
+      "text": "Polkupyörä maksaa {big} euroa ja kypärä {small} euroa. Paljonko maksavat {n} kypärää ja yksi polkupyörä yhteensä?",
+      "expression": "{n} * {small} + {big}",
+      "hint": "Kerro ensin kypärien hinta. Lisää sitten polkupyörän hinta."
+    },
+    "paren-times": {
+      "kind": "steps",
+      "slots": {"a": {"min": 2, "max": 9}, "b": {"min": 10, "max": 21}, "c": {"min": 5, "max": 18}},
+      "expression": "{a} * ({b} - {c})",
+      "hint": "Laske ensin sulkeiden sisällä. Kerro vasta sitten.",
+      "minAnswer": 2
+    },
+    "paren-first": {
+      "kind": "steps",
+      "slots": {"a": {"min": 12, "max": 30}, "b": {"min": 5, "max": 25}, "c": {"min": 2, "max": 9}},
+      "expression": "({a} - {b}) * {c}",
+      "hint": "Laske ensin sulkeiden sisällä. Kerro vasta sitten.",
+      "minAnswer": 2
+    },
+    "package-weight": {
+      "kind": "word",
+      "slots": {"w": {"min": 155, "max": 495, "step": 5}, "n": {"min": 3, "max": 8}},
+      "text": "Leipäpaketti painaa {w} grammaa. Paljonko {n} leipäpakettia painaa yhteensä?",
+      "expression": "{n} * {w}",
+      "hint": "Laske allekkain. Kerro ensin ja lisää muistinumero vasta kertomisen jälkeen."
+    },
+    "weight-plus": {
+      "kind": "word",
+      "slots": {"a": {"min": 155, "max": 395, "step": 5}, "b": {"min": 205, "max": 495, "step": 5}, "n": {"min": 2, "max": 4}},
+      "text": "Keksipaketti painaa {a} grammaa ja hillopurkki {b} grammaa. Paljonko painavat {n} keksipakettia ja yksi hillopurkki yhteensä?",
+      "expression": "{n} * {a} + {b}",
+      "hint": "Kerro ensin keksipakettien paino. Lisää sitten hillopurkin paino."
+    },
+    "half-product": {
+      "kind": "word",
+      "slots": {"a": {"min": 3, "max": 9}, "b": {"min": 20, "max": 80, "step": 10}},
+      "text": "Lukuni on puolet lukujen {a} ja {b} tulosta. Mikä on lukuni?",
+      "expression": "{a} * {b} / 2",
+      "hint": "Laske ensin tulo. Puolet saat jakamalla tulon kahdella."
+    },
+    "third-product": {
+      "kind": "word",
+      "slots": {"a": {"min": 3, "max": 9}, "b": {"min": 20, "max": 90, "step": 10}},
+      "text": "Lukuni on kolmasosa lukujen {a} ja {b} tulosta. Mikä on lukuni?",
+      "expression": "{a} * {b} / 3",
+      "hint": "Laske ensin tulo. Kolmasosan saat jakamalla tulon kolmella."
+    },
+    "minus-times-paren": {
+      "kind": "steps",
+      "slots": {"a": {"min": 600, "max": 1500, "step": 100}, "b": {"min": 2, "max": 3}, "c": {"min": 100, "max": 300, "step": 50}, "d": {"min": 50, "max": 250, "step": 50}},
+      "expression": "{a} - {b} * ({c} + {d})",
+      "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
+      "minAnswer": 10
+    },
+    "paren-paren": {
+      "kind": "steps",
+      "slots": {"a": {"min": 100, "max": 200, "step": 10}, "b": {"min": 50, "max": 150, "step": 10}, "c": {"min": 50, "max": 120, "step": 10}, "d": {"min": 10, "max": 90, "step": 10}},
+      "expression": "({a} - {b}) * ({c} - {d})",
+      "hint": "Laske kummatkin sulkeet ensin. Kerro sitten välitulokset.",
+      "minAnswer": 100
+    },
+    "paren-times-minus": {
+      "kind": "steps",
+      "slots": {"a": {"min": 40, "max": 90, "step": 10}, "b": {"min": 10, "max": 30, "step": 10}, "c": {"min": 5, "max": 20, "step": 5}, "d": {"min": 50, "max": 300, "step": 50}},
+      "expression": "({a} - {b}) * {c} - {d}",
+      "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
+      "minAnswer": 1
+    },
+    "compare-prices": {
+      "kind": "word",
+      "slots": {"game": {"min": 25, "max": 45}, "n": {"min": 2, "max": 3}, "puzzle": {"min": 12, "max": 30}, "cards": {"min": 5, "max": 15}},
+      "text": "Lautapeli maksaa {game} euroa, palapeli {puzzle} euroa ja korttipakka {cards} euroa. Kuinka paljon enemmän maksaa {n} lautapeliä kuin palapeli ja korttipakka yhteensä?",
+      "expression": "{n} * {game} - ({puzzle} + {cards})",
+      "hint": "Laske ensin lautapelien hinta ja sitten palapelin ja korttipakan hinta yhteensä. Vähennä lopuksi.",
+      "minAnswer": 1
+    },
+    "packages-tens": {
+      "kind": "word",
+      "slots": {"n": {"min": 105, "max": 195, "step": 5}, "m": {"min": 20, "max": 40, "step": 10}},
+      "text": "Pakkauksessa on {n} tarraa. Montako tarraa on {m} pakkauksessa?",
+      "expression": "{m} * {n}",
+      "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja lisää nolla tuloksen loppuun."
+    },
+    "minus-times-paren-small": {
+      "kind": "steps",
+      "slots": {"a": {"min": 100, "max": 300, "step": 10}, "b": {"min": 2, "max": 9}, "c": {"min": 6, "max": 15}, "d": {"min": 1, "max": 5}},
+      "expression": "{a} - {b} * ({c} - {d})",
+      "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
+      "minAnswer": 1
+    },
+    "plus-times-paren": {
+      "kind": "steps",
+      "slots": {"a": {"min": 10, "max": 50, "step": 10}, "b": {"min": 2, "max": 9}, "c": {"min": 2, "max": 9}, "d": {"min": 2, "max": 9}},
+      "expression": "{a} + {b} * ({c} + {d})",
+      "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi yhteenlasku."
+    }
+  },
+  "units": [
+    {
+      "id": "l14", "title": "Kertotaulut", "lesson": 14, "pages": [56, 57, 70, 71], "minItems": 30,
+      "items": [
+        {"family": "tables", "params": {"table": [4, 6, 7, 8, 9, 2, 3, 5, 10, 4, 8, 9], "count": 5}, "count": 12},
+        {"family": "product-grid", "params": {"size": 3}, "count": 4},
+        {"family": "multiples-of", "params": {"maxTable": 10}, "count": 3},
+        {"family": "missing-factor", "params": {"digits": 1, "factorCount": 2}, "count": 5, "hint": "Mieti kertotaulua: millä luvulla kertomalla saat tulon?"},
+        {"template": "money-left", "count": 3},
+        {"template": "money-left-two", "count": 3},
+        {"template": "groups-plus", "count": 3},
+        {"template": "two-groups", "count": 2},
+        {"template": "table-minus", "count": 2},
+        {"template": "table-plus", "count": 2}
+      ]
+    },
+    {
+      "id": "l18", "title": "Kymmenet ja sadat", "lesson": 18, "pages": [72, 73, 74, 75], "minItems": 30,
+      "items": [
+        {"family": "tens-hundreds", "params": {"zeros": 1}, "count": 8, "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi."},
+        {"family": "tens-hundreds", "params": {"zeros": 2}, "count": 6, "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi."},
+        {"family": "tens-hundreds", "params": {"zeros": 2, "split": true}, "count": 8, "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi."},
+        {"template": "tens-packages", "count": 4},
+        {"template": "tens-plus", "count": 5},
+        {"template": "distributive", "count": 4},
+        {"template": "scale-add-one", "count": 4}
+      ]
+    },
+    {
+      "id": "l19", "title": "Monta tulontekijää", "lesson": 19, "pages": [76, 77, 78, 79], "minItems": 30,
+      "items": [
+        {"family": "multi-factor", "params": {"digits": 1, "factorCount": 3}, "count": 12},
+        {"family": "multi-factor", "params": {"digits": 2, "factorCount": 3, "tensFactors": 1}, "count": 10},
+        {"family": "multi-factor", "params": {"digits": 2, "factorCount": 3, "tensFactors": 2}, "count": 6},
+        {"family": "multi-factor", "params": {"digits": 1, "factorCount": 4}, "count": 4},
+        {"template": "daily-days", "count": 5},
+        {"template": "weekly-weeks", "count": 4},
+        {"template": "scale-add-two", "count": 3}
+      ]
+    },
+    {
+      "id": "l20", "title": "Allekkain, yksi muistinumero", "lesson": 20, "pages": [80, 81, 82, 83], "minItems": 40,
+      "items": [
+        {"family": "column", "params": {"digits": 3, "carries": 0}, "count": 4},
+        {"family": "column", "params": {"digits": 3, "carries": 1}, "count": 14},
+        {"family": "column", "params": {"digits": 3, "carries": 1, "overflow": true}, "count": 4},
+        {"family": "column", "params": {"digits": 2, "carries": 1}, "count": 4},
+        {"template": "price-times", "count": 5},
+        {"template": "two-items", "count": 4},
+        {"template": "paren-times", "count": 5},
+        {"template": "paren-first", "count": 4},
+        {"family": "letter-code", "count": 2}
+      ]
+    },
+    {
+      "id": "l21", "title": "Allekkain, monta muistinumeroa", "lesson": 21, "pages": [84, 85, 86, 87], "minItems": 40,
+      "items": [
+        {"family": "column", "params": {"digits": 3, "carries": 2}, "count": 10, "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota."},
+        {"family": "column", "params": {"digits": 3, "carries": 2, "overflow": true}, "count": 16, "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota."},
+        {"family": "column", "params": {"digits": 3, "carries": 1, "overflow": true}, "count": 4, "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota."},
+        {"family": "column", "params": {"digits": 2, "carries": 1, "overflow": true}, "count": 4, "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota."},
+        {"template": "package-weight", "count": 6},
+        {"template": "weight-plus", "count": 4},
+        {"template": "half-product", "count": 3},
+        {"template": "third-product", "count": 2}
+      ]
+    },
+    {
+      "id": "l22", "title": "Sulkeet ja sanatehtävät", "lesson": 22, "pages": [88, 89], "minItems": 30,
+      "items": [
+        {"family": "order-of-ops", "params": {"digits": 1, "factorCount": 2}, "count": 4},
+        {"family": "order-of-ops", "params": {"digits": 2, "factorCount": 3}, "count": 4},
+        {"template": "minus-times-paren", "count": 6},
+        {"template": "paren-paren", "count": 4},
+        {"template": "paren-times-minus", "count": 3},
+        {"template": "compare-prices", "count": 6},
+        {"family": "column", "params": {"digits": 3, "carries": [1, 2], "overflow": true}, "count": 6, "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota."}
+      ]
+    },
+    {
+      "id": "l26", "title": "Kymmenluvulla kertominen", "lesson": 26, "pages": [106, 107], "minItems": 30,
+      "items": [
+        {"family": "missing-factor", "params": {"digits": 2, "factorCount": 2, "tensFactors": 1}, "count": 12, "hint": "Jätä nollat hetkeksi pois ja mieti kertotaulua."},
+        {"family": "column-tens", "params": {"digits": 3, "carries": [0, 1, 2], "overflow": [false, true]}, "count": 12, "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen."},
+        {"family": "column-tens", "params": {"digits": 2, "carries": [0, 1], "overflow": true}, "count": 4, "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen."},
+        {"template": "packages-tens", "count": 6}
+      ]
+    },
+    {
+      "id": "l27", "title": "Luvun koe", "lesson": 27, "pages": [108, 109], "minItems": 30,
+      "items": [
+        {"family": "tens-hundreds", "params": {"zeros": [1, 2]}, "count": 4, "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi."},
+        {"family": "tens-hundreds", "params": {"zeros": 2, "split": true}, "count": 2, "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi."},
+        {"family": "multi-factor", "params": {"digits": [1, 2], "factorCount": 3}, "count": 6},
+        {"family": "order-of-ops", "params": {"digits": 1, "factorCount": [2, 3]}, "count": 4},
+        {"template": "minus-times-paren-small", "count": 3},
+        {"template": "plus-times-paren", "count": 2},
+        {"family": "column", "params": {"digits": 3, "carries": 2, "overflow": true}, "count": 4, "hint": "Kerro ensin, lisää muistinumero vasta sitten. Muistinumeroa ei kerrota."},
+        {"family": "column-tens", "params": {"digits": 3, "carries": [1, 2]}, "count": 3, "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja lisää muistinumero kertomisen jälkeen."},
+        {"template": "package-weight", "count": 2},
+        {"template": "tens-packages", "count": 2}
+      ]
+    }
+  ]
+}
