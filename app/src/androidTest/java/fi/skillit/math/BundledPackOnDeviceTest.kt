@@ -14,7 +14,9 @@ import org.junit.Test
  * JVM and Robolectric tests use java.util.regex, which accepts an unescaped `}` and other syntax that ICU rejects.
  * A mathgen pattern like that made every word problem fail on the Tab S9, while all JVM tests passed. Pack import
  * then rejects the whole pack (answers are always recomputed), so the child saw "Kertolaskuseikkailua ei voitu avata."
- * This test is what catches that class of bug in CI's emulator job.
+ * The failure is indirect: PatternSyntaxException is an IllegalArgumentException, so MathGen.problems turns it into
+ * a problem string and parsePack rejects the pack. Do not "fix" that by narrowing the catch. IcuRegexSyntaxTest
+ * catches brace mistakes on the JVM; this test catches whatever else differs on ICU, in CI's emulator job.
  */
 class BundledPackOnDeviceTest {
     private val context = ApplicationProvider.getApplicationContext<Context>()
