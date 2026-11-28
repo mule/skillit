@@ -125,5 +125,5 @@ fun writtenSince(item: String, rows: Map<Pair<String, String>, RowInk>, reported
 /** Measures the inked digits of an answer, for [LegibilityStore.record]. Cells without ink or size are skipped. */
 fun List<WrittenDigit>.legibility(): List<LegibilityReport> = mapNotNull {
     if (it.strokes.isEmpty() || it.boxWidth <= 0f || it.boxHeight <= 0f) null
-    else Legibility.measure(it.digit, it.strokes, it.boxWidth, it.boxHeight, it.confidence)
+    else Legibility.measure(it.digit, it.strokes, it.boxWidth, it.boxHeight, it.confidence, it.acceptThreshold ?: DigitRules.ACCEPT)
 }

@@ -1,5 +1,6 @@
 package fi.skillit.coach
 
+import fi.skillit.ink.DigitRules
 import fi.skillit.ink.InkStroke
 import kotlin.math.abs
 import kotlin.math.hypot
@@ -96,12 +97,32 @@ object Legibility {
 
     /**
      * Measures one digit. [confidence] is the recogniser's share (0..1) for [digit], when there was a reading.
-     * Returns null for an empty box.
+     * [acceptThreshold] is the acceptance rule that applied to that reading ([DigitRules.acceptThreshold]);
+     * it scales the confidence metric, see [confidenceScore]. Returns null for an empty box.
      */
-    fun measure(digit: Int, strokes: List<InkStroke>, boxWidth: Float, boxHeight: Float, confidence: Float? = null): LegibilityReport? =
-        measureUnit(digit, toUnit(strokes, boxWidth, boxHeight), confidence)
+    fun measure(
+        digit: Int, strokes: List<InkStroke>, boxWidth: Float, boxHeight: Float,
+        confidence: Float? = null, acceptThreshold: Float = DigitRules.ACCEPT,
+    ): LegibilityReport? = measureUnit(digit, toUnit(strokes, boxWidth, boxHeight), confidence, acceptThreshold)
 
-    fun measureUnit(digit: Int, strokes: List<List<UnitPoint>>, confidence: Float? = null): LegibilityReport? {
+    /** Confidence-metric ramp for scored readings; see [confidenceScore]. */
+    const val CONFIDENCE_LO = 0.2f
+    const val CONFIDENCE_HI = 0.8f
+
+    /**
+     * The confidence metric: a ramp from [CONFIDENCE_LO] to [CONFIDENCE_HI] for scored readings. Without
+     * scores, rank weights compress the shares (a clear digit reaches only about 0.5), so both endpoints are
+     * scaled by acceptThreshold / [DigitRules.ACCEPT] (unscored: 0.15..0.6). A digit the game was equally
+     * sure of then gets the same metric either way.
+     */
+    fun confidenceScore(confidence: Float, acceptThreshold: Float = DigitRules.ACCEPT): Float {
+        val k = acceptThreshold / DigitRules.ACCEPT
+        return ramp(confidence, CONFIDENCE_LO * k, CONFIDENCE_HI * k)
+    }
+
+    fun measureUnit(
+        digit: Int, strokes: List<List<UnitPoint>>, confidence: Float? = null, acceptThreshold: Float = DigitRules.ACCEPT,
+    ): LegibilityReport? {
         require(digit in 0..9)
         val points = strokes.flatten()
         if (points.isEmpty()) return null
@@ -114,7 +135,7 @@ object Legibility {
         loopScore(digit, closures)?.let { scores[Metric.Loops] = it }
         distinctScore(digit, strokes, box, closures)?.let { scores[Metric.Distinct] = it }
         scores[Metric.Single] = singleScore(digit, strokes, box)
-        confidence?.let { scores[Metric.Confidence] = ramp(it, 0.2f, 0.8f) }
+        confidence?.let { scores[Metric.Confidence] = confidenceScore(it, acceptThreshold) }
         return LegibilityReport(digit, scores, box.height, box.maxY, closures)
     }
 

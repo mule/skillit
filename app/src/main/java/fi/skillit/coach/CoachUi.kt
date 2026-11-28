@@ -86,20 +86,27 @@ class CoachEnvironment(
 
     fun today(): Long = store?.today() ?: java.time.LocalDate.now().toEpochDay()
 
-    /** The recogniser's share for [digit], or null when the model isn't ready (the metric is then skipped). */
-    suspend fun confidence(digit: Int, strokes: List<InkStroke>, width: Float, height: Float): Float? {
+    /**
+     * The recogniser's share for [digit] and the acceptance threshold that applies to it
+     * ([DigitRules.acceptThreshold]), or null when the model isn't ready (the metric is then skipped).
+     */
+    suspend fun confidence(digit: Int, strokes: List<InkStroke>, width: Float, height: Float): Pair<Float, Float>? {
         val r = recognizer ?: return null
         if (r.state.value != ModelState.Ready || strokes.isEmpty()) return null
-        return try { DigitRules.rank(r.recognize(strokes, width, height)).firstOrNull { it.digit == digit }?.confidence ?: 0f }
-        catch (e: CancellationException) { throw e } catch (_: Exception) { null }
+        return try {
+            val candidates = r.recognize(strokes, width, height)
+            (DigitRules.rank(candidates).firstOrNull { it.digit == digit }?.confidence ?: 0f) to DigitRules.acceptThreshold(candidates)
+        } catch (e: CancellationException) { throw e } catch (_: Exception) { null }
     }
 
     suspend fun measure(digit: Int, pad: CoachPad): LegibilityReport? {
         // Snapshot the Compose state on the main thread; measure the snapshot in the background.
         val strokes = pad.strokes; val w = pad.boxWidth; val h = pad.boxHeight
         if (strokes.isEmpty() || w <= 0f) return null
-        val confidence = confidence(digit, strokes, w, h)
-        return withContext(compute) { Legibility.measure(digit, strokes, w, h, confidence) }
+        val reading = confidence(digit, strokes, w, h)
+        return withContext(compute) {
+            Legibility.measure(digit, strokes, w, h, reading?.first, reading?.second ?: DigitRules.ACCEPT)
+        }
     }
 
     companion object {
