@@ -348,7 +348,7 @@ object MathGen {
     }
 
     private fun substitute(template: String, slots: Map<String, Int>): String {
-        val rendered = Regex("\\{([a-z][a-z0-9]{0,15})}").replace(template) { match ->
+        val rendered = Regex("\\{([a-z][a-z0-9]{0,15})\\}").replace(template) { match ->
             requireNotNull(slots[match.groupValues[1]]) { "Unknown slot ${match.groupValues[1]}" }.toString()
         }
         require('{' !in rendered && '}' !in rendered) { "Malformed slot placeholder" }
