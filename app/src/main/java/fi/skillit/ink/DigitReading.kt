@@ -28,7 +28,16 @@ object DigitRules {
     /** Pairs children (and recognisers) mix up. They need a wider margin before we trust the top digit. */
     val confusablePairs = setOf(setOf(4, 9), setOf(1, 7))
 
+    /** Top-digit share needed to accept when ML Kit gave scores (weights exp(-cost)). */
     const val ACCEPT = 0.6f
+    /**
+     * Top-digit share needed to accept when ML Kit gave no scores, as the en-US model does on the Tab S9.
+     * Rank weights 1, ½, ¼… cap a correct top digit at about 0.5 once a few candidates follow, so
+     * [ACCEPT] would turn every box with any second digit into an Ask. Calibrated on 101 labelled
+     * samples (#26): ML Kit's top digit was right for 98, and 0.45 accepts 93 correctly while the
+     * margins (and the wider 1/7, 4/9 margin) still ask about real look-alikes.
+     */
+    const val ACCEPT_UNSCORED = 0.45f
     const val MARGIN = 0.25f
     const val CONFUSABLE_MARGIN = 0.4f
     const val SINGLE_ACCEPT = 0.35f
@@ -42,6 +51,7 @@ object DigitRules {
         'Z' to 2, 'z' to 2,
         'S' to 5, 's' to 5,
         'b' to 6, 'G' to 6,
+        'u' to 4, 'H' to 4,
         'B' to 8,
         'g' to 9, 'q' to 9,
     )
@@ -62,7 +72,7 @@ object DigitRules {
      */
     fun rank(candidates: List<RawCandidate>): List<DigitScore> {
         if (candidates.isEmpty()) return emptyList()
-        val scored = candidates.all { it.score != null }
+        val scored = isScored(candidates)
         val best = if (scored) candidates.minOf { it.score!! } else 0f
         val weights = candidates.mapIndexed { i, c ->
             if (scored) exp((best - c.score!!).toDouble()).toFloat() else 1f / (1 shl i.coerceAtMost(20))
@@ -77,6 +87,12 @@ object DigitRules {
         return byDigit.map { (d, w) -> DigitScore(d, w / total) }.sortedByDescending { it.confidence }
     }
 
+    /** True when every candidate has an ML Kit score; otherwise [rank] falls back to rank weights. */
+    fun isScored(candidates: List<RawCandidate>) = candidates.all { it.score != null }
+
+    /** The top-digit share [read] needs before it accepts: [ACCEPT] with scores, [ACCEPT_UNSCORED] without. */
+    fun acceptThreshold(candidates: List<RawCandidate>) = if (isScored(candidates)) ACCEPT else ACCEPT_UNSCORED
+
     fun read(candidates: List<RawCandidate>): DigitReading {
         val ranked = rank(candidates)
         val first = ranked.getOrNull(0) ?: return DigitReading.Unreadable(ranked)
@@ -86,7 +102,7 @@ object DigitRules {
             else DigitReading.Unreadable(ranked)
         }
         val margin = if (setOf(first.digit, second.digit) in confusablePairs) CONFUSABLE_MARGIN else MARGIN
-        return if (first.confidence >= ACCEPT && first.confidence - second.confidence >= margin)
+        return if (first.confidence >= acceptThreshold(candidates) && first.confidence - second.confidence >= margin)
             DigitReading.Accepted(first.digit, first.confidence, ranked)
         else DigitReading.Ask(minOf(first.digit, second.digit), maxOf(first.digit, second.digit), ranked)
     }

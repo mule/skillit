@@ -78,6 +78,37 @@ class InkLogicTest {
         assertEquals(5, (r as DigitReading.Accepted).digit)
     }
 
+    // Unscored mode (#26 calibration): ML Kit's en-US model returns candidates without scores.
+    @Test fun unscoredThreeWithFiveSecondIsAccepted() {
+        // Rank weights 1, ½, ¼, ⅛: 3 ≈ 0.53, 5 ≈ 0.27. Below ACCEPT, above ACCEPT_UNSCORED.
+        val r = DigitRules.read(listOf(RawCandidate("3"), RawCandidate("5"), RawCandidate("8"), RawCandidate("x")))
+        val a = r as DigitReading.Accepted
+        assertEquals(3, a.digit)
+        assertTrue(a.confidence < DigitRules.ACCEPT && a.confidence >= DigitRules.ACCEPT_UNSCORED)
+    }
+
+    @Test fun unscoredSevenVersusOneIsStillAsked() {
+        val r = DigitRules.read(listOf(RawCandidate("7"), RawCandidate("1"), RawCandidate("x"), RawCandidate("y")))
+        assertEquals("Tarkoititko 1 vai 7?", (r as DigitReading.Ask).question)
+    }
+
+    @Test fun scoredPathKeepsTheOldThreshold() {
+        // Top ≈ 0.49 with a clear margin: unscored this would pass, scored it must still ask.
+        val c = listOf(RawCandidate("3", 0f), RawCandidate("x", 0.3f), RawCandidate("5", 1.2f))
+        assertEquals(DigitRules.ACCEPT, DigitRules.acceptThreshold(c))
+        val top = DigitRules.rank(c).first()
+        assertTrue(top.confidence >= DigitRules.ACCEPT_UNSCORED && top.confidence < DigitRules.ACCEPT)
+        assertTrue(DigitRules.read(c) is DigitReading.Ask)
+    }
+
+    @Test fun fourReadAsUThenFourIsAccepted() {
+        assertEquals(4 to true, DigitRules.digitOf("u"))
+        assertEquals(4 to true, DigitRules.digitOf("H"))
+        assertNull(DigitRules.digitOf("y"))
+        val r = DigitRules.read(listOf(RawCandidate("u"), RawCandidate("4"), RawCandidate("y"), RawCandidate("H")))
+        assertEquals(4, (r as DigitReading.Accepted).digit)
+    }
+
     @Test fun penPolicyFallsBackToFingerUntilAPenAppears() {
         val p = PenPolicy()
         assertTrue(p.accepts(MotionEvent.TOOL_TYPE_FINGER))
