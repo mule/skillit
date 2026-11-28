@@ -1,6 +1,7 @@
 package fi.skillit.math.ui
 
 import android.content.Context
+import android.util.Log
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.border
@@ -121,7 +122,7 @@ fun MathScreen(env: MathEnvironment, onScreenChanged: () -> Unit = {}, onExit: (
             try { course = env.loadCourse(); progress = env.store.load(); error = null; corrupt = null }
             catch (e: CancellationException) { throw e }
             catch (e: CorruptMathSave) { corrupt = e; error = null }
-            catch (_: Exception) { error = "Kertolaskuseikkailua ei voitu avata." }
+            catch (e: Exception) { Log.e("SkillitMath", "Math course failed to load", e); error = "Kertolaskuseikkailua ei voitu avata." }
             finally { busy = false }
         }
     }
