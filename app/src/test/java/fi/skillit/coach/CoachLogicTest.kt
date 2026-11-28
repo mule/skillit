@@ -3,7 +3,9 @@ package fi.skillit.coach
 import fi.skillit.ink.DigitReading
 import kotlinx.coroutines.async
 import fi.skillit.ink.DigitRowState
+import fi.skillit.ink.DigitRules
 import fi.skillit.ink.DigitScore
+import fi.skillit.ink.RawCandidate
 import fi.skillit.ink.InkPoint
 import fi.skillit.ink.InkStroke
 import fi.skillit.ink.InputMode
@@ -151,6 +153,23 @@ class CoachLogicTest {
 
     private fun ink(vararg xy: Float) = listOf(InkStroke(xy.toList().chunked(2).mapIndexed { i, (x, y) -> InkPoint(x, y, i.toLong()) }))
     private fun accepted(d: Int, c: Float) = DigitReading.Accepted(d, c, listOf(DigitScore(d, c)))
+
+    @Test fun unscoredAcceptedDigitDoesNotPromptButAskedStillDoes() {
+        // ML Kit without scores: the game accepts 3 at ≈ 0.53 (ACCEPT_UNSCORED 0.45), asks about 7 vs 1.
+        val three = DigitRules.read(listOf(RawCandidate("3"), RawCandidate("5"), RawCandidate("8"), RawCandidate("x")))
+        val sevenOne = DigitRules.read(listOf(RawCandidate("7"), RawCandidate("1"), RawCandidate("x"), RawCandidate("y")))
+        assertTrue(three is DigitReading.Accepted && !three.scored)
+        val sure = RowInk(true, listOf(3), mapOf(0 to three)).writtenDigits()
+        assertEquals(DigitRules.ACCEPT_UNSCORED, sure.single().acceptThreshold)
+        assertNull("accepted unscored digit", ClarityCoach().afterAnswer(sure))
+        // A plain 0.50 unscored acceptance, below the scored 0.6, still doesn't prompt.
+        val half = DigitReading.Accepted(4, .5f, listOf(DigitScore(4, .5f)), scored = false)
+        assertNull("unscored 0.50", ClarityCoach().afterAnswer(RowInk(true, listOf(4), mapOf(0 to half)).writtenDigits()))
+        // The same 0.50 from a scored reading did not pass 0.6, so it prompts.
+        assertEquals(4, ClarityCoach().afterAnswer(RowInk(true, listOf(4), mapOf(0 to half.copy(scored = true))).writtenDigits())!!.digit)
+        val asked = ClarityCoach().afterAnswer(RowInk(true, listOf(7), mapOf(0 to sevenOne)).writtenDigits())
+        assertEquals("asked digit still prompts", 7, asked!!.digit)
+    }
 
     @Test fun penRowsReportOnlyNewInkWithOffsetsAndAsks() {
         // Item "q1": a 2-cell row "a" and a 1-cell row "b" (sorted by cell id); item "q2" must be ignored.

@@ -11,14 +11,16 @@ data class DigitScore(val digit: Int, val confidence: Float)
 /** What one box says after recognition. The game never marks an answer wrong from an [Ask] or [Unreadable]. */
 sealed interface DigitReading {
     val ranked: List<DigitScore>
+    /** Whether ML Kit gave scores; picks the acceptance rule that applied ([DigitRules.acceptThreshold]). */
+    val scored: Boolean
     /** Sure enough to check the answer. */
-    data class Accepted(val digit: Int, val confidence: Float, override val ranked: List<DigitScore>) : DigitReading
+    data class Accepted(val digit: Int, val confidence: Float, override val ranked: List<DigitScore>, override val scored: Boolean = true) : DigitReading
     /** Two digits are close: ask the child, e.g. “Tarkoititko 4 vai 9?”. [first] < [second]. */
-    data class Ask(val first: Int, val second: Int, override val ranked: List<DigitScore>) : DigitReading {
+    data class Ask(val first: Int, val second: Int, override val ranked: List<DigitScore>, override val scored: Boolean = true) : DigitReading {
         val question get() = "Tarkoititko $first vai $second?"
     }
     /** No usable digit: ask the child to write it again. */
-    data class Unreadable(override val ranked: List<DigitScore>) : DigitReading {
+    data class Unreadable(override val ranked: List<DigitScore>, override val scored: Boolean = true) : DigitReading {
         val message get() = "En saanut numerosta selvää. Kirjoita se uudelleen."
     }
     val top: Int? get() = ranked.firstOrNull()?.digit
@@ -91,19 +93,22 @@ object DigitRules {
     fun isScored(candidates: List<RawCandidate>) = candidates.all { it.score != null }
 
     /** The top-digit share [read] needs before it accepts: [ACCEPT] with scores, [ACCEPT_UNSCORED] without. */
-    fun acceptThreshold(candidates: List<RawCandidate>) = if (isScored(candidates)) ACCEPT else ACCEPT_UNSCORED
+    fun acceptThreshold(scored: Boolean) = if (scored) ACCEPT else ACCEPT_UNSCORED
+
+    fun acceptThreshold(candidates: List<RawCandidate>) = acceptThreshold(isScored(candidates))
 
     fun read(candidates: List<RawCandidate>): DigitReading {
         val ranked = rank(candidates)
-        val first = ranked.getOrNull(0) ?: return DigitReading.Unreadable(ranked)
+        val scored = isScored(candidates)
+        val first = ranked.getOrNull(0) ?: return DigitReading.Unreadable(ranked, scored)
         val second = ranked.getOrNull(1)
         if (second == null || second.confidence < ASK_FLOOR) {
-            return if (first.confidence >= SINGLE_ACCEPT) DigitReading.Accepted(first.digit, first.confidence, ranked)
-            else DigitReading.Unreadable(ranked)
+            return if (first.confidence >= SINGLE_ACCEPT) DigitReading.Accepted(first.digit, first.confidence, ranked, scored)
+            else DigitReading.Unreadable(ranked, scored)
         }
         val margin = if (setOf(first.digit, second.digit) in confusablePairs) CONFUSABLE_MARGIN else MARGIN
-        return if (first.confidence >= acceptThreshold(candidates) && first.confidence - second.confidence >= margin)
-            DigitReading.Accepted(first.digit, first.confidence, ranked)
-        else DigitReading.Ask(minOf(first.digit, second.digit), maxOf(first.digit, second.digit), ranked)
+        return if (first.confidence >= acceptThreshold(scored) && first.confidence - second.confidence >= margin)
+            DigitReading.Accepted(first.digit, first.confidence, ranked, scored)
+        else DigitReading.Ask(minOf(first.digit, second.digit), maxOf(first.digit, second.digit), ranked, scored)
     }
 }
