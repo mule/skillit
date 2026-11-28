@@ -75,11 +75,20 @@ class LegibilityStore(
     companion object {
         const val KEEP_DAYS = 180
 
-        fun open(context: Context) = LegibilityStore(File(context.noBackupFilesDir, "handwriting/legibility.v1.tsv"))
+        /**
+         * v2 (#26): the Confidence metric is scaled by the acceptance rule that applied, so unscored days
+         * written by v1 (ramp 0.2..0.8) aren't comparable. v1 is ignored, not migrated, and not deleted
+         * on update; only the parent's reset ([HandwritingData.deleteAll]) removes it.
+         */
+        const val VERSION = "v2"
+        const val FILE = "handwriting/legibility.v2.tsv"
+        const val LEGACY_V1_FILE = "handwriting/legibility.v1.tsv"
 
-        /** `v1` header, then one line per day and digit: `day digit count scoreSum heightSum heightSqSum metric=n:sum,...`. */
+        fun open(context: Context) = LegibilityStore(File(context.noBackupFilesDir, FILE))
+
+        /** `v2` header, then one line per day and digit: `day digit count scoreSum heightSum heightSqSum metric=n:sum,...`. */
         fun encode(days: List<DigitDay>): String = buildString {
-            append("v1\n")
+            append(VERSION).append('\n')
             days.forEach { d ->
                 append(d.day).append('\t').append(d.digit).append('\t').append(d.count).append('\t')
                     .append(d.scoreSum).append('\t').append(d.heightSum).append('\t').append(d.heightSqSum).append('\t')
@@ -90,7 +99,7 @@ class LegibilityStore(
         /** Unreadable lines are skipped, so one bad line never hides the whole trend. */
         fun decode(text: String): List<DigitDay> {
             val lines = text.lines().filter { it.isNotBlank() }
-            if (lines.firstOrNull() != "v1") return emptyList()
+            if (lines.firstOrNull() != VERSION) return emptyList()
             return lines.drop(1).mapNotNull { line ->
                 runCatching {
                     val f = line.split("\t")
@@ -218,9 +227,13 @@ object HandwritingData {
     /** Wipes under the lock and invalidates every save started before this call. */
     fun reset(wipe: () -> Unit) = synchronized(lock) { generation++; wipe() }
 
-    /** Deletes the legibility aggregates and every stored attempt's strokes. Blocking: call off the main thread. */
+    /**
+     * Deletes the legibility aggregates (also the ignored v1 file) and every stored attempt's strokes.
+     * Blocking: call off the main thread.
+     */
     fun deleteAll(context: Context) = reset {
         LegibilityStore.open(context.applicationContext).deleteAll()
+        LegibilityStore(File(context.applicationContext.noBackupFilesDir, LegibilityStore.LEGACY_V1_FILE)).deleteAll()
         attemptInk(context).deleteAll()
     }
 }

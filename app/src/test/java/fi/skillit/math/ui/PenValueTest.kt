@@ -7,7 +7,7 @@ import org.junit.Test
 
 /** How a #26 ink row becomes a board value. */
 class PenValueTest {
-    private fun accepted(d: Int, c: Float) = DigitReading.Accepted(d, c, listOf(DigitScore(d, c)))
+    private fun accepted(d: Int, c: Float) = DigitReading.Accepted(d, c, listOf(DigitScore(d, c)), scored = true)
 
     @Test fun completeRowGivesTheNumberAndItsLowestDigitConfidence() {
         val v = PenInput.penValue("27", listOf(2, 7), mapOf(0 to accepted(2, .9f), 1 to accepted(7, .7f)), emptyMap())
@@ -17,13 +17,13 @@ class PenValueTest {
     }
 
     @Test fun anOpenQuestionBecomesTheBoardsConfirmPromptForThatDigit() {
-        val ask = DigitReading.Ask(4, 9, listOf(DigitScore(9, .5f), DigitScore(4, .4f)))
+        val ask = DigitReading.Ask(4, 9, listOf(DigitScore(9, .5f), DigitScore(4, .4f)), scored = true)
         val v = PenInput.penValue(null, listOf(1, null), mapOf(0 to accepted(1, .9f), 1 to ask), mapOf(1 to ask))
         assertEquals(CellValue(null, null, 4 to 9, askCell = 1), v)
     }
 
     @Test fun aConfirmedDigitCountsWithItsRecogniserShare() {
-        val ask = DigitReading.Ask(4, 9, listOf(DigitScore(9, .5f), DigitScore(4, .4f)))
+        val ask = DigitReading.Ask(4, 9, listOf(DigitScore(9, .5f), DigitScore(4, .4f)), scored = true)
         val v = PenInput.penValue("4", listOf(4), mapOf(0 to ask), emptyMap())
         assertEquals(4, v.value)
         assertEquals(.4, v.confidence!!, 1e-6)
@@ -31,7 +31,7 @@ class PenValueTest {
 
     @Test fun emptyOrUnreadableRowIsEmpty() {
         assertEquals(CellValue.Empty, PenInput.penValue(null, listOf(null), emptyMap(), emptyMap()))
-        assertEquals(CellValue.Empty, PenInput.penValue(null, listOf(null), mapOf(0 to DigitReading.Unreadable(emptyList())), emptyMap()))
+        assertEquals(CellValue.Empty, PenInput.penValue(null, listOf(null), mapOf(0 to DigitReading.Unreadable(emptyList(), scored = true)), emptyMap()))
     }
 
     @Test fun inkStillBeingReadKeepsAFilledBoardUncheckable() {

@@ -71,7 +71,7 @@ class FakeRecognizer(private val read: (List<InkStroke>) -> List<RawCandidate>) 
 class CoachUiTest {
     @get:Rule val rule = createAndroidComposeRule<ComponentActivity>()
     @get:Rule val tmp = TemporaryFolder()
-    private val store by lazy { LegibilityStore(File(tmp.root, "legibility.v1.tsv")) }
+    private val store by lazy { LegibilityStore(File(tmp.root, "legibility.v2.tsv")) }
     private var recognized = 0
     private val recognizer by lazy { FakeRecognizer { recognized++; listOf(RawCandidate("$expected", 0f), RawCandidate("x", 3f)) } }
     private var expected = 0

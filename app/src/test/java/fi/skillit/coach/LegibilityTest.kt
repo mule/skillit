@@ -28,7 +28,10 @@ class LegibilityTest {
         val unscored = Legibility.confidenceScore(.5f, DigitRules.acceptThreshold(scored = false))
         val scored = Legibility.confidenceScore(.67f, DigitRules.acceptThreshold(scored = true))
         assertEquals(scored, unscored, .02f)
-        // Scored readings keep the old 0.2..0.8 ramp, so stored days stay comparable.
+        // Pinned, so a change to CONFIDENCE_LO/HI shows: (0.5 - 0.15) / (0.6 - 0.15).
+        assertEquals(.7778f, unscored, 1e-3f)
+        // Scored readings keep the 0.2..0.8 ramp. Unscored days are not comparable with the old ramp, which is
+        // why the store moved to legibility.v2.tsv and ignores v1.
         assertEquals(.5f, Legibility.confidenceScore(.5f), 1e-6f)
         // End to end: a written digit's threshold reaches the metric.
         val f = Fixtures["neat-3"].run { WrittenDigit(0, 3, .5f, strokes = strokes, boxWidth = boxWidth, boxHeight = boxHeight, acceptThreshold = DigitRules.ACCEPT_UNSCORED) }

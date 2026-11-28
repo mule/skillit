@@ -22,7 +22,7 @@ class CoachLogicTest {
     @get:Rule val tmp = TemporaryFolder()
     private val day0 = LocalDate.of(2026, 11, 22)
     private var now = day0.atTime(9, 0).toInstant(ZoneOffset.UTC).toEpochMilli()
-    private fun store(file: File = File(tmp.root, "h/legibility.v1.tsv")) = LegibilityStore(file, { now }, { ZoneId.of("UTC") })
+    private fun store(file: File = File(tmp.root, "h/legibility.v2.tsv")) = LegibilityStore(file, { now }, { ZoneId.of("UTC") })
     private fun report(digit: Int, overall: Float, height: Float = .65f) =
         LegibilityReport(digit, mapOf(Metric.Inside to overall, Metric.Size to overall), height, .85f, emptyList())
     private fun day(d: Int, digit: Int, score: Float, n: Int = 3, h: Float = .65f) =
@@ -39,11 +39,23 @@ class CoachLogicTest {
         assertEquals(2, first.count); assertEquals(.6f, first.score, 1e-4f)
         assertEquals(2, first.metrics[Metric.Inside]!!.first); assertEquals(1.2f, first.metrics[Metric.Inside]!!.second, 1e-4f)
         // Only numbers: no strokes, no point lists, no answers.
-        val text = File(tmp.root, "h/legibility.v1.tsv").readText()
-        assertTrue(text.startsWith("v1\n"))
+        val text = File(tmp.root, "h/legibility.v2.tsv").readText()
+        assertTrue(text.startsWith("v2\n"))
         text.lines().drop(1).filter { it.isNotEmpty() }.forEach { assertEquals(7, it.split("\t").size) }
-        assertFalse(File(tmp.root, "h/legibility.v1.tsv.tmp").exists())
+        assertFalse(File(tmp.root, "h/legibility.v2.tsv.tmp").exists())
         s.deleteAll(); assertTrue(s.days().isEmpty())
+    }
+
+    @Test fun v1DaysAreIgnoredNotDeleted() {
+        // #26: v1 Confidence used the scored ramp; v2 doesn't read it and never touches the v1 file.
+        val v1 = File(tmp.root, "h/legibility.v1.tsv").apply { parentFile!!.mkdirs(); writeText("v1\n20000\t4\t1\t0.5\t0.6\t0.36\tConfidence=1:0.5\n") }
+        assertTrue(LegibilityStore.decode(v1.readText()).isEmpty())
+        val s = store()
+        assertTrue(s.days().isEmpty())
+        s.record(Legibility.measure(3, Fixtures["neat-3"].strokes, Fixtures["neat-3"].boxWidth, Fixtures["neat-3"].boxHeight)!!)
+        assertEquals(1, s.days().size)
+        assertTrue(v1.exists())
+        assertEquals("handwriting/legibility.v2.tsv", LegibilityStore.FILE)
     }
 
     @Test fun oldDaysAreDroppedAndBadLinesSkipped() {
@@ -152,11 +164,11 @@ class CoachLogicTest {
     }
 
     private fun ink(vararg xy: Float) = listOf(InkStroke(xy.toList().chunked(2).mapIndexed { i, (x, y) -> InkPoint(x, y, i.toLong()) }))
-    private fun accepted(d: Int, c: Float) = DigitReading.Accepted(d, c, listOf(DigitScore(d, c)))
+    private fun accepted(d: Int, c: Float) = DigitReading.Accepted(d, c, listOf(DigitScore(d, c)), scored = true)
 
     @Test fun unscoredAcceptedDigitDoesNotPromptButAskedStillDoes() {
         // ML Kit without scores: the game accepts 3 at ≈ 0.53 (ACCEPT_UNSCORED 0.45), asks about 7 vs 1.
-        val three = DigitRules.read(listOf(RawCandidate("3"), RawCandidate("5"), RawCandidate("8"), RawCandidate("x")))
+        val three = DigitRules.read(listOf(RawCandidate("3"), RawCandidate("x"), RawCandidate("5"), RawCandidate("y")))
         val sevenOne = DigitRules.read(listOf(RawCandidate("7"), RawCandidate("1"), RawCandidate("x"), RawCandidate("y")))
         assertTrue(three is DigitReading.Accepted && !three.scored)
         val sure = RowInk(true, listOf(3), mapOf(0 to three)).writtenDigits()
@@ -173,7 +185,7 @@ class CoachLogicTest {
 
     @Test fun penRowsReportOnlyNewInkWithOffsetsAndAsks() {
         // Item "q1": a 2-cell row "a" and a 1-cell row "b" (sorted by cell id); item "q2" must be ignored.
-        val a = RowInk(true, listOf(3, 6), mapOf(0 to accepted(3, .45f), 1 to DigitReading.Ask(4, 6, listOf(DigitScore(6, .5f), DigitScore(4, .4f)))),
+        val a = RowInk(true, listOf(3, 6), mapOf(0 to accepted(3, .45f), 1 to DigitReading.Ask(4, 6, listOf(DigitScore(6, .5f), DigitScore(4, .4f)), scored = true)),
             mapOf(0 to ink(1f, 1f, 5f, 5f), 1 to ink(2f, 2f, 6f, 6f)), 72f, 72f)
         val b = RowInk(true, listOf(7), mapOf(0 to accepted(7, .9f)), mapOf(0 to ink(3f, 3f, 7f, 7f)), 48f, 48f)
         val other = RowInk(true, listOf(1), mapOf(0 to accepted(1, .1f)), mapOf(0 to ink(0f, 0f, 1f, 9f)), 72f, 72f)
@@ -201,7 +213,7 @@ class CoachLogicTest {
 
     @Test fun aSaveStartedBeforeAResetIsDroppedOrWiped() = kotlinx.coroutines.runBlocking {
         val dir = File(tmp.root, "race")
-        val legibility = LegibilityStore(File(dir, "legibility.v1.tsv"), { now }, { ZoneId.of("UTC") })
+        val legibility = LegibilityStore(File(dir, "legibility.v2.tsv"), { now }, { ZoneId.of("UTC") })
         val inWrite = java.util.concurrent.CountDownLatch(1)
         val release = java.util.concurrent.CountDownLatch(1)
         val ink = fi.skillit.ink.AttemptInkStore(File(dir, "attempts"), writer = { f, text -> inWrite.countDown(); release.await(); f.writeText(text) })

@@ -79,12 +79,35 @@ class InkLogicTest {
     }
 
     // Unscored mode (#26 calibration): ML Kit's en-US model returns candidates without scores.
-    @Test fun unscoredThreeWithFiveSecondIsAccepted() {
-        // Rank weights 1, ½, ¼, ⅛: 3 ≈ 0.53, 5 ≈ 0.27. Below ACCEPT, above ACCEPT_UNSCORED.
-        val r = DigitRules.read(listOf(RawCandidate("3"), RawCandidate("5"), RawCandidate("8"), RawCandidate("x")))
+    @Test fun unscoredThreeWithFiveBelowIsAccepted() {
+        // Rank weights 1, ½, ¼, ⅛: 3 ≈ 0.53, 5 at rank 2 ≈ 0.13. Below ACCEPT, above ACCEPT_UNSCORED,
+        // margin ≈ 0.4: well clear of MARGIN_UNSCORED, so no float edge.
+        val r = DigitRules.read(listOf(RawCandidate("3"), RawCandidate("x"), RawCandidate("5"), RawCandidate("y")))
         val a = r as DigitReading.Accepted
         assertEquals(3, a.digit)
+        assertFalse(a.scored)
         assertTrue(a.confidence < DigitRules.ACCEPT && a.confidence >= DigitRules.ACCEPT_UNSCORED)
+        // A look-alike letter for 5 at rank 1 only has half weight (≈ 0.13), so 3 is still accepted.
+        assertEquals(3, (DigitRules.read(listOf(RawCandidate("3"), RawCandidate("S"), RawCandidate("x"), RawCandidate("y"))) as DigitReading.Accepted).digit)
+    }
+
+    @Test fun unscoredDigitAtRankOneAlwaysAsks() {
+        // 7 ≈ 0.5, 2 ≈ 0.25: margin 0.25 + ε for any count, below MARGIN_UNSCORED. Ask, at n = 10 and n = 25.
+        listOf(10, 25).forEach { n ->
+            val c = listOf(RawCandidate("7"), RawCandidate("2")) + List(n - 2) { RawCandidate("x") }
+            assertEquals("n=$n", "Tarkoititko 2 vai 7?", (DigitRules.read(c) as DigitReading.Ask).question)
+        }
+    }
+
+    @Test fun oneMissingScoreMeansUnscored() {
+        // ML Kit returns all scores or none; a mix falls back to rank weights and the unscored rules.
+        val c = listOf(RawCandidate("3", 0f), RawCandidate("x", null), RawCandidate("5", 1.2f), RawCandidate("y", 2f))
+        assertFalse(DigitRules.isScored(c))
+        assertEquals(DigitRules.ACCEPT_UNSCORED, DigitRules.acceptThreshold(c))
+        val r = DigitRules.read(c) as DigitReading.Accepted
+        assertFalse(r.scored)
+        assertEquals(3, r.digit)
+        assertEquals(1f / 1.875f, r.confidence, 1e-6f) // rank weight, not exp(-cost)
     }
 
     @Test fun unscoredSevenVersusOneIsStillAsked() {
