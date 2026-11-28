@@ -61,7 +61,7 @@ class CoachInLessonTest {
     private val store = MemoryStore(MathProgress(pin = ParentPin.create("2468")))
     private val attempts = MemoryAttempts()
     private val mode = MutableStateFlow(InputMode.Pen)
-    private val legibility by lazy { LegibilityStore(File(tmp.root, "legibility.v1.tsv")) }
+    private val legibility by lazy { LegibilityStore(File(tmp.root, "legibility.v2.tsv")) }
     private val ink by lazy { fi.skillit.ink.AttemptInkStore(File(tmp.root, "attempts")) }
     private val coach by lazy { CoachEnvironment(legibility, null, TestSurface, Dispatchers.Unconfined, Dispatchers.Unconfined, ink) }
     private val nine = Fixtures["neat-9"]

@@ -1,5 +1,6 @@
 package fi.skillit.coach
 
+import fi.skillit.ink.DigitRules
 import fi.skillit.ink.InkSampleCodec
 import fi.skillit.ink.InkStroke
 import org.junit.Assert.*
@@ -22,6 +23,21 @@ object Fixtures {
 }
 
 class LegibilityTest {
+    @Test fun unscoredAndScoredDigitsOfEqualSurenessGetTheSameConfidenceMetric() {
+        // Unscored ML Kit: accepted at 0.50 (ACCEPT_UNSCORED). Scored: 0.67. Both clear the rule that applied.
+        val unscored = Legibility.confidenceScore(.5f, DigitRules.acceptThreshold(scored = false))
+        val scored = Legibility.confidenceScore(.67f, DigitRules.acceptThreshold(scored = true))
+        assertEquals(scored, unscored, .02f)
+        // Pinned, so a change to CONFIDENCE_LO/HI shows: (0.5 - 0.15) / (0.6 - 0.15).
+        assertEquals(.7778f, unscored, 1e-3f)
+        // Scored readings keep the 0.2..0.8 ramp. Unscored days are not comparable with the old ramp, which is
+        // why the store moved to legibility.v2.tsv and ignores v1.
+        assertEquals(.5f, Legibility.confidenceScore(.5f), 1e-6f)
+        // End to end: a written digit's threshold reaches the metric.
+        val f = Fixtures["neat-3"].run { WrittenDigit(0, 3, .5f, strokes = strokes, boxWidth = boxWidth, boxHeight = boxHeight, acceptThreshold = DigitRules.ACCEPT_UNSCORED) }
+        assertEquals(unscored, listOf(f).legibility().single().scores.getValue(Metric.Confidence), 1e-6f)
+    }
+
     private fun table() = Fixtures.all.values.joinToString("\n") { f ->
         val r = f.report()
         "%-16s %s overall=%.2f h=%.2f bottom=%.2f closures=%s".format(f.name, r.scores.map { (m, v) -> "${m.name}=%.2f".format(v) }, r.overall, r.height, r.bottom,

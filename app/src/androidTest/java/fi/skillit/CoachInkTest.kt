@@ -20,7 +20,7 @@ import java.io.File
 class CoachInkTest {
     @get:Rule val rule = createAndroidComposeRule<ComponentActivity>()
     private val dir = File(InstrumentationRegistry.getInstrumentation().targetContext.cacheDir, "coach-ink-test").also { it.deleteRecursively() }
-    private val store = LegibilityStore(File(dir, "legibility.v1.tsv"))
+    private val store = LegibilityStore(File(dir, "legibility.v2.tsv"))
     private val env = CoachEnvironment(store, recognizer = null)
 
     private fun event(down: Long, t: Long, action: Int, x: Float, y: Float, tool: Int): MotionEvent {

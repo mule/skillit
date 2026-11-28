@@ -2,12 +2,15 @@ package fi.skillit.coach
 
 import fi.skillit.ink.DigitReading
 import fi.skillit.ink.DigitRowState
+import fi.skillit.ink.DigitRules
 import fi.skillit.ink.InkStroke
 import fi.skillit.ink.InputMode
 
 /**
  * One digit the child wrote in an answer, as the game saw it. [confidence] is the recogniser's share for
  * [digit] (null for the number pad); [asked] means the game had to ask “Tarkoititko 4 vai 9?”.
+ * [acceptThreshold] is the share the game needed to accept this digit ([DigitRules.acceptThreshold] for its
+ * reading); null means the coach's own threshold applies.
  * [strokes] are relative to the cell's corner; [boxWidth]×[boxHeight] is the cell in the same units.
  */
 data class WrittenDigit(
@@ -18,6 +21,7 @@ data class WrittenDigit(
     val strokes: List<InkStroke> = emptyList(),
     val boxWidth: Float = 0f,
     val boxHeight: Float = 0f,
+    val acceptThreshold: Float? = null,
 )
 
 /** “Write this digit a bit more clearly?” for [digit], from answer cell [cell]. */
@@ -46,7 +50,9 @@ class ClarityCoach(
     fun afterAnswer(digits: List<WrittenDigit>): ClarityPrompt? {
         sincePrompt++
         if (shown >= maxPerSession || sincePrompt < everyAnswers) return null
-        val unsure = digits.filter { it.asked || (it.confidence != null && it.confidence < threshold) }
+        // “Unsure” means below the acceptance rule that applied to that digit, so an unscored digit the game
+        // accepted at 0.5 (ACCEPT_UNSCORED 0.45) does not prompt.
+        val unsure = digits.filter { it.asked || (it.confidence != null && it.confidence < (it.acceptThreshold ?: threshold)) }
         // The least sure digit; a digit the game had to ask about counts as least sure.
         val pick = unsure.minByOrNull { if (it.asked) -1f else it.confidence!! } ?: return null
         sincePrompt = 0
@@ -55,8 +61,8 @@ class ClarityCoach(
     }
 
     companion object {
-        /** Below this share the recogniser was unsure. Same as [fi.skillit.ink.DigitRules.ACCEPT]. */
-        const val DEFAULT_THRESHOLD = 0.6f
+        /** Below this share the recogniser was unsure, for digits that carry no [WrittenDigit.acceptThreshold]. */
+        const val DEFAULT_THRESHOLD = DigitRules.ACCEPT
     }
 }
 
@@ -88,6 +94,7 @@ data class RowInk(
             asked = reading is DigitReading.Ask,
             strokes = strokes[cell].orEmpty(),
             boxWidth = boxWidth, boxHeight = boxHeight,
+            acceptThreshold = reading?.let { DigitRules.acceptThreshold(it.scored) },
         )
     }
 }
@@ -118,5 +125,5 @@ fun writtenSince(item: String, rows: Map<Pair<String, String>, RowInk>, reported
 /** Measures the inked digits of an answer, for [LegibilityStore.record]. Cells without ink or size are skipped. */
 fun List<WrittenDigit>.legibility(): List<LegibilityReport> = mapNotNull {
     if (it.strokes.isEmpty() || it.boxWidth <= 0f || it.boxHeight <= 0f) null
-    else Legibility.measure(it.digit, it.strokes, it.boxWidth, it.boxHeight, it.confidence)
+    else Legibility.measure(it.digit, it.strokes, it.boxWidth, it.boxHeight, it.confidence, it.acceptThreshold ?: DigitRules.ACCEPT)
 }
