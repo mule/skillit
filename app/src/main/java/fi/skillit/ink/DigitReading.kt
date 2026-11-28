@@ -44,13 +44,15 @@ object DigitRules {
     const val MARGIN = 0.25f
     /**
      * Top-minus-second share needed to accept when ML Kit gave no scores. With rank weights, a digit at
-     * rank 1 trails the top one by only 0.25 + a sliver that shrinks with the candidate count, so [MARGIN]
-     * would accept on float rounding. 0.3 means any digit at rank 1 must ask; only digits at rank 2 or
-     * lower, or a look-alike letter at rank 1 (half weight), leave a clear enough lead. The child is never
-     * marked wrong on ambiguity: an Ask costs one tap, a wrong accept marks a right answer wrong.
+     * rank 1 trails the top one by 1/3 with two candidates (0.667 vs 0.333), and by 0.25 + a sliver that
+     * shrinks with the candidate count beyond that, so [MARGIN] would accept on float rounding. 0.35 sits
+     * above 1/3, the largest rank-0/rank-1 gap rank weights can give, so any digit at rank 1 must ask at
+     * every candidate count. Only a digit at rank 2 or lower (gap ≥ 0.375) or a look-alike letter at rank 1
+     * (half weight, gap ≥ 0.375) leaves a clear enough lead. The child is never marked wrong on ambiguity:
+     * an Ask costs one tap, a wrong accept marks a right answer wrong.
      * On the 101 samples: 92 accepted correctly, 6 asked, 1 wrong (single-candidate path), 2 unreadable.
      */
-    const val MARGIN_UNSCORED = 0.3f
+    const val MARGIN_UNSCORED = 0.35f
     const val CONFUSABLE_MARGIN = 0.4f
     const val SINGLE_ACCEPT = 0.35f
     const val ASK_FLOOR = 0.1f

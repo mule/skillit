@@ -92,8 +92,9 @@ class InkLogicTest {
     }
 
     @Test fun unscoredDigitAtRankOneAlwaysAsks() {
-        // 7 ≈ 0.5, 2 ≈ 0.25: margin 0.25 + ε for any count, below MARGIN_UNSCORED. Ask, at n = 10 and n = 25.
-        listOf(10, 25).forEach { n ->
+        // n = 2: 0.667 vs 0.333, margin 1/3, the largest a rank-1 digit can get. n ≥ 3: margin 0.25 + ε.
+        // All below MARGIN_UNSCORED, so Ask at every count.
+        listOf(2, 3, 10, 25).forEach { n ->
             val c = listOf(RawCandidate("7"), RawCandidate("2")) + List(n - 2) { RawCandidate("x") }
             assertEquals("n=$n", "Tarkoititko 2 vai 7?", (DigitRules.read(c) as DigitReading.Ask).question)
         }
