@@ -28,8 +28,9 @@ object MathFixture {
             mix("column", 4, "digits" to 2, "carries" to 1), mix("column", 4, "digits" to 3, "carries" to 1))),
         Triple(21, "Muistinumerot", listOf(mix("column", 6, "digits" to 3, "carries" to 2), mix("column", 5, "digits" to 3, "carries" to 1, "overflow" to true),
             mix("column", 5, "digits" to 2, "carries" to 1, "overflow" to true))),
-        Triple(22, "Kertominen kymmenillä allekkain", listOf(mix("column-tens", 8, "digits" to 2, "carries" to 1), mix("column-tens", 8, "digits" to 3, "carries" to 1))),
-        Triple(26, "Laskujärjestys ja sanalliset tehtävät", listOf(mix("order-of-ops", 8), mix("word", 8))),
+        // Same lesson order as the workbook: 22 is parentheses and word problems, 26 is column multiplication by tens.
+        Triple(22, "Sulkeet ja sanatehtävät", listOf(mix("order-of-ops", 8), mix("word", 8))),
+        Triple(26, "Kymmenluvulla kertominen", listOf(mix("column-tens", 8, "digits" to 2, "carries" to 1), mix("column-tens", 8, "digits" to 3, "carries" to 1))),
         Triple(27, "Kappaleen koe", listOf(mix("tables", 2), mix("tens-hundreds", 2), mix("multi-factor", 2), mix("column", 3, "digits" to 3, "carries" to 2),
             mix("column-tens", 2), mix("order-of-ops", 2), mix("word", 2), mix("missing-factor", 2, "digits" to 2))),
     )

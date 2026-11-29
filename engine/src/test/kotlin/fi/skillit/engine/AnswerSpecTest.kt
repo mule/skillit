@@ -46,6 +46,29 @@ class AnswerSpecTest {
         assertNull(spec.check(cells("r9" to 1)))
     }
 
+    @Test fun tensMultiplierUsesTheWorkbookOneRowMethod() {
+        // Workbook p. 107: 216 · 20 → write the 0 in the ones first, then 216 · 2 on the same row: 4320.
+        val spec = ColumnMultiplication.layout(25, 20)
+        spec.validate()
+        assertTrue(spec.singleRow)
+        assertEquals(1, spec.shift)
+        assertEquals(listOf("r0", "r1", "c0.2", "r2"), spec.cells.map { it.id })
+        assertEquals(listOf(0, 0, 1, 5), spec.cells.map { it.expected })
+        assertTrue(spec.cells.none { it.kind == DigitKind.PARTIAL || it.kind == DigitKind.SUM_CARRY })
+        assertTrue(spec.check(cells("r0" to 0, "r1" to 0, "r2" to 5))!!.correct)
+        // 280 · 30 = 8400 and 7 · 300 = 2100: every multiplier zero comes down first.
+        val more = ColumnMultiplication.layout(280, 30)
+        assertEquals("8400", more.cells.filter { it.kind == DigitKind.RESULT }.sortedByDescending { it.column }.joinToString("") { "${it.expected}" })
+        val hundreds = ColumnMultiplication.layout(7, 300)
+        assertEquals(listOf("r0", "r1", "r2", "r3"), hundreds.cells.map { it.id })
+        assertEquals(listOf(0, 0, 1, 2), hundreds.cells.map { it.expected })
+        // Two non-zero multiplier digits keep the partial-product layout.
+        val full = ColumnMultiplication.layout(23, 120)
+        assertFalse(full.singleRow)
+        assertEquals(0, full.shift)
+        assertTrue(full.cells.any { it.kind == DigitKind.PARTIAL })
+    }
+
     @Test fun twoDigitMultiplierLayoutHasPartialRowsSumCarriesAndTheProduct() {
         val spec = ColumnMultiplication.layout(76, 58) // 608 + 3800 = 4408
         spec.validate()

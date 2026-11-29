@@ -141,7 +141,8 @@ object MathGen {
                 answer = AnswerSpec.ColumnMultiplication.layout(a, multiplier)
                 expression = "$a * $multiplier"
                 prompt = "Laske allekkain $a · $multiplier."
-                hint = "Aloita ykkösistä ja merkitse muistinumerot."
+                hint = if (ref.family == "column-tens") "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot."
+                    else "Aloita ykkösistä ja merkitse muistinumerot."
             }
             "order-of-ops" -> {
                 val count = p.int("factorCount", 2..4, 2)
@@ -217,8 +218,10 @@ object MathGen {
                     reward.map { c -> val t = mapping.getValue(c); TableEntry.Given("${t.second} · ${t.third}") },
                     reward.mapIndexed { i, c -> val t = mapping.getValue(c); TableEntry.Blank("l$i", t.first, "${t.second} * ${t.third}") },
                 ))
-                prompt = "Ratkaise laskut ja muodosta sana: " + mapping.entries.joinToString(", ") { (c, t) -> "${t.first}=$c" }
-                hint = "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi."
+                // The pen reads digits only: the child writes each product as a number; the app shows the word at the end.
+                prompt = "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: " +
+                    mapping.entries.joinToString(", ") { (c, t) -> "${t.first}=$c" }
+                hint = "Kirjoita ruutuun laskun tulo numerona, ei kirjainta."
             }
         }
         p.finish()

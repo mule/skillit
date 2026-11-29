@@ -59,6 +59,15 @@ class ErrorClassifierTest {
         assertEquals(ErrorClass.OTHER, ErrorClassifier.classify(spec, AnswerInput.number(17), InputMethod.PAD, 0.2))
         assertThrows(IllegalArgumentException::class.java) { ErrorClassifier.classify(spec, AnswerInput.Choice("x")) }
     }
+    @Test fun tensMethodDiagnosesTheMultipliedDigitsNotTheWrittenZero() {
+        // 37 · 20 = 740: 0 written first, then 7 · 2 = 14 (4, carry 1), 3 · 2 + 1 = 7.
+        assertNull(column(37, 20, "r0" to 0, "r1" to 4, "r2" to 7))
+        assertEquals(ErrorClass.DROPPED_CARRY, column(37, 20, "r0" to 0, "r1" to 4, "r2" to 6))
+        assertEquals(ErrorClass.WRONG_TABLE_FACT, column(37, 20, "r0" to 0, "r1" to 5, "r2" to 7))
+        // Forgetting the zero gives 74: a place-value error.
+        assertEquals(ErrorClass.PLACE_VALUE_SHIFT, column(37, 20, "r0" to 4, "r1" to 7))
+    }
+
     @Test fun unshiftedPartialProductsAreAPlaceValueError() {
         // 23*5 + 23*4 = 207, instead of 23*5 + 23*40 = 1035.
         assertEquals(ErrorClass.PLACE_VALUE_SHIFT, column(23, 45, "r0" to 7, "r1" to 0, "r2" to 2))
