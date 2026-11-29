@@ -67,6 +67,10 @@ sealed interface AnswerSpec {
      */
     @Serializable @SerialName("column-multiplication")
     data class ColumnMultiplication(val factors: List<Int>, val cells: List<DigitCell>) : AnswerSpec {
+        /** Zeros of the multiplier written straight into the result before multiplying (234 · 20); see [zeroShift]. */
+        val shift: Int get() = zeroShift(factors[1])
+        /** One result row and no partial products: a one-digit multiplier, or one digit followed by zeros. */
+        val singleRow: Boolean get() = factors[1] / pow10(shift) < 10
         override fun validate() {
             require(factors.size == 2 && factors.all { it in 1..99_999 }) { "Column multiplication needs two factors 1..99999" }
             require(factors[0].toLong() * factors[1] <= Int.MAX_VALUE) { "Product is too large" }
@@ -91,19 +95,23 @@ sealed interface AnswerSpec {
              * Standard layout, cells in solving order. Ids: `p{row}.{col}` partial-product digit, `c{row}.{col}`
              * carry written above column `col` while multiplying by multiplier digit `row`, `s{col}` carry
              * while adding the partial products, `r{col}` result digit. Column 0 is the ones place.
-             * A one-digit multiplier has no partial rows: its digits are the result.
+             * A one-digit multiplier has no partial rows: its digits are the result. A multiplier that is one digit
+             * followed by zeros (20, 300) is the workbook's tens method (Kymmenluvulla kertominen): the zeros go
+             * straight into the result first, then the multiplicand is multiplied by the digit on the same row.
              */
             fun layout(multiplicand: Int, multiplier: Int): ColumnMultiplication {
                 require(multiplicand > 0 && multiplier > 0)
+                val shift = zeroShift(multiplier)
                 val top = multiplicand.toString().reversed().map { it - '0' }
-                val bottom = multiplier.toString().reversed().map { it - '0' }
+                val bottom = (multiplier / pow10(shift)).toString().reversed().map { it - '0' }
                 val cells = mutableListOf<DigitCell>()
                 val single = bottom.size == 1
+                repeat(shift) { column -> cells += DigitCell("r$column", DigitKind.RESULT, 0, column, 0) }
                 bottom.forEachIndexed { row, digit ->
                     var carry = 0
                     val partial = (multiplicand.toLong() * digit).toString().reversed().map { it - '0' }
                     partial.forEachIndexed { i, value ->
-                        val column = row + i
+                        val column = row + i + shift
                         cells += if (single) DigitCell("r$column", DigitKind.RESULT, 0, column, value)
                             else DigitCell("p$row.$column", DigitKind.PARTIAL, row, column, value)
                         if (i < top.size) {
@@ -125,6 +133,16 @@ sealed interface AnswerSpec {
                     }
                 }
                 return ColumnMultiplication(listOf(multiplicand, multiplier), cells)
+            }
+            /**
+             * How many trailing zeros of [multiplier] are written straight into the result: all of them when the
+             * rest is one digit (20 → 1, 300 → 2), otherwise none (a full partial-product layout, as for 120).
+             */
+            fun zeroShift(multiplier: Int): Int {
+                var rest = multiplier
+                var zeros = 0
+                while (rest >= 10 && rest % 10 == 0) { rest /= 10; zeros++ }
+                return if (rest < 10) zeros else 0
             }
             private fun pow10(n: Int) = (1..n).fold(1L) { acc, _ -> acc * 10 }
             private fun digitAt(value: Long, column: Int) = ((value / pow10(column)) % 10).toInt()

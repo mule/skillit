@@ -174,7 +174,7 @@ fun ColumnMultiplicationBoard(kind: BoardKind.Column, draft: AnswerDraft, cellOf
     val inputs = kind.cells.associateBy { it.id }
     val width = maxOf(spec.cells.maxOf { it.column } + 1, top.toString().length, bottom.toString().length) + 1 // +1: the "·" column
     val active = draft.activeCell()?.let { cells[it.id] }
-    val single = bottom < 10
+    val single = spec.singleRow // 234 · 5 and the workbook's tens method 234 · 20: one result row, no partial products
     // Each grid row: column index → a given digit (text) or an input cell (cell id). null = a line.
     val rows = buildList<Map<Int, Pair<String?, String?>>?> {
         fun cellRow(filter: (fi.skillit.engine.DigitCell) -> Boolean) {

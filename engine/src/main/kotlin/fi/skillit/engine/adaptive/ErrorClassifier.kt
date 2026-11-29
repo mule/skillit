@@ -36,16 +36,18 @@ object ErrorClassifier {
                 else when (cell.kind) {
                     DigitKind.CARRY, DigitKind.SUM_CARRY -> values[cell.id] == 0 && cell.expected > 0
                     DigitKind.PARTIAL, DigitKind.RESULT -> {
-                        val single = spec.factors[1] < 10
-                        if (cell.kind == DigitKind.RESULT && !single) {
+                        val single = spec.singleRow
+                        val shift = if (single) spec.shift else 0
+                        if (cell.column < shift) false // a zero written down from the multiplier: no multiplying, no carry
+                        else if (cell.kind == DigitKind.RESULT && !single) {
                             val partials = layout.filter { it.kind == DigitKind.PARTIAL && it.column == cell.column }
                             val incoming = layout.find { it.kind == DigitKind.SUM_CARRY && it.column == cell.column }?.expected ?: 0
                             incoming > 0 && values[cell.id] == partials.sumOf { it.expected } % 10
                         } else {
-                            val i = cell.column - cell.row
+                            val i = cell.column - cell.row - shift
                             val incoming = layout.find { it.kind == DigitKind.CARRY && it.row == cell.row && it.column == cell.column }?.expected ?: 0
                             val topDigit = ((spec.factors[0] / pow10(i)) % 10).toInt()
-                            val bottomDigit = ((spec.factors[1] / pow10(cell.row)) % 10).toInt()
+                            val bottomDigit = ((spec.factors[1] / pow10(cell.row + shift)) % 10).toInt()
                             incoming > 0 && values[cell.id] == topDigit * bottomDigit % 10
                         }
                     }
@@ -53,8 +55,9 @@ object ErrorClassifier {
             }
             if (carryDropped) return ErrorClass.DROPPED_CARRY
             // A wrong units multiplication digit has no incoming carry to confuse the diagnosis.
-            if (spec.cells.any { (it.kind == DigitKind.PARTIAL || it.kind == DigitKind.RESULT && spec.factors[1] < 10) &&
-                    it.column == it.row && values[it.id] != null && values[it.id] != it.expected })
+            val unitsColumn = if (spec.singleRow) spec.shift else 0
+            if (spec.cells.any { (it.kind == DigitKind.PARTIAL || it.kind == DigitKind.RESULT && spec.singleRow) &&
+                    it.column == it.row + unitsColumn && values[it.id] != null && values[it.id] != it.expected })
                 return ErrorClass.WRONG_TABLE_FACT
         } else {
             if (check.cells.any { it.given != null && shifted(it.expected.toLong(), it.given.toLong()) })

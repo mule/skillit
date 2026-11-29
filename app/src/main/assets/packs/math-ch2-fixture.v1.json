@@ -1253,8 +1253,8 @@
                 },
                 {
                     "id": "letter-code-s9-045cd6bf19c6",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 8=S, 40=A, 25=U, 12=N",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 8=S, 40=A, 25=U, 12=N",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -1325,8 +1325,8 @@
                 },
                 {
                     "id": "letter-code-sa-b71e6b338bf5",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 10=T, 42=Ä, 27=H, 20=I",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 10=T, 42=Ä, 27=H, 20=I",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -1689,8 +1689,8 @@
                 },
                 {
                     "id": "letter-code-sr-045cd6bf19c6",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 56=S, 49=A, 24=U, 48=N",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 56=S, 49=A, 24=U, 48=N",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -1761,8 +1761,8 @@
                 },
                 {
                     "id": "letter-code-ss-b71e6b338bf5",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 12=T, 4=Ä, 32=H, 56=I",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 12=T, 4=Ä, 32=H, 56=I",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -2116,8 +2116,8 @@
                 },
                 {
                     "id": "letter-code-t9-b71e6b338bf5",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 4=T, 48=Ä, 18=H, 36=I",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 4=T, 48=Ä, 18=H, 36=I",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -2188,8 +2188,8 @@
                 },
                 {
                     "id": "letter-code-ta-215e3509405e",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 9=K, 27=I, 48=S, 25=A",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 9=K, 27=I, 48=S, 25=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -3039,8 +3039,8 @@
                 },
                 {
                     "id": "letter-code-tr-215e3509405e",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 24=K, 64=I, 48=S, 21=A",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 24=K, 64=I, 48=S, 21=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -3111,8 +3111,8 @@
                 },
                 {
                     "id": "letter-code-ts-3aadbd6fa06d",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 72=K, 32=O, 10=I, 30=R, 64=A",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 72=K, 32=O, 10=I, 30=R, 64=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -4188,8 +4188,8 @@
                 },
                 {
                     "id": "letter-code-u9-3aadbd6fa06d",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 54=K, 64=O, 30=I, 49=R, 6=A",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 54=K, 64=O, 30=I, 49=R, 6=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -4260,8 +4260,8 @@
                 },
                 {
                     "id": "letter-code-ua-045cd6bf19c6",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 6=S, 10=A, 4=U, 49=N",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 6=S, 10=A, 4=U, 49=N",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -4334,7 +4334,7 @@
         },
         {
             "id": "lesson-22",
-            "title": "Kertominen kymmenillä allekkain",
+            "title": "Sulkeet ja sanatehtävät",
             "sourceRef": {
                 "chapter": 2,
                 "lesson": 22,
@@ -4342,1417 +4342,305 @@
             },
             "exercises": [
                 {
-                    "id": "column-tens-ub-51cec6bfc6e0",
-                    "prompt": "Laske allekkain 25 · 20.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "order-of-ops-ub-44136fa355b3",
+                    "prompt": "Laske vaiheittain 1 + 5 · (6 + 2).",
+                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            25,
-                            20
+                        "type": "steps",
+                        "values": [
+                            8,
+                            40,
+                            41
                         ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 5,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 5,
-                                "required": true
-                            }
-                        ]
+                        "labels": []
                     },
-                    "expression": "25 * 20",
+                    "expression": "1 + 5 * (6 + 2)",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 2,
-                            "carries": 1
-                        },
+                        "family": "order-of-ops",
+                        "params": {},
                         "seed": 1091
                     }
                 },
                 {
-                    "id": "column-tens-uc-51cec6bfc6e0",
-                    "prompt": "Laske allekkain 25 · 20.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "order-of-ops-uc-44136fa355b3",
+                    "prompt": "Laske vaiheittain 4 + 5 · (5 + 7).",
+                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            25,
-                            20
+                        "type": "steps",
+                        "values": [
+                            12,
+                            60,
+                            64
                         ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 5,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 5,
-                                "required": true
-                            }
-                        ]
+                        "labels": []
                     },
-                    "expression": "25 * 20",
+                    "expression": "4 + 5 * (5 + 7)",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 2,
-                            "carries": 1
-                        },
+                        "family": "order-of-ops",
+                        "params": {},
                         "seed": 1092
                     }
                 },
                 {
-                    "id": "column-tens-ud-51cec6bfc6e0",
-                    "prompt": "Laske allekkain 37 · 20.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "order-of-ops-ud-44136fa355b3",
+                    "prompt": "Laske vaiheittain 5 + 3 · (6 + 3).",
+                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            37,
-                            20
+                        "type": "steps",
+                        "values": [
+                            9,
+                            27,
+                            32
                         ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 4,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 7,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 4,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 7,
-                                "required": true
-                            }
-                        ]
+                        "labels": []
                     },
-                    "expression": "37 * 20",
+                    "expression": "5 + 3 * (6 + 3)",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 2,
-                            "carries": 1
-                        },
+                        "family": "order-of-ops",
+                        "params": {},
                         "seed": 1093
                     }
                 },
                 {
-                    "id": "column-tens-ue-51cec6bfc6e0",
-                    "prompt": "Laske allekkain 15 · 40.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "order-of-ops-ue-44136fa355b3",
+                    "prompt": "Laske vaiheittain 3 + 8 · (2 + 6).",
+                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            15,
-                            40
+                        "type": "steps",
+                        "values": [
+                            8,
+                            64,
+                            67
                         ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 2,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 6,
-                                "required": true
-                            }
-                        ]
+                        "labels": []
                     },
-                    "expression": "15 * 40",
+                    "expression": "3 + 8 * (2 + 6)",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 2,
-                            "carries": 1
-                        },
+                        "family": "order-of-ops",
+                        "params": {},
                         "seed": 1094
                     }
                 },
                 {
-                    "id": "column-tens-uf-51cec6bfc6e0",
-                    "prompt": "Laske allekkain 18 · 20.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "order-of-ops-uf-44136fa355b3",
+                    "prompt": "Laske vaiheittain 4 + 6 · (3 + 2).",
+                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            18,
-                            20
+                        "type": "steps",
+                        "values": [
+                            5,
+                            30,
+                            34
                         ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 3,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 3,
-                                "required": true
-                            }
-                        ]
+                        "labels": []
                     },
-                    "expression": "18 * 20",
+                    "expression": "4 + 6 * (3 + 2)",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 2,
-                            "carries": 1
-                        },
+                        "family": "order-of-ops",
+                        "params": {},
                         "seed": 1095
                     }
                 },
                 {
-                    "id": "column-tens-ug-51cec6bfc6e0",
-                    "prompt": "Laske allekkain 17 · 50.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "order-of-ops-ug-44136fa355b3",
+                    "prompt": "Laske vaiheittain 6 + 6 · (2 + 7).",
+                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            17,
-                            50
+                        "type": "steps",
+                        "values": [
+                            9,
+                            54,
+                            60
                         ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 5,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 3,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 8,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 5,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 8,
-                                "required": true
-                            }
-                        ]
+                        "labels": []
                     },
-                    "expression": "17 * 50",
+                    "expression": "6 + 6 * (2 + 7)",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 2,
-                            "carries": 1
-                        },
+                        "family": "order-of-ops",
+                        "params": {},
                         "seed": 1096
                     }
                 },
                 {
-                    "id": "column-tens-uh-51cec6bfc6e0",
-                    "prompt": "Laske allekkain 25 · 20.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "order-of-ops-uh-44136fa355b3",
+                    "prompt": "Laske vaiheittain 7 + 5 · (3 + 3).",
+                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            25,
-                            20
+                        "type": "steps",
+                        "values": [
+                            6,
+                            30,
+                            37
                         ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 5,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 5,
-                                "required": true
-                            }
-                        ]
+                        "labels": []
                     },
-                    "expression": "25 * 20",
+                    "expression": "7 + 5 * (3 + 3)",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 2,
-                            "carries": 1
-                        },
+                        "family": "order-of-ops",
+                        "params": {},
                         "seed": 1097
                     }
                 },
                 {
-                    "id": "column-tens-ui-51cec6bfc6e0",
-                    "prompt": "Laske allekkain 12 · 80.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "order-of-ops-ui-44136fa355b3",
+                    "prompt": "Laske vaiheittain 5 + 2 · (7 + 6).",
+                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            12,
-                            80
+                        "type": "steps",
+                        "values": [
+                            13,
+                            26,
+                            31
                         ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 9,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 9,
-                                "required": true
-                            }
-                        ]
+                        "labels": []
                     },
-                    "expression": "12 * 80",
+                    "expression": "5 + 2 * (7 + 6)",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 2,
-                            "carries": 1
-                        },
+                        "family": "order-of-ops",
+                        "params": {},
                         "seed": 1098
                     }
                 },
                 {
-                    "id": "column-tens-uj-25a1f73fd8e8",
-                    "prompt": "Laske allekkain 127 · 30.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "word-uj-44136fa355b3",
+                    "prompt": "Luet 9 sivua viikossa 5 viikon ajan. Kuinka monta sivua luet?",
+                    "hint": "Kerro luvut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            127,
-                            30
-                        ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 1,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 2,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 8,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 3,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 1,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 8,
-                                "required": true
-                            },
-                            {
-                                "id": "r3",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 3,
-                                "expected": 3,
-                                "required": true
-                            }
-                        ]
+                        "type": "numeric",
+                        "expected": 45
                     },
-                    "expression": "127 * 30",
+                    "expression": "5 * 9",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 3,
-                            "carries": 1
-                        },
+                        "family": "word",
+                        "params": {},
                         "seed": 1099
                     }
                 },
                 {
-                    "id": "column-tens-uk-25a1f73fd8e8",
-                    "prompt": "Laske allekkain 119 · 50.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "word-uk-44136fa355b3",
+                    "prompt": "Yksi peli maksaa 7 euroa. Kuinka paljon 8 peliä maksaa?",
+                    "hint": "Kerro luvut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            119,
-                            50
-                        ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 5,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 4,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 9,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 5,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 5,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 9,
-                                "required": true
-                            },
-                            {
-                                "id": "r3",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 3,
-                                "expected": 5,
-                                "required": true
-                            }
-                        ]
+                        "type": "numeric",
+                        "expected": 56
                     },
-                    "expression": "119 * 50",
+                    "expression": "8 * 7",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 3,
-                            "carries": 1
-                        },
+                        "family": "word",
+                        "params": {},
                         "seed": 1100
                     }
                 },
                 {
-                    "id": "column-tens-ul-25a1f73fd8e8",
-                    "prompt": "Laske allekkain 231 · 40.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "word-ul-44136fa355b3",
+                    "prompt": "Luet 9 sivua viikossa 2 viikon ajan. Kuinka monta sivua luet?",
+                    "hint": "Kerro luvut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            231,
-                            40
-                        ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 4,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 2,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 9,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 4,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 2,
-                                "required": true
-                            },
-                            {
-                                "id": "r3",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 3,
-                                "expected": 9,
-                                "required": true
-                            }
-                        ]
+                        "type": "numeric",
+                        "expected": 18
                     },
-                    "expression": "231 * 40",
+                    "expression": "2 * 9",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 3,
-                            "carries": 1
-                        },
+                        "family": "word",
+                        "params": {},
                         "seed": 1101
                     }
                 },
                 {
-                    "id": "column-tens-um-25a1f73fd8e8",
-                    "prompt": "Laske allekkain 173 · 20.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "word-um-44136fa355b3",
+                    "prompt": "Pakkauksia on 3. Jokaisessa on 5 kynää. Kuinka monta kynää on yhteensä?",
+                    "hint": "Kerro luvut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            173,
-                            20
-                        ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 4,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 3,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 4,
-                                "required": true
-                            },
-                            {
-                                "id": "r3",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 3,
-                                "expected": 3,
-                                "required": true
-                            }
-                        ]
+                        "type": "numeric",
+                        "expected": 15
                     },
-                    "expression": "173 * 20",
+                    "expression": "3 * 5",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 3,
-                            "carries": 1
-                        },
+                        "family": "word",
+                        "params": {},
                         "seed": 1102
                     }
                 },
                 {
-                    "id": "column-tens-un-25a1f73fd8e8",
-                    "prompt": "Laske allekkain 335 · 20.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "word-un-44136fa355b3",
+                    "prompt": "Yksi peli maksaa 6 euroa. Kuinka paljon 5 peliä maksaa?",
+                    "hint": "Kerro luvut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            335,
-                            20
-                        ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 7,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 7,
-                                "required": true
-                            },
-                            {
-                                "id": "r3",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 3,
-                                "expected": 6,
-                                "required": true
-                            }
-                        ]
+                        "type": "numeric",
+                        "expected": 30
                     },
-                    "expression": "335 * 20",
+                    "expression": "5 * 6",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 3,
-                            "carries": 1
-                        },
+                        "family": "word",
+                        "params": {},
                         "seed": 1103
                     }
                 },
                 {
-                    "id": "column-tens-uo-25a1f73fd8e8",
-                    "prompt": "Laske allekkain 120 · 50.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "word-uo-44136fa355b3",
+                    "prompt": "Yksi peli maksaa 9 euroa. Kuinka paljon 3 peliä maksaa?",
+                    "hint": "Kerro luvut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            120,
-                            50
-                        ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 6,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r3",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 3,
-                                "expected": 6,
-                                "required": true
-                            }
-                        ]
+                        "type": "numeric",
+                        "expected": 27
                     },
-                    "expression": "120 * 50",
+                    "expression": "3 * 9",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 3,
-                            "carries": 1
-                        },
+                        "family": "word",
+                        "params": {},
                         "seed": 1104
                     }
                 },
                 {
-                    "id": "column-tens-up-25a1f73fd8e8",
-                    "prompt": "Laske allekkain 232 · 40.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "word-up-44136fa355b3",
+                    "prompt": "Luet 3 sivua viikossa 6 viikon ajan. Kuinka monta sivua luet?",
+                    "hint": "Kerro luvut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            232,
-                            40
-                        ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 8,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 2,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 9,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 8,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 2,
-                                "required": true
-                            },
-                            {
-                                "id": "r3",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 3,
-                                "expected": 9,
-                                "required": true
-                            }
-                        ]
+                        "type": "numeric",
+                        "expected": 18
                     },
-                    "expression": "232 * 40",
+                    "expression": "6 * 3",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 3,
-                            "carries": 1
-                        },
+                        "family": "word",
+                        "params": {},
                         "seed": 1105
                     }
                 },
                 {
-                    "id": "column-tens-uq-25a1f73fd8e8",
-                    "prompt": "Laske allekkain 173 · 30.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "id": "word-uq-44136fa355b3",
+                    "prompt": "Pakkauksia on 7. Jokaisessa on 7 kynää. Kuinka monta kynää on yhteensä?",
+                    "hint": "Kerro luvut.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "column-multiplication",
-                        "factors": [
-                            173,
-                            30
-                        ],
-                        "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 9,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 1,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 2,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 5,
-                                "required": true
-                            },
-                            {
-                                "id": "r0",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "r1",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 1,
-                                "expected": 9,
-                                "required": true
-                            },
-                            {
-                                "id": "r2",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 2,
-                                "expected": 1,
-                                "required": true
-                            },
-                            {
-                                "id": "r3",
-                                "kind": "result",
-                                "row": 0,
-                                "column": 3,
-                                "expected": 5,
-                                "required": true
-                            }
-                        ]
+                        "type": "numeric",
+                        "expected": 49
                     },
-                    "expression": "173 * 30",
+                    "expression": "7 * 7",
                     "generator": {
-                        "family": "column-tens",
-                        "params": {
-                            "digits": 3,
-                            "carries": 1
-                        },
+                        "family": "word",
+                        "params": {},
                         "seed": 1106
                     }
                 },
                 {
                     "id": "letter-code-ur-045cd6bf19c6",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 56=S, 14=A, 8=U, 20=N",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 56=S, 14=A, 8=U, 20=N",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -5823,8 +4711,8 @@
                 },
                 {
                     "id": "letter-code-us-b71e6b338bf5",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 18=T, 15=Ä, 10=H, 25=I",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 18=T, 15=Ä, 10=H, 25=I",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -5897,7 +4785,7 @@
         },
         {
             "id": "lesson-26",
-            "title": "Laskujärjestys ja sanalliset tehtävät",
+            "title": "Kymmenluvulla kertominen",
             "sourceRef": {
                 "chapter": 2,
                 "lesson": 26,
@@ -5905,305 +4793,969 @@
             },
             "exercises": [
                 {
-                    "id": "order-of-ops-ut-44136fa355b3",
-                    "prompt": "Laske vaiheittain 5 + 5 · (8 + 3).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "id": "column-tens-ut-51cec6bfc6e0",
+                    "prompt": "Laske allekkain 25 · 30.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "steps",
-                        "values": [
-                            11,
-                            55,
-                            60
+                        "type": "column-multiplication",
+                        "factors": [
+                            25,
+                            30
                         ],
-                        "labels": []
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 5,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 7,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "5 + 5 * (8 + 3)",
+                    "expression": "25 * 30",
                     "generator": {
-                        "family": "order-of-ops",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 2,
+                            "carries": 1
+                        },
                         "seed": 1109
                     }
                 },
                 {
-                    "id": "order-of-ops-uu-44136fa355b3",
-                    "prompt": "Laske vaiheittain 3 + 9 · (4 + 8).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "id": "column-tens-uu-51cec6bfc6e0",
+                    "prompt": "Laske allekkain 13 · 40.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "steps",
-                        "values": [
-                            12,
-                            108,
-                            111
+                        "type": "column-multiplication",
+                        "factors": [
+                            13,
+                            40
                         ],
-                        "labels": []
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 2,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 5,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "3 + 9 * (4 + 8)",
+                    "expression": "13 * 40",
                     "generator": {
-                        "family": "order-of-ops",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 2,
+                            "carries": 1
+                        },
                         "seed": 1110
                     }
                 },
                 {
-                    "id": "order-of-ops-uv-44136fa355b3",
-                    "prompt": "Laske vaiheittain 4 + 8 · (6 + 2).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "id": "column-tens-uv-51cec6bfc6e0",
+                    "prompt": "Laske allekkain 15 · 50.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "steps",
-                        "values": [
-                            8,
-                            64,
-                            68
+                        "type": "column-multiplication",
+                        "factors": [
+                            15,
+                            50
                         ],
-                        "labels": []
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 5,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 2,
+                                "required": false
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 7,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "4 + 8 * (6 + 2)",
+                    "expression": "15 * 50",
                     "generator": {
-                        "family": "order-of-ops",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 2,
+                            "carries": 1
+                        },
                         "seed": 1111
                     }
                 },
                 {
-                    "id": "order-of-ops-uw-44136fa355b3",
-                    "prompt": "Laske vaiheittain 6 + 8 · (4 + 7).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "id": "column-tens-uw-51cec6bfc6e0",
+                    "prompt": "Laske allekkain 15 · 40.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "steps",
-                        "values": [
-                            11,
-                            88,
-                            94
+                        "type": "column-multiplication",
+                        "factors": [
+                            15,
+                            40
                         ],
-                        "labels": []
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 2,
+                                "required": false
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 6,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "6 + 8 * (4 + 7)",
+                    "expression": "15 * 40",
                     "generator": {
-                        "family": "order-of-ops",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 2,
+                            "carries": 1
+                        },
                         "seed": 1112
                     }
                 },
                 {
-                    "id": "order-of-ops-ux-44136fa355b3",
-                    "prompt": "Laske vaiheittain 7 + 6 · (6 + 3).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "id": "column-tens-ux-51cec6bfc6e0",
+                    "prompt": "Laske allekkain 18 · 20.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "steps",
-                        "values": [
-                            9,
-                            54,
-                            61
+                        "type": "column-multiplication",
+                        "factors": [
+                            18,
+                            20
                         ],
-                        "labels": []
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 6,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 3,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "7 + 6 * (6 + 3)",
+                    "expression": "18 * 20",
                     "generator": {
-                        "family": "order-of-ops",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 2,
+                            "carries": 1
+                        },
                         "seed": 1113
                     }
                 },
                 {
-                    "id": "order-of-ops-uy-44136fa355b3",
-                    "prompt": "Laske vaiheittain 5 + 3 · (2 + 8).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "id": "column-tens-uy-51cec6bfc6e0",
+                    "prompt": "Laske allekkain 37 · 20.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "steps",
-                        "values": [
-                            10,
-                            30,
-                            35
+                        "type": "column-multiplication",
+                        "factors": [
+                            37,
+                            20
                         ],
-                        "labels": []
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 4,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 7,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "5 + 3 * (2 + 8)",
+                    "expression": "37 * 20",
                     "generator": {
-                        "family": "order-of-ops",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 2,
+                            "carries": 1
+                        },
                         "seed": 1114
                     }
                 },
                 {
-                    "id": "order-of-ops-uz-44136fa355b3",
-                    "prompt": "Laske vaiheittain 6 + 9 · (3 + 2).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "id": "column-tens-uz-51cec6bfc6e0",
+                    "prompt": "Laske allekkain 13 · 40.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "steps",
-                        "values": [
-                            5,
-                            45,
-                            51
+                        "type": "column-multiplication",
+                        "factors": [
+                            13,
+                            40
                         ],
-                        "labels": []
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 2,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 5,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "6 + 9 * (3 + 2)",
+                    "expression": "13 * 40",
                     "generator": {
-                        "family": "order-of-ops",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 2,
+                            "carries": 1
+                        },
                         "seed": 1115
                     }
                 },
                 {
-                    "id": "order-of-ops-v0-44136fa355b3",
-                    "prompt": "Laske vaiheittain 9 + 9 · (2 + 7).",
-                    "hint": "Laske ensin sulut, sitten kertolaskut ja lopuksi yhteenlaskut.",
+                    "id": "column-tens-v0-51cec6bfc6e0",
+                    "prompt": "Laske allekkain 13 · 40.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "steps",
-                        "values": [
-                            9,
-                            81,
-                            90
+                        "type": "column-multiplication",
+                        "factors": [
+                            13,
+                            40
                         ],
-                        "labels": []
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 2,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 5,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "9 + 9 * (2 + 7)",
+                    "expression": "13 * 40",
                     "generator": {
-                        "family": "order-of-ops",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 2,
+                            "carries": 1
+                        },
                         "seed": 1116
                     }
                 },
                 {
-                    "id": "word-v1-44136fa355b3",
-                    "prompt": "Luet 3 sivua viikossa 7 viikon ajan. Kuinka monta sivua luet?",
-                    "hint": "Kerro luvut.",
+                    "id": "column-tens-v1-25a1f73fd8e8",
+                    "prompt": "Laske allekkain 145 · 20.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "numeric",
-                        "expected": 21
+                        "type": "column-multiplication",
+                        "factors": [
+                            145,
+                            20
+                        ],
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 9,
+                                "required": true
+                            },
+                            {
+                                "id": "r3",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 2,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "7 * 3",
+                    "expression": "145 * 20",
                     "generator": {
-                        "family": "word",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 3,
+                            "carries": 1
+                        },
                         "seed": 1117
                     }
                 },
                 {
-                    "id": "word-v2-44136fa355b3",
-                    "prompt": "Yksi peli maksaa 7 euroa. Kuinka paljon 9 peliä maksaa?",
-                    "hint": "Kerro luvut.",
+                    "id": "column-tens-v2-25a1f73fd8e8",
+                    "prompt": "Laske allekkain 112 · 80.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "numeric",
-                        "expected": 63
+                        "type": "column-multiplication",
+                        "factors": [
+                            112,
+                            80
+                        ],
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 6,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 9,
+                                "required": true
+                            },
+                            {
+                                "id": "r3",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 8,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "9 * 7",
+                    "expression": "112 * 80",
                     "generator": {
-                        "family": "word",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 3,
+                            "carries": 1
+                        },
                         "seed": 1118
                     }
                 },
                 {
-                    "id": "word-v3-44136fa355b3",
-                    "prompt": "Yksi peli maksaa 8 euroa. Kuinka paljon 3 peliä maksaa?",
-                    "hint": "Kerro luvut.",
+                    "id": "column-tens-v3-25a1f73fd8e8",
+                    "prompt": "Laske allekkain 213 · 40.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "numeric",
-                        "expected": 24
+                        "type": "column-multiplication",
+                        "factors": [
+                            213,
+                            40
+                        ],
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 2,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 5,
+                                "required": true
+                            },
+                            {
+                                "id": "r3",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 8,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "3 * 8",
+                    "expression": "213 * 40",
                     "generator": {
-                        "family": "word",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 3,
+                            "carries": 1
+                        },
                         "seed": 1119
                     }
                 },
                 {
-                    "id": "word-v4-44136fa355b3",
-                    "prompt": "Pakkauksia on 3. Jokaisessa on 3 kynää. Kuinka monta kynää on yhteensä?",
-                    "hint": "Kerro luvut.",
+                    "id": "column-tens-v4-25a1f73fd8e8",
+                    "prompt": "Laske allekkain 106 · 30.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "numeric",
-                        "expected": 9
+                        "type": "column-multiplication",
+                        "factors": [
+                            106,
+                            30
+                        ],
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 8,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": true
+                            },
+                            {
+                                "id": "r3",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 3,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "3 * 3",
+                    "expression": "106 * 30",
                     "generator": {
-                        "family": "word",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 3,
+                            "carries": 1
+                        },
                         "seed": 1120
                     }
                 },
                 {
-                    "id": "word-v5-44136fa355b3",
-                    "prompt": "Yksi peli maksaa 4 euroa. Kuinka paljon 5 peliä maksaa?",
-                    "hint": "Kerro luvut.",
+                    "id": "column-tens-v5-25a1f73fd8e8",
+                    "prompt": "Laske allekkain 184 · 20.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "numeric",
-                        "expected": 20
+                        "type": "column-multiplication",
+                        "factors": [
+                            184,
+                            20
+                        ],
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 8,
+                                "required": true
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 6,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.3",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
+                                "id": "r3",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 3,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "5 * 4",
+                    "expression": "184 * 20",
                     "generator": {
-                        "family": "word",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 3,
+                            "carries": 1
+                        },
                         "seed": 1121
                     }
                 },
                 {
-                    "id": "word-v6-44136fa355b3",
-                    "prompt": "Luet 8 sivua viikossa 6 viikon ajan. Kuinka monta sivua luet?",
-                    "hint": "Kerro luvut.",
+                    "id": "column-tens-v6-25a1f73fd8e8",
+                    "prompt": "Laske allekkain 136 · 20.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "numeric",
-                        "expected": 48
+                        "type": "column-multiplication",
+                        "factors": [
+                            136,
+                            20
+                        ],
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 2,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 7,
+                                "required": true
+                            },
+                            {
+                                "id": "r3",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 2,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "6 * 8",
+                    "expression": "136 * 20",
                     "generator": {
-                        "family": "word",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 3,
+                            "carries": 1
+                        },
                         "seed": 1122
                     }
                 },
                 {
-                    "id": "word-v7-44136fa355b3",
-                    "prompt": "Pakkauksia on 9. Jokaisessa on 9 kynää. Kuinka monta kynää on yhteensä?",
-                    "hint": "Kerro luvut.",
+                    "id": "column-tens-v7-25a1f73fd8e8",
+                    "prompt": "Laske allekkain 262 · 20.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "numeric",
-                        "expected": 81
+                        "type": "column-multiplication",
+                        "factors": [
+                            262,
+                            20
+                        ],
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 4,
+                                "required": true
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 2,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.3",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
+                                "id": "r3",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 5,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "9 * 9",
+                    "expression": "262 * 20",
                     "generator": {
-                        "family": "word",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 3,
+                            "carries": 1
+                        },
                         "seed": 1123
                     }
                 },
                 {
-                    "id": "word-v8-44136fa355b3",
-                    "prompt": "Pakkauksia on 3. Jokaisessa on 8 kynää. Kuinka monta kynää on yhteensä?",
-                    "hint": "Kerro luvut.",
+                    "id": "column-tens-v8-25a1f73fd8e8",
+                    "prompt": "Laske allekkain 247 · 20.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
-                        "type": "numeric",
-                        "expected": 24
+                        "type": "column-multiplication",
+                        "factors": [
+                            247,
+                            20
+                        ],
+                        "cells": [
+                            {
+                                "id": "r0",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 0,
+                                "expected": 0,
+                                "required": true
+                            },
+                            {
+                                "id": "r1",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 1,
+                                "expected": 4,
+                                "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
+                            },
+                            {
+                                "id": "r2",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 9,
+                                "required": true
+                            },
+                            {
+                                "id": "r3",
+                                "kind": "result",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 4,
+                                "required": true
+                            }
+                        ]
                     },
-                    "expression": "3 * 8",
+                    "expression": "247 * 20",
                     "generator": {
-                        "family": "word",
-                        "params": {},
+                        "family": "column-tens",
+                        "params": {
+                            "digits": 3,
+                            "carries": 1
+                        },
                         "seed": 1124
                     }
                 },
                 {
                     "id": "letter-code-v9-045cd6bf19c6",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 24=S, 12=A, 6=U, 10=N",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 24=S, 12=A, 6=U, 10=N",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -6274,8 +5826,8 @@
                 },
                 {
                     "id": "letter-code-va-b71e6b338bf5",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 6=T, 36=Ä, 15=H, 63=I",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 6=T, 36=Ä, 15=H, 63=I",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -6754,7 +6306,7 @@
                 {
                     "id": "column-tens-vk-44136fa355b3",
                     "prompt": "Laske allekkain 317 · 30.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -6763,46 +6315,6 @@
                             30
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 1,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 2,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 5,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 9,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -6818,6 +6330,14 @@
                                 "column": 1,
                                 "expected": 1,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 2,
+                                "required": false
                             },
                             {
                                 "id": "r2",
@@ -6847,7 +6367,7 @@
                 {
                     "id": "column-tens-vl-44136fa355b3",
                     "prompt": "Laske allekkain 116 · 20.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -6856,46 +6376,6 @@
                             20
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 2,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.2",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 1,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 3,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 2,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -6911,6 +6391,14 @@
                                 "column": 1,
                                 "expected": 2,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.2",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 2,
+                                "expected": 1,
+                                "required": false
                             },
                             {
                                 "id": "r2",
@@ -7057,8 +6545,8 @@
                 },
                 {
                     "id": "letter-code-vs-b71e6b338bf5",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 20=T, 48=Ä, 40=H, 15=I",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 20=T, 48=Ä, 40=H, 15=I",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -7129,8 +6617,8 @@
                 },
                 {
                     "id": "letter-code-vt-215e3509405e",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 45=K, 48=I, 54=S, 9=A",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 45=K, 48=I, 54=S, 9=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",

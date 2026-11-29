@@ -169,7 +169,7 @@
                 {
                     "id": "column-tens-4-44136fa355b3",
                     "prompt": "Laske allekkain 271 · 30.",
-                    "hint": "Aloita ykkösistä ja merkitse muistinumerot.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla ja merkitse muistinumerot.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "column-multiplication",
@@ -178,46 +178,6 @@
                             30
                         ],
                         "cells": [
-                            {
-                                "id": "p0.0",
-                                "kind": "partial",
-                                "row": 0,
-                                "column": 0,
-                                "expected": 0,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.1",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 1,
-                                "expected": 3,
-                                "required": true
-                            },
-                            {
-                                "id": "p1.2",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 2,
-                                "expected": 1,
-                                "required": true
-                            },
-                            {
-                                "id": "c1.3",
-                                "kind": "carry",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 2,
-                                "required": false
-                            },
-                            {
-                                "id": "p1.3",
-                                "kind": "partial",
-                                "row": 1,
-                                "column": 3,
-                                "expected": 8,
-                                "required": true
-                            },
                             {
                                 "id": "r0",
                                 "kind": "result",
@@ -241,6 +201,14 @@
                                 "column": 2,
                                 "expected": 1,
                                 "required": true
+                            },
+                            {
+                                "id": "c0.3",
+                                "kind": "carry",
+                                "row": 0,
+                                "column": 3,
+                                "expected": 2,
+                                "required": false
                             },
                             {
                                 "id": "r3",
@@ -525,8 +493,8 @@
                 },
                 {
                     "id": "letter-code-a-44136fa355b3",
-                    "prompt": "Ratkaise laskut ja muodosta sana: 32=S, 56=A, 16=U, 48=N",
-                    "hint": "Vaihda jokainen laskettu tulo sitä vastaavaksi kirjaimeksi.",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 32=S, 56=A, 16=U, 48=N",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",

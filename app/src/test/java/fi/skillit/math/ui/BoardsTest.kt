@@ -84,6 +84,20 @@ class BoardsTest {
             listOf("Tulos, kymmenet, tyhjä, katso tätä vielä")))
     }
 
+    @Test fun tensMultiplierIsOneRowLikeTheWorkbook() {
+        // 37 · 20: the 0 comes down into the ones first, then 37 · 2 on the same row. No partial products, no sum.
+        val spec = AnswerSpec.ColumnMultiplication.layout(37, 20)
+        val draft = show(exercise(spec, "37 * 20"))
+        compose.onNodeWithText("Nyt: ykköset").assertExists()
+        compose.onAllNodesWithText("osatulo", substring = true).assertCountEquals(0)
+        type(0)
+        compose.onNodeWithText("Nyt: kymmenet").assertExists()
+        type(4, 1, 7)
+        assertTrue(draft.complete)
+        assertEquals(mapOf("r0" to 0, "r1" to 4, "c0.2" to 1, "r2" to 7), draft.input().values)
+        assertTrue(spec.check(draft.input())!!.correct)
+    }
+
     @Test fun twoDigitMultiplierShowsPartialRowsAndSumCarries() {
         val spec = AnswerSpec.ColumnMultiplication.layout(47, 36)
         val draft = show(exercise(spec, "47 * 36"))
