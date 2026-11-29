@@ -275,4 +275,29 @@ class MathGenTest {
     private fun rejects(block: () -> Unit) {
         try { block(); fail("Expected IllegalArgumentException") } catch (_: IllegalArgumentException) { }
     }
+
+    @Test fun hintsMatchZerosAndCarries() {
+        fun gen(family: String, params: JsonObject, seed: Long) = MathGen.generate(GeneratorRef(family, params, seed))
+        repeat(200) { seed ->
+            val one = gen("tens-hundreds", buildJsonObject { put("zeros", 1) }, seed.toLong()).exercise
+            assertEquals("Kerro ensin ilman nollaa. Lisää nolla lopuksi.", one.hint)
+            val two = gen("tens-hundreds", buildJsonObject { put("zeros", 2) }, seed.toLong()).exercise
+            assertEquals("Kerro ensin ilman nollia. Lisää nollat lopuksi.", two.hint)
+            val split = gen("tens-hundreds", buildJsonObject { put("zeros", 2); put("split", true) }, seed.toLong()).exercise
+            assertEquals("Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.", split.hint)
+            for (family in listOf("column", "column-tens")) for (carries in 0..2) {
+                val g = gen(family, buildJsonObject { put("digits", 3); put("carries", carries) }, seed.toLong())
+                assertEquals(carries, g.carries)
+                val expected = when {
+                    family == "column-tens" && carries == 0 -> "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla."
+                    family == "column-tens" -> "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten."
+                    carries == 0 -> "Aloita kertominen ykkösistä."
+                    else -> "Aloita ykkösistä. Kerro ensin, lisää muistinumero sitten."
+                }
+                assertEquals(expected, g.exercise.hint)
+            }
+            assertEquals("Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.", gen("order-of-ops", JsonObject(emptyMap()), seed.toLong()).exercise.hint)
+            assertTrue(gen("multiples-of", JsonObject(emptyMap()), seed.toLong()).exercise.prompt.endsWith("Merkitse 1, jos kuuluu, muuten 0."))
+        }
+    }
 }
