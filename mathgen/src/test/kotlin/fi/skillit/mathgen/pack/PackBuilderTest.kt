@@ -112,11 +112,19 @@ class PackBuilderTest {
         assertFalse(noAnalysis.contains("Heikot kohdat"))
     }
 
+    /** MathCourse ends every lesson with a reward word, so every unit needs letter-code items. */
+    @Test fun everyUnitHasARewardWord() {
+        built.pack.units.forEach { unit ->
+            assertTrue(unit.id, unit.exercises.count { it.generator?.family == "letter-code" } >= 2)
+        }
+    }
+
     @Test fun columnAndTensHintsMatchEachItem() {
         built.items.forEach { item ->
             val g = item.generated ?: return@forEach
             when (item.source) {
                 "column" -> assertEquals(item.exercise.id, fi.skillit.mathgen.MathGen.columnHint(g.carries), item.exercise.hint)
+                "column-tens" -> assertEquals(item.exercise.id, fi.skillit.mathgen.MathGen.columnHint(g.carries, tens = true), item.exercise.hint)
                 "tens-hundreds" -> {
                     val p = item.exercise.generator!!.params
                     val zeros = p["zeros"]?.toString()?.toInt() ?: 1

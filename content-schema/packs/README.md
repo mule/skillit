@@ -13,7 +13,7 @@ evaluator; nothing numeric is written by hand.
    but holds no notes about the child.
 4. Write the spec: units (lesson, pages, `minItems`), entries, and Finnish templates and hints. No verbatim book text.
 5. `:mathgen:buildPack` builds, validates with `MathGen.parsePack` (+ prompt/expression number check) and writes the pack.
-6. `:mathgen:previewPack -PpackAnalysis=<analysis.md>` writes `/tmp/skillit-pack-build/preview-ch2.html`
+6. `:mathgen:previewPack -PpackAnalysis=<analysis.md>` writes `~/skillit-private/preview-ch2.html` (owner-only; refused inside the repository and its worktrees)
    (outside the repo: it shows the analysis). Publish it privately for the parent.
 7. Finnish language pass: hints and explanations may be reworded freely; prompts may be reworded but every
    number must stay (the validator rejects changed numbers). Put prompt rewording into the spec templates

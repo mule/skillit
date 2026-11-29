@@ -27,10 +27,19 @@ fun main(args: Array<String>) {
             val analysis = args[3].takeIf { it != "-" }?.let(::File)?.takeIf { it.exists() }?.readText()
             if (analysis == null) println("No analysis file: the preview has no weak-spot summary")
             val out = File(args[4]).canonicalFile
-            System.getProperty("skillit.root")?.let { root ->
-                require(!out.startsWith(File(root).canonicalFile)) { "Write the preview outside the repository: it contains private analysis" }
+            // The preview holds private analysis: never inside this checkout or, from a worktree, the main checkout.
+            // Without the Gradle property the root is derived from the spec path (<root>/content-schema/packs/<spec>).
+            val root = (System.getProperty("skillit.root")?.let(::File) ?: File(args[1]).canonicalFile.parentFile.parentFile.parentFile).canonicalFile
+            val gitFile = File(root, ".git")
+            val main = if (gitFile.isFile) gitFile.readText().substringAfter("gitdir:").trim().substringBefore("/.git/", "").takeIf { it.isNotEmpty() }?.let { File(it).canonicalFile } else null
+            listOfNotNull(root, main).forEach { checkout ->
+                require(!out.startsWith(checkout)) { "Write the preview outside the repository ($checkout): it contains private analysis" }
             }
             out.parentFile.mkdirs()
+            // Owner-only: the analysis must not be readable by other local users.
+            out.writeText("")
+            out.setReadable(false, false); out.setWritable(false, false)
+            out.setReadable(true, true); out.setWritable(true, true)
             out.writeText(PackPreview.render(built, analysis))
             println("Wrote $out (${built.items.size} items)")
         }

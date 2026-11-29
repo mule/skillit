@@ -41,5 +41,5 @@ tasks.register<JavaExec>("previewPack") {
     systemProperty("skillit.root", rootProject.rootDir.absolutePath)
     args("preview", packSpec.absolutePath, bundledPack.absolutePath,
         providers.gradleProperty("packAnalysis").getOrElse("-"),
-        providers.gradleProperty("previewOut").getOrElse("/tmp/skillit-pack-build/preview-ch2.html"))
+        providers.gradleProperty("previewOut").getOrElse(System.getProperty("user.home") + "/skillit-private/preview-ch2.html"))
 }

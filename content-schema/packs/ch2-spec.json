@@ -102,7 +102,7 @@
       "slots": {"price": {"min": 105, "max": 245}, "count": {"min": 2, "max": 4}},
       "text": "Kirjahylly maksaa {price} euroa. Paljonko {count} samanlaista kirjahyllyä maksaa yhteensä?",
       "expression": "{count} * {price}",
-      "hint": "Laske allekkain: aloita ykkösistä. Kerro ensin, lisää muistinumero sitten."
+      "hint": "Laske allekkain ja aloita ykkösistä. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten."
     },
     "two-items": {
       "kind": "word",
@@ -130,7 +130,7 @@
       "slots": {"w": {"min": 155, "max": 495, "step": 5}, "n": {"min": 3, "max": 8}},
       "text": "Leipäpaketti painaa {w} grammaa. Paljonko {n} leipäpakettia painaa yhteensä?",
       "expression": "{n} * {w}",
-      "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten."
+      "hint": "Laske allekkain. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten."
     },
     "weight-plus": {
       "kind": "word",
@@ -216,7 +216,8 @@
         {"template": "groups-plus", "count": 3},
         {"template": "two-groups", "count": 2},
         {"template": "table-minus", "count": 2},
-        {"template": "table-plus", "count": 2}
+        {"template": "table-plus", "count": 2},
+        {"family": "letter-code", "count": 2}
       ]
     },
     {
@@ -228,7 +229,8 @@
         {"template": "tens-packages", "count": 4},
         {"template": "tens-plus", "count": 5},
         {"template": "distributive", "count": 4},
-        {"template": "scale-add-one", "count": 4}
+        {"template": "scale-add-one", "count": 4},
+        {"family": "letter-code", "count": 2}
       ]
     },
     {
@@ -240,7 +242,8 @@
         {"family": "multi-factor", "params": {"digits": 1, "factorCount": 4}, "count": 4},
         {"template": "daily-days", "count": 5},
         {"template": "weekly-weeks", "count": 4},
-        {"template": "scale-add-two", "count": 3}
+        {"template": "scale-add-two", "count": 3},
+        {"family": "letter-code", "count": 2}
       ]
     },
     {
@@ -267,7 +270,8 @@
         {"template": "package-weight", "count": 6},
         {"template": "weight-plus", "count": 4},
         {"template": "half-product", "count": 3},
-        {"template": "third-product", "count": 2}
+        {"template": "third-product", "count": 2},
+        {"family": "letter-code", "count": 2}
       ]
     },
     {
@@ -279,16 +283,18 @@
         {"template": "paren-paren", "count": 4},
         {"template": "paren-times-minus", "count": 3},
         {"template": "compare-prices", "count": 6},
-        {"family": "column", "params": {"digits": 3, "carries": [1, 2], "overflow": true}, "count": 6}
+        {"family": "column", "params": {"digits": 3, "carries": [1, 2], "overflow": true}, "count": 6},
+        {"family": "letter-code", "count": 2}
       ]
     },
     {
       "id": "l26", "title": "Kymmenluvulla kertominen", "lesson": 26, "pages": [106, 107], "minItems": 30,
       "items": [
         {"family": "missing-factor", "params": {"digits": 2, "factorCount": 2, "tensFactors": 1}, "count": 12, "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla."},
-        {"family": "column-tens", "params": {"digits": 3, "carries": [0, 1, 2], "overflow": [false, true]}, "count": 12, "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten."},
-        {"family": "column-tens", "params": {"digits": 2, "carries": [0, 1], "overflow": true}, "count": 4, "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten."},
-        {"template": "packages-tens", "count": 6}
+        {"family": "column-tens", "params": {"digits": 3, "carries": [0, 1, 2], "overflow": [false, true]}, "count": 12},
+        {"family": "column-tens", "params": {"digits": 2, "carries": [0, 1], "overflow": true}, "count": 4},
+        {"template": "packages-tens", "count": 6},
+        {"family": "letter-code", "count": 2}
       ]
     },
     {
@@ -301,9 +307,10 @@
         {"template": "minus-times-paren-small", "count": 3},
         {"template": "plus-times-paren", "count": 2},
         {"family": "column", "params": {"digits": 3, "carries": 2, "overflow": true}, "count": 4},
-        {"family": "column-tens", "params": {"digits": 3, "carries": [1, 2]}, "count": 3, "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten."},
+        {"family": "column-tens", "params": {"digits": 3, "carries": [1, 2]}, "count": 3},
         {"template": "package-weight", "count": 2},
-        {"template": "tens-packages", "count": 2}
+        {"template": "tens-packages", "count": 2},
+        {"family": "letter-code", "count": 2}
       ]
     }
   ]

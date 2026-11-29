@@ -287,8 +287,7 @@ object MathGen {
         else -> "Kerro ensin ilman nollia. Lisää nollat lopuksi."
     }
 
-    /** One short rule for every carry: multiply first, then add the carry (never add it before multiplying). */
-    /** Column hints; the tens method (234 · 20) writes the zero first, as in the workbook. */
+    /** Column hints: multiply first, then add the carry. The tens method (234 · 20) writes the zero first, as in the workbook. */
     internal fun columnHint(carries: Int, tens: Boolean = false): String = when {
         tens && carries == 0 -> "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla."
         tens -> "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten."

@@ -2088,6 +2088,146 @@
                         "labels": []
                     },
                     "expression": "7 * 4 + 4"
+                },
+                {
+                    "id": "letter-code-2j4wtwr0cx5y4-44136fa355b3",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 4=K, 20=I, 30=S, 45=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
+                    "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
+                    "answer": {
+                        "type": "fill-table",
+                        "rows": [
+                            [
+                                {
+                                    "type": "given",
+                                    "text": "2 · 2"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "4 · 5"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "5 · 6"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "5 · 6"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "5 · 9"
+                                }
+                            ],
+                            [
+                                {
+                                    "type": "blank",
+                                    "id": "l0",
+                                    "expected": 4,
+                                    "expression": "2 * 2"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l1",
+                                    "expected": 20,
+                                    "expression": "4 * 5"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l2",
+                                    "expected": 30,
+                                    "expression": "5 * 6"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l3",
+                                    "expected": 30,
+                                    "expression": "5 * 6"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l4",
+                                    "expected": 45,
+                                    "expression": "5 * 9"
+                                }
+                            ]
+                        ]
+                    },
+                    "generator": {
+                        "family": "letter-code",
+                        "params": {},
+                        "seed": -6451210093054207908
+                    }
+                },
+                {
+                    "id": "letter-code-2ex0exh62s2lh-44136fa355b3",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 15=T, 54=Ä, 6=H, 16=I",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
+                    "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
+                    "answer": {
+                        "type": "fill-table",
+                        "rows": [
+                            [
+                                {
+                                    "type": "given",
+                                    "text": "3 · 5"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "6 · 9"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 3"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "3 · 5"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 8"
+                                }
+                            ],
+                            [
+                                {
+                                    "type": "blank",
+                                    "id": "l0",
+                                    "expected": 15,
+                                    "expression": "3 * 5"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l1",
+                                    "expected": 54,
+                                    "expression": "6 * 9"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l2",
+                                    "expected": 6,
+                                    "expression": "2 * 3"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l3",
+                                    "expected": 15,
+                                    "expression": "3 * 5"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l4",
+                                    "expected": 16,
+                                    "expression": "2 * 8"
+                                }
+                            ]
+                        ]
+                    },
+                    "generator": {
+                        "family": "letter-code",
+                        "params": {},
+                        "seed": -7006582195823614427
+                    }
                 }
             ]
         },
@@ -2862,6 +3002,146 @@
                             "expression": "{total} / {n} * ({n} + 1)"
                         },
                         "seed": -8649383821944703262
+                    }
+                },
+                {
+                    "id": "letter-code-31fp16xa70ihy-44136fa355b3",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 16=K, 63=O, 14=I, 49=R, 8=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
+                    "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
+                    "answer": {
+                        "type": "fill-table",
+                        "rows": [
+                            [
+                                {
+                                    "type": "given",
+                                    "text": "2 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "7 · 9"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 7"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "7 · 7"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 4"
+                                }
+                            ],
+                            [
+                                {
+                                    "type": "blank",
+                                    "id": "l0",
+                                    "expected": 16,
+                                    "expression": "2 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l1",
+                                    "expected": 63,
+                                    "expression": "7 * 9"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l2",
+                                    "expected": 14,
+                                    "expression": "2 * 7"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l3",
+                                    "expected": 49,
+                                    "expression": "7 * 7"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l4",
+                                    "expected": 8,
+                                    "expression": "2 * 4"
+                                }
+                            ]
+                        ]
+                    },
+                    "generator": {
+                        "family": "letter-code",
+                        "params": {},
+                        "seed": -4042593615639626586
+                    }
+                },
+                {
+                    "id": "letter-code-2sdzqkgyid7w7-44136fa355b3",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 56=K, 54=I, 24=S, 4=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
+                    "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
+                    "answer": {
+                        "type": "fill-table",
+                        "rows": [
+                            [
+                                {
+                                    "type": "given",
+                                    "text": "7 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "6 · 9"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "3 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "3 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 2"
+                                }
+                            ],
+                            [
+                                {
+                                    "type": "blank",
+                                    "id": "l0",
+                                    "expected": 56,
+                                    "expression": "7 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l1",
+                                    "expected": 54,
+                                    "expression": "6 * 9"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l2",
+                                    "expected": 24,
+                                    "expression": "3 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l3",
+                                    "expected": 24,
+                                    "expression": "3 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l4",
+                                    "expected": 4,
+                                    "expression": "2 * 2"
+                                }
+                            ]
+                        ]
+                    },
+                    "generator": {
+                        "family": "letter-code",
+                        "params": {},
+                        "seed": -5233414078222531785
                     }
                 }
             ]
@@ -3787,6 +4067,146 @@
                             "expression": "{total} / {n} * ({n} + 2)"
                         },
                         "seed": -8513049059111615747
+                    }
+                },
+                {
+                    "id": "letter-code-180afwdauuqqe-44136fa355b3",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 9=S, 10=A, 24=U, 6=N",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
+                    "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
+                    "answer": {
+                        "type": "fill-table",
+                        "rows": [
+                            [
+                                {
+                                    "type": "given",
+                                    "text": "3 · 3"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 5"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "3 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 3"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 5"
+                                }
+                            ],
+                            [
+                                {
+                                    "type": "blank",
+                                    "id": "l0",
+                                    "expected": 9,
+                                    "expression": "3 * 3"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l1",
+                                    "expected": 10,
+                                    "expression": "2 * 5"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l2",
+                                    "expected": 24,
+                                    "expression": "3 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l3",
+                                    "expected": 6,
+                                    "expression": "2 * 3"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l4",
+                                    "expected": 10,
+                                    "expression": "2 * 5"
+                                }
+                            ]
+                        ]
+                    },
+                    "generator": {
+                        "family": "letter-code",
+                        "params": {},
+                        "seed": 5792415421882955990
+                    }
+                },
+                {
+                    "id": "letter-code-l5k9t84wtwui-44136fa355b3",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 64=K, 32=I, 30=S, 35=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
+                    "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
+                    "answer": {
+                        "type": "fill-table",
+                        "rows": [
+                            [
+                                {
+                                    "type": "given",
+                                    "text": "8 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "4 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "5 · 6"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "5 · 6"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "5 · 7"
+                                }
+                            ],
+                            [
+                                {
+                                    "type": "blank",
+                                    "id": "l0",
+                                    "expected": 64,
+                                    "expression": "8 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l1",
+                                    "expected": 32,
+                                    "expression": "4 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l2",
+                                    "expected": 30,
+                                    "expression": "5 * 6"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l3",
+                                    "expected": 30,
+                                    "expression": "5 * 6"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l4",
+                                    "expected": 35,
+                                    "expression": "5 * 7"
+                                }
+                            ]
+                        ]
+                    },
+                    "generator": {
+                        "family": "letter-code",
+                        "params": {},
+                        "seed": 2784395452282485642
                     }
                 }
             ]
@@ -5236,7 +5656,7 @@
                 {
                     "id": "word-3w4rtvewjuvkh-ebb8d774fdc0",
                     "prompt": "Kirjahylly maksaa 118 euroa. Paljonko 3 samanlaista kirjahyllyä maksaa yhteensä?",
-                    "hint": "Laske allekkain: aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Laske allekkain ja aloita ykkösistä. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten.",
                     "explanation": "3 · 118 = 354",
                     "answer": {
                         "type": "numeric",
@@ -5259,7 +5679,7 @@
                 {
                     "id": "word-2epr6dgxt6u70-a9ab76d1fba0",
                     "prompt": "Kirjahylly maksaa 207 euroa. Paljonko 4 samanlaista kirjahyllyä maksaa yhteensä?",
-                    "hint": "Laske allekkain: aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Laske allekkain ja aloita ykkösistä. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten.",
                     "explanation": "4 · 207 = 828",
                     "answer": {
                         "type": "numeric",
@@ -5282,7 +5702,7 @@
                 {
                     "id": "word-1c67mszmf2svn-082156e1774b",
                     "prompt": "Kirjahylly maksaa 236 euroa. Paljonko 4 samanlaista kirjahyllyä maksaa yhteensä?",
-                    "hint": "Laske allekkain: aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Laske allekkain ja aloita ykkösistä. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten.",
                     "explanation": "4 · 236 = 944",
                     "answer": {
                         "type": "numeric",
@@ -5305,7 +5725,7 @@
                 {
                     "id": "word-3jrjg5abbg21q-a7f59068f9d5",
                     "prompt": "Kirjahylly maksaa 141 euroa. Paljonko 2 samanlaista kirjahyllyä maksaa yhteensä?",
-                    "hint": "Laske allekkain: aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Laske allekkain ja aloita ykkösistä. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten.",
                     "explanation": "2 · 141 = 282",
                     "answer": {
                         "type": "numeric",
@@ -5328,7 +5748,7 @@
                 {
                     "id": "word-29592rws79w88-0984b10263f6",
                     "prompt": "Kirjahylly maksaa 204 euroa. Paljonko 4 samanlaista kirjahyllyä maksaa yhteensä?",
-                    "hint": "Laske allekkain: aloita ykkösistä. Kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Laske allekkain ja aloita ykkösistä. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten.",
                     "explanation": "4 · 204 = 816",
                     "answer": {
                         "type": "numeric",
@@ -8034,7 +8454,7 @@
                 {
                     "id": "word-99yzi9vks2zv-c0265124f798",
                     "prompt": "Leipäpaketti painaa 355 grammaa. Paljonko 7 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Laske allekkain. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten.",
                     "explanation": "7 · 355 = 2485",
                     "answer": {
                         "type": "numeric",
@@ -8057,7 +8477,7 @@
                 {
                     "id": "word-2vstyx22efr2j-2f2b9aef78f3",
                     "prompt": "Leipäpaketti painaa 245 grammaa. Paljonko 5 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Laske allekkain. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten.",
                     "explanation": "5 · 245 = 1225",
                     "answer": {
                         "type": "numeric",
@@ -8080,7 +8500,7 @@
                 {
                     "id": "word-2xjdhkjfbvqlr-44e9c3635c59",
                     "prompt": "Leipäpaketti painaa 170 grammaa. Paljonko 5 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Laske allekkain. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten.",
                     "explanation": "5 · 170 = 850",
                     "answer": {
                         "type": "numeric",
@@ -8103,7 +8523,7 @@
                 {
                     "id": "word-3vd4g5rnvhus6-eb67920425ff",
                     "prompt": "Leipäpaketti painaa 360 grammaa. Paljonko 7 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Laske allekkain. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten.",
                     "explanation": "7 · 360 = 2520",
                     "answer": {
                         "type": "numeric",
@@ -8126,7 +8546,7 @@
                 {
                     "id": "word-3kehaeghhcu30-3e924d1e6149",
                     "prompt": "Leipäpaketti painaa 225 grammaa. Paljonko 8 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Laske allekkain. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten.",
                     "explanation": "8 · 225 = 1800",
                     "answer": {
                         "type": "numeric",
@@ -8149,7 +8569,7 @@
                 {
                     "id": "word-2j1oh4emvrbyb-a07e182997f7",
                     "prompt": "Leipäpaketti painaa 330 grammaa. Paljonko 4 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Laske allekkain. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten.",
                     "explanation": "4 · 330 = 1320",
                     "answer": {
                         "type": "numeric",
@@ -8378,6 +8798,146 @@
                             "expression": "{a} * {b} / 3"
                         },
                         "seed": 3188516799414695922
+                    }
+                },
+                {
+                    "id": "letter-code-19l2x3rr6gbp7-44136fa355b3",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 20=K, 45=I, 24=S, 30=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
+                    "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
+                    "answer": {
+                        "type": "fill-table",
+                        "rows": [
+                            [
+                                {
+                                    "type": "given",
+                                    "text": "4 · 5"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "5 · 9"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "3 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "3 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "5 · 6"
+                                }
+                            ],
+                            [
+                                {
+                                    "type": "blank",
+                                    "id": "l0",
+                                    "expected": 20,
+                                    "expression": "4 * 5"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l1",
+                                    "expected": 45,
+                                    "expression": "5 * 9"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l2",
+                                    "expected": 24,
+                                    "expression": "3 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l3",
+                                    "expected": 24,
+                                    "expression": "3 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l4",
+                                    "expected": 30,
+                                    "expression": "5 * 6"
+                                }
+                            ]
+                        ]
+                    },
+                    "generator": {
+                        "family": "letter-code",
+                        "params": {},
+                        "seed": 6000052512192667963
+                    }
+                },
+                {
+                    "id": "letter-code-1y81nbbk7rbvz-44136fa355b3",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 21=K, 12=O, 24=I, 18=R, 27=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
+                    "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
+                    "answer": {
+                        "type": "fill-table",
+                        "rows": [
+                            [
+                                {
+                                    "type": "given",
+                                    "text": "3 · 7"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 6"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "3 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 9"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "3 · 9"
+                                }
+                            ],
+                            [
+                                {
+                                    "type": "blank",
+                                    "id": "l0",
+                                    "expected": 21,
+                                    "expression": "3 * 7"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l1",
+                                    "expected": 12,
+                                    "expression": "2 * 6"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l2",
+                                    "expected": 24,
+                                    "expression": "3 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l3",
+                                    "expected": 18,
+                                    "expression": "2 * 9"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l4",
+                                    "expected": 27,
+                                    "expression": "3 * 9"
+                                }
+                            ]
+                        ]
+                    },
+                    "generator": {
+                        "family": "letter-code",
+                        "params": {},
+                        "seed": -9203808204573041681
                     }
                 }
             ]
@@ -9361,6 +9921,146 @@
                         },
                         "seed": 7321059657925866107
                     }
+                },
+                {
+                    "id": "letter-code-20qnz5eozvfxu-44136fa355b3",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 28=K, 81=O, 36=I, 48=R, 32=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
+                    "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
+                    "answer": {
+                        "type": "fill-table",
+                        "rows": [
+                            [
+                                {
+                                    "type": "given",
+                                    "text": "4 · 7"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "9 · 9"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "4 · 9"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "6 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "4 · 8"
+                                }
+                            ],
+                            [
+                                {
+                                    "type": "blank",
+                                    "id": "l0",
+                                    "expected": 28,
+                                    "expression": "4 * 7"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l1",
+                                    "expected": 81,
+                                    "expression": "9 * 9"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l2",
+                                    "expected": 36,
+                                    "expression": "4 * 9"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l3",
+                                    "expected": 48,
+                                    "expression": "6 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l4",
+                                    "expected": 32,
+                                    "expression": "4 * 8"
+                                }
+                            ]
+                        ]
+                    },
+                    "generator": {
+                        "family": "letter-code",
+                        "params": {},
+                        "seed": -8872486235967330958
+                    }
+                },
+                {
+                    "id": "letter-code-28vstqfjgy2zm-44136fa355b3",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 30=K, 6=O, 42=I, 14=R, 32=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
+                    "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
+                    "answer": {
+                        "type": "fill-table",
+                        "rows": [
+                            [
+                                {
+                                    "type": "given",
+                                    "text": "5 · 6"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 3"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "6 · 7"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 7"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "4 · 8"
+                                }
+                            ],
+                            [
+                                {
+                                    "type": "blank",
+                                    "id": "l0",
+                                    "expected": 30,
+                                    "expression": "5 * 6"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l1",
+                                    "expected": 6,
+                                    "expression": "2 * 3"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l2",
+                                    "expected": 42,
+                                    "expression": "6 * 7"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l3",
+                                    "expected": 14,
+                                    "expression": "2 * 7"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l4",
+                                    "expected": 32,
+                                    "expression": "4 * 8"
+                                }
+                            ]
+                        ]
+                    },
+                    "generator": {
+                        "family": "letter-code",
+                        "params": {},
+                        "seed": -7800739292414873694
+                    }
                 }
             ]
         },
@@ -9667,7 +10367,7 @@
                 {
                     "id": "column-tens-226ucd9o853tr-3b1d8fd3c301",
                     "prompt": "Laske allekkain 404 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla.",
                     "explanation": "404 · 20 = 8080",
                     "answer": {
                         "type": "column-multiplication",
@@ -9870,7 +10570,7 @@
                 {
                     "id": "column-tens-pjeb27snvecx-f95a682c8fb7",
                     "prompt": "Laske allekkain 921 · 20.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla.",
                     "explanation": "921 · 20 = 18420",
                     "answer": {
                         "type": "column-multiplication",
@@ -10081,7 +10781,7 @@
                 {
                     "id": "column-tens-k1xrv4vlmqb4-3b1d8fd3c301",
                     "prompt": "Laske allekkain 303 · 30.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla.",
                     "explanation": "303 · 30 = 9090",
                     "answer": {
                         "type": "column-multiplication",
@@ -10284,7 +10984,7 @@
                 {
                     "id": "column-tens-rjyn6aa1ss3y-f95a682c8fb7",
                     "prompt": "Laske allekkain 723 · 30.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla.",
                     "explanation": "723 · 30 = 21690",
                     "answer": {
                         "type": "column-multiplication",
@@ -10495,7 +11195,7 @@
                 {
                     "id": "column-tens-30o7k63mpmru8-f8c63e30f874",
                     "prompt": "Laske allekkain 60 · 70.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla.",
                     "explanation": "60 · 70 = 4200",
                     "answer": {
                         "type": "column-multiplication",
@@ -10617,7 +11317,7 @@
                 {
                     "id": "column-tens-lnwnq4q1y192-f8c63e30f874",
                     "prompt": "Laske allekkain 20 · 70.",
-                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla: kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Kirjoita ensin nolla ykkösiin. Kerro sitten kymmenten numerolla.",
                     "explanation": "20 · 70 = 1400",
                     "answer": {
                         "type": "column-multiplication",
@@ -10872,6 +11572,146 @@
                             "expression": "{m} * {n}"
                         },
                         "seed": -4828827017344356532
+                    }
+                },
+                {
+                    "id": "letter-code-2klo6djcym4wd-44136fa355b3",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 24=K, 8=O, 56=I, 6=R, 32=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
+                    "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
+                    "answer": {
+                        "type": "fill-table",
+                        "rows": [
+                            [
+                                {
+                                    "type": "given",
+                                    "text": "3 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 4"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "7 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 3"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "4 · 8"
+                                }
+                            ],
+                            [
+                                {
+                                    "type": "blank",
+                                    "id": "l0",
+                                    "expected": 24,
+                                    "expression": "3 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l1",
+                                    "expected": 8,
+                                    "expression": "2 * 4"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l2",
+                                    "expected": 56,
+                                    "expression": "7 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l3",
+                                    "expected": 6,
+                                    "expression": "2 * 3"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l4",
+                                    "expected": 32,
+                                    "expression": "4 * 8"
+                                }
+                            ]
+                        ]
+                    },
+                    "generator": {
+                        "family": "letter-code",
+                        "params": {},
+                        "seed": -6258312566483434419
+                    }
+                },
+                {
+                    "id": "letter-code-2v3jo7gfez4iz-44136fa355b3",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 56=S, 64=A, 63=U, 54=N",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
+                    "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
+                    "answer": {
+                        "type": "fill-table",
+                        "rows": [
+                            [
+                                {
+                                    "type": "given",
+                                    "text": "7 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "8 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "7 · 9"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "6 · 9"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "8 · 8"
+                                }
+                            ],
+                            [
+                                {
+                                    "type": "blank",
+                                    "id": "l0",
+                                    "expected": 56,
+                                    "expression": "7 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l1",
+                                    "expected": 64,
+                                    "expression": "8 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l2",
+                                    "expected": 63,
+                                    "expression": "7 * 9"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l3",
+                                    "expected": 54,
+                                    "expression": "6 * 9"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l4",
+                                    "expected": 64,
+                                    "expression": "8 * 8"
+                                }
+                            ]
+                        ]
+                    },
+                    "generator": {
+                        "family": "letter-code",
+                        "params": {},
+                        "seed": -4876742172511556693
                     }
                 }
             ]
@@ -11785,7 +12625,7 @@
                 {
                     "id": "word-8kwjjk1aoojh-411e04482491",
                     "prompt": "Leipäpaketti painaa 255 grammaa. Paljonko 7 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Laske allekkain. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten.",
                     "explanation": "7 · 255 = 1785",
                     "answer": {
                         "type": "numeric",
@@ -11808,7 +12648,7 @@
                 {
                     "id": "word-1r77v16c5msdf-0bcbeb1d6dad",
                     "prompt": "Leipäpaketti painaa 335 grammaa. Paljonko 7 leipäpakettia painaa yhteensä?",
-                    "hint": "Laske allekkain. Kerro ensin, lisää muistinumero sitten.",
+                    "hint": "Laske allekkain. Jos tulee muistinumero, kerro ensin ja lisää muistinumero vasta sitten.",
                     "explanation": "7 · 335 = 2345",
                     "answer": {
                         "type": "numeric",
@@ -11872,6 +12712,146 @@
                             "expression": "{count} * {amount}"
                         },
                         "seed": 6495625973373042141
+                    }
+                },
+                {
+                    "id": "letter-code-l79va2ny5u6a-44136fa355b3",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 14=T, 6=Ä, 32=H, 20=I",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
+                    "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
+                    "answer": {
+                        "type": "fill-table",
+                        "rows": [
+                            [
+                                {
+                                    "type": "given",
+                                    "text": "2 · 7"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 3"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "4 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 7"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "4 · 5"
+                                }
+                            ],
+                            [
+                                {
+                                    "type": "blank",
+                                    "id": "l0",
+                                    "expected": 14,
+                                    "expression": "2 * 7"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l1",
+                                    "expected": 6,
+                                    "expression": "2 * 3"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l2",
+                                    "expected": 32,
+                                    "expression": "4 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l3",
+                                    "expected": 14,
+                                    "expression": "2 * 7"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l4",
+                                    "expected": 20,
+                                    "expression": "4 * 5"
+                                }
+                            ]
+                        ]
+                    },
+                    "generator": {
+                        "family": "letter-code",
+                        "params": {},
+                        "seed": 2790651173228504578
+                    }
+                },
+                {
+                    "id": "letter-code-2wdcq536gqlvb-44136fa355b3",
+                    "prompt": "Laske tulot ja kirjoita ne numeroina ruutuihin. Kun kaikki ovat oikein, saat palkintosanan. Koodi: 9=K, 56=O, 4=I, 20=R, 64=A",
+                    "hint": "Kirjoita ruutuun laskun tulo numerona, ei kirjainta.",
+                    "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
+                    "answer": {
+                        "type": "fill-table",
+                        "rows": [
+                            [
+                                {
+                                    "type": "given",
+                                    "text": "3 · 3"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "7 · 8"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "2 · 2"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "4 · 5"
+                                },
+                                {
+                                    "type": "given",
+                                    "text": "8 · 8"
+                                }
+                            ],
+                            [
+                                {
+                                    "type": "blank",
+                                    "id": "l0",
+                                    "expected": 9,
+                                    "expression": "3 * 3"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l1",
+                                    "expected": 56,
+                                    "expression": "7 * 8"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l2",
+                                    "expected": 4,
+                                    "expression": "2 * 2"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l3",
+                                    "expected": 20,
+                                    "expression": "4 * 5"
+                                },
+                                {
+                                    "type": "blank",
+                                    "id": "l4",
+                                    "expected": 64,
+                                    "expression": "8 * 8"
+                                }
+                            ]
+                        ]
+                    },
+                    "generator": {
+                        "family": "letter-code",
+                        "params": {},
+                        "seed": -4709264347313256137
                     }
                 }
             ]

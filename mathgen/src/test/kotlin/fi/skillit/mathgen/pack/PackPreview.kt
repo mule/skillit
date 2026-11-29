@@ -7,7 +7,7 @@ import fi.skillit.engine.TableEntry
 /**
  * Self-contained HTML preview of a built pack for the parent: every item with prompt, hint, answer and
  * difficulty details, grouped by lesson, plus the private weak-spot analysis. The output contains child data
- * and must be written outside the repository (default /tmp/skillit-pack-build/).
+ * and must be written outside the repository (default ~/skillit-private/, owner-only).
  */
 object PackPreview {
     fun render(built: BuiltPack, analysisMarkdown: String?): String = buildString {
