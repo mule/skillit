@@ -21,14 +21,14 @@ import androidx.ink.strokes.Stroke
  * A row of one-digit boxes the child writes into.
  *
  * Live strokes go through androidx.ink's [InProgressStrokesView] (front-buffered, low latency) when
- * [lowLatency] is on. Emulators turn it off: on the API 35 CI emulator graphics-core's front buffer crashes
+ * [lowLatency] is on (off by default, see [FRONT_BUFFERED_INK]). Emulators always turn it off: on the API 35 CI emulator graphics-core's front buffer crashes
  * hwui's RenderThread (SIGSEGV in DrawFrameTask) as soon as the layer is created, so there the live stroke is
  * drawn on the normal Canvas instead. On devices the layer is also released on pause (see [pauseInk]). Finished strokes are drawn here with [CanvasStrokeRenderer]. In parallel the view records its own
  * [InkStroke] points from the same MotionEvents: those feed recognition and local storage and do not
  * depend on ink's asynchronous finish callback.
  */
 @SuppressLint("ViewConstructor")
-class DigitInkView(context: Context, boxCount: Int, lowLatency: Boolean = !isEmulator()) : FrameLayout(context), InProgressStrokesFinishedListener {
+class DigitInkView(context: Context, boxCount: Int, lowLatency: Boolean = useFrontBufferedInk()) : FrameLayout(context), InProgressStrokesFinishedListener {
     var boxCount: Int = boxCount
         set(value) { field = value; requestLayout(); invalidate() }
 
@@ -252,6 +252,21 @@ class DigitInkView(context: Context, boxCount: Int, lowLatency: Boolean = !isEmu
         if (!hoverX.isNaN()) canvas.drawCircle(hoverX, hoverY, if (hoverEraser) eraserRadius else brush.size, cursorPaint)
     }
 }
+
+/**
+ * Off by default: the live stroke is drawn on this view's Canvas from unbuffered MotionEvents (about one to two
+ * frames behind the pen tip at 120 Hz, which a child writing digits can't tell apart).
+ *
+ * On the Tab S9 (One UI desktop/freeform window, androidx.ink 1.0.0) the front-buffered layer was composited but
+ * showed nothing while the pen was down: the child saw a digit only after lifting the pen. SurfaceFlinger showed its
+ * buffer at the size first requested by the layout (1020×255 px), stretched over the 788×216 px the window actually
+ * gave the view, on a panel rotated 270°. Re-enable only with a device test that checks pixels mid-stroke
+ * (see InkLiveStrokeVisibleTest), in both fullscreen and freeform windows.
+ */
+const val FRONT_BUFFERED_INK = false
+
+/** Whether new ink views use androidx.ink's front-buffered layer. */
+fun useFrontBufferedInk(): Boolean = FRONT_BUFFERED_INK && !isEmulator()
 
 /** True on Android emulators, whose software GL can't host androidx.ink's front-buffered layer reliably. */
 fun isEmulator(): Boolean =

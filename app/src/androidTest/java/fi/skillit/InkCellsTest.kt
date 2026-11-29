@@ -58,7 +58,7 @@ class InkCellsTest {
         rule.setContent { SkillitTheme { InkBoxes(2, controller, boxSize = 150.dp) } }
         rule.waitForIdle()
         val v = inkViews().single()
-        Log.i(TAG, if (v.lowLatency) "live layer checks: RUN (front-buffered layer on)" else "live layer checks: SKIPPED (no front buffer, emulator)")
+        Log.i(TAG, if (v.lowLatency) "live layer checks: RUN (front-buffered layer on)" else "live layer checks: SKIPPED (front-buffered ink off: emulator or FRONT_BUFFERED_INK)")
         /** Asserts the front-buffered layer state, only where one exists; elsewhere it would pass vacuously. */
         fun layer(msg: String, expected: Boolean) = rule.runOnUiThread { if (v.lowLatency) assertEquals(msg, expected, v.hasLiveLayer) else assertFalse(v.hasLiveLayer) }
         layer("front buffer created", true)

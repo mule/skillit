@@ -37,7 +37,7 @@ class InkBoxesController {
 @Composable
 fun InkBoxes(
     boxCount: Int, controller: InkBoxesController, modifier: Modifier = Modifier, boxSize: Dp = 120.dp,
-    lowLatency: Boolean = !isEmulator(), initial: List<InkStroke> = emptyList(), onInk: (List<InkStroke>) -> Unit = {},
+    lowLatency: Boolean = useFrontBufferedInk(), initial: List<InkStroke> = emptyList(), onInk: (List<InkStroke>) -> Unit = {},
 ) {
     val lifecycle = LocalLifecycleOwner.current.lifecycle
     DisposableEffect(lifecycle, controller) {
