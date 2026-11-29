@@ -6,21 +6,14 @@ import android.graphics.Color
 import android.os.SystemClock
 import android.view.MotionEvent
 import androidx.activity.ComponentActivity
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
-import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.test.platform.app.InstrumentationRegistry
 import fi.skillit.ink.DigitInkView
-import fi.skillit.ink.FRONT_BUFFERED_INK
 import fi.skillit.ink.InkBoxes
 import fi.skillit.ink.InkBoxesController
-import fi.skillit.ink.isEmulator
 import org.junit.Assert.assertTrue
 import org.junit.Assume.assumeFalse
-import org.junit.Assume.assumeTrue
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -31,6 +24,10 @@ import org.junit.Test
  * Checks real screen pixels (UiAutomation screenshot = what SurfaceFlinger composites, front-buffered layers included)
  * with the pen still down. An earlier test only checked that the low-latency layer existed; on the Tab S9 it existed
  * but showed nothing mid-stroke (see FRONT_BUFFERED_INK).
+ *
+ * This guards the default Canvas path. It does NOT reproduce the front-buffer failure: with FRONT_BUFFERED_INK on,
+ * it passed on the Tab S9 both fullscreen-sized and with the row clipped inside a horizontal scroll. Use the manual
+ * procedure in FRONT_BUFFERED_INK's KDoc for that.
  */
 class InkLiveStrokeVisibleTest {
     @get:Rule val rule = createAndroidComposeRule<ComponentActivity>()
@@ -111,23 +108,6 @@ class InkLiveStrokeVisibleTest {
 
     @Test fun strokeIsVisibleBeforeThePenLifts() {
         rule.setContent { SkillitTheme { InkBoxes(3, controller, boxSize = 150.dp) } }
-        rule.waitForIdle()
-        assertInkWhileWritingAndAfter()
-    }
-
-    /**
-     * The front-buffered path, reproducing what broke it on the Tab S9: the layer is created at one size and the view
-     * then shrinks (as a freeform window did). Runs only when FRONT_BUFFERED_INK is on, on a real device. With the
-     * flag off there is nothing to test, and on emulators the front buffer crashes hwui.
-     */
-    @Test fun frontBufferedStrokeIsVisibleAfterTheViewShrinks() {
-        assumeTrue("front-buffered ink is off (FRONT_BUFFERED_INK)", FRONT_BUFFERED_INK)
-        assumeFalse("no front buffer on emulators", isEmulator())
-        var size by mutableStateOf<Dp>(200.dp)
-        rule.setContent { SkillitTheme { InkBoxes(3, controller, boxSize = size, lowLatency = true) } }
-        rule.waitForIdle()
-        assertTrue("front-buffered layer attached", view.hasLiveLayer)
-        size = 150.dp
         rule.waitForIdle()
         assertInkWhileWritingAndAfter()
     }

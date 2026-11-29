@@ -276,9 +276,13 @@ class DigitInkView(context: Context, boxCount: Int, lowLatency: Boolean = useFro
  * buffer at the size first requested by the layout (1020×255 px), stretched over the 788×216 px the window actually
  * gave the view, on a panel rotated 270°.
  *
- * To re-enable: flip this, then run InkLiveStrokeVisibleTest on the real tablet. Its front-buffer case runs only
- * when this is on, and it shrinks the view after the layer exists. Run it once in a One UI freeform/desktop window
- * (set up by hand; a test can't choose the window mode) and once fullscreen. Ink must show mid-stroke in both.
+ * Not reproduced by an instrumented test: InkLiveStrokeVisibleTest passed with this flag on (test activity, synthetic
+ * events dispatched to the view, also with the row clipped in a horizontal scroll). The failure showed in the real
+ * Ink lab window with real input. Before re-enabling, repeat this on the tablet with Ink lab open (One UI desktop
+ * window and fullscreen), with the pen held down between the two commands:
+ *   adb shell "input stylus motionevent DOWN 490 2240; input stylus motionevent MOVE 490 2300; input stylus motionevent MOVE 490 2380"
+ *   adb exec-out screencap -p > mid.png; adb shell input stylus motionevent UP 490 2385
+ * (coordinates: inside box 0, from `uiautomator dump`). mid.png must show the line.
  */
 const val FRONT_BUFFERED_INK = false
 
