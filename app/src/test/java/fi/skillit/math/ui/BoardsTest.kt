@@ -90,6 +90,9 @@ class BoardsTest {
         val draft = show(exercise(spec, "37 * 20"))
         compose.onNodeWithText("Nyt: ykköset").assertExists()
         compose.onAllNodesWithText("osatulo", substring = true).assertCountEquals(0)
+        // Cell labels (TalkBack, "Katso vielä ruutua") must not mention partial products either.
+        assertTrue(draft.kind.cells.none { "osatulo" in it.label })
+        cell("Muistinumero, sadat").assertExists()
         type(0)
         compose.onNodeWithText("Nyt: kymmenet").assertExists()
         type(4, 1, 7)

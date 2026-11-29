@@ -36,7 +36,7 @@ sealed interface BoardKind {
 
     data class Column(val spec: AnswerSpec.ColumnMultiplication) : BoardKind {
         override val cells = spec.cells.map { c ->
-            val single = spec.factors[1] < 10
+            val single = spec.singleRow
             val what = when (c.kind) {
                 DigitKind.CARRY -> if (single) "Muistinumero" else "Muistinumero, ${c.row + 1}. osatulo"
                 DigitKind.SUM_CARRY -> "Yhteenlaskun muistinumero"
