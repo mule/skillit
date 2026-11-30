@@ -84,7 +84,7 @@
                 {
                     "id": "tens-hundreds-1-44136fa355b3",
                     "prompt": "Laske 7 · 20.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -99,7 +99,7 @@
                 },
                 {
                     "id": "multi-factor-2-44136fa355b3",
-                    "prompt": "Laske 5 · 2 · 4. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 2 · 4. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -250,7 +250,7 @@
                 },
                 {
                     "id": "missing-factor-6-44136fa355b3",
-                    "prompt": "Mikä luku puuttuu? ☐ · 4 = 28",
+                    "prompt": "Mikä luku puuttuu? ☐ · 4 = 28. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Jaa tulo tunnettujen tekijöiden tulolla.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -376,8 +376,8 @@
                 },
                 {
                     "id": "multiples-of-8-44136fa355b3",
-                    "prompt": "Mihin kertotauluihin luku 21 kuuluu? Merkitse 1, jos kuuluu, muuten 0.",
-                    "hint": "Käytä kunkin kertotaulun kertoimia 1–10.",
+                    "prompt": "Mihin kertotauluihin luku 21 kuuluu? Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu.",
+                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko 21? Kirjoita 1 tai 0.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",

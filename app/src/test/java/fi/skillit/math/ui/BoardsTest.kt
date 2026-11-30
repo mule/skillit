@@ -160,6 +160,16 @@ class BoardsTest {
         compose.onNodeWithText("28 + 12").assertExists()
     }
 
+    @Test fun boardsSayWhatGoesInTheBoxes() {
+        show(exercise(AnswerSpec.Numeric(560), "7 * 80"))
+        compose.onNodeWithText("7 · 80").assertExists()
+    }
+
+    @Test fun missingFactorHasAsManyBoxesAsTheProduct() {
+        assertEquals(2, BoardKind.of(exercise(AnswerSpec.MissingFactor(listOf(9, null), 54))).cells.single().maxDigits)
+        assertEquals(3, BoardKind.of(exercise(AnswerSpec.MissingFactor(listOf(null, 2), 120))).cells.single().maxDigits)
+    }
+
     @Test fun productGridFillsEveryBlank() {
         val g = { t: String -> TableEntry.Given(t) }
         val spec = AnswerSpec.FillTable(listOf(
@@ -184,7 +194,7 @@ class BoardsTest {
         val generated = MathGen.generate(GeneratorRef("word", seed = 3)).exercise
         val draft = show(generated)
         compose.onNodeWithText("V:").assertExists()
-        compose.onNodeWithText("Merkitse tiedot").performClick()
+        compose.onNodeWithText("Näytä tiedot").performClick()
         compose.onNodeWithText("osaa · yhteensä ?", substring = true).assertExists()
         typeInto("Vastaus", (generated.answer as AnswerSpec.Numeric).expected)
         assertTrue(generated.answer.check(draft.input())!!.correct)

@@ -95,7 +95,7 @@
       "slots": {"a": {"min": 2, "max": 5}, "b": {"min": 2, "max": 8}, "c": {"min": 2, "max": 10}},
       "text": "Perhe syö {a} kertaa viikossa {b} omenaa. Montako omenaa perhe syö {c} viikossa?",
       "expression": "{a} * {b} * {c}",
-      "hint": "Kertolaskuja voi laskea missä järjestyksessä tahansa. Valitse helppo pari ensin."
+      "hint": "Kertolaskuja voi laskea missä järjestyksessä tahansa. Kerro ensin kaksi lukua, joiden tulo on helppo."
     },
     "price-times": {
       "kind": "word",

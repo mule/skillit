@@ -70,10 +70,21 @@ class InkCellsTest {
         assertEquals("108", row.answer)
         row.eraseTyped()
         assertEquals(listOf(1, 0, null), row.digits)
-        assertNull(row.answer)
+        assertEquals("10", row.answer)
         row.selected = 0; row.type(7)
         row.clear()
         assertEquals(List(3) { null }, row.digits)
+    }
+
+    @Test fun emptyCellsAfterTheNumberAreAllowed() {
+        // A child writes 560 from the left of five boxes.
+        val row = DigitRowState(5).apply { mode = InputMode.NumberPad }
+        row.type(5); row.type(6); row.type(0)
+        assertEquals("560", row.answer)
+        val middle = DigitRowState(5).apply { mode = InputMode.NumberPad }
+        middle.selected = 1; middle.type(4); middle.type(2)
+        assertEquals("42", middle.answer)
+        assertNull(DigitRowState(5).apply { mode = InputMode.NumberPad }.answer)
     }
 
     @Test fun leadingEmptyCellsAreAllowedButGapsAreNot() {

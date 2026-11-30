@@ -870,8 +870,8 @@
                 },
                 {
                     "id": "multiples-of-s2-44136fa355b3",
-                    "prompt": "Mihin kertotauluihin luku 20 kuuluu? Merkitse 1, jos kuuluu, muuten 0.",
-                    "hint": "Käytä kunkin kertotaulun kertoimia 1–10.",
+                    "prompt": "Mihin kertotauluihin luku 20 kuuluu? Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu.",
+                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko 20? Kirjoita 1 tai 0.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -971,8 +971,8 @@
                 },
                 {
                     "id": "multiples-of-s3-44136fa355b3",
-                    "prompt": "Mihin kertotauluihin luku 12 kuuluu? Merkitse 1, jos kuuluu, muuten 0.",
-                    "hint": "Käytä kunkin kertotaulun kertoimia 1–10.",
+                    "prompt": "Mihin kertotauluihin luku 12 kuuluu? Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu.",
+                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko 12? Kirjoita 1 tai 0.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -1072,8 +1072,8 @@
                 },
                 {
                     "id": "multiples-of-s4-44136fa355b3",
-                    "prompt": "Mihin kertotauluihin luku 35 kuuluu? Merkitse 1, jos kuuluu, muuten 0.",
-                    "hint": "Käytä kunkin kertotaulun kertoimia 1–10.",
+                    "prompt": "Mihin kertotauluihin luku 35 kuuluu? Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu.",
+                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko 35? Kirjoita 1 tai 0.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -1173,7 +1173,7 @@
                 },
                 {
                     "id": "missing-factor-s5-44136fa355b3",
-                    "prompt": "Mikä luku puuttuu? ☐ · 7 = 21",
+                    "prompt": "Mikä luku puuttuu? ☐ · 7 = 21. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Jaa tulo tunnettujen tekijöiden tulolla.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1193,7 +1193,7 @@
                 },
                 {
                     "id": "missing-factor-s6-44136fa355b3",
-                    "prompt": "Mikä luku puuttuu? 7 · ☐ = 28",
+                    "prompt": "Mikä luku puuttuu? 7 · ☐ = 28. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Jaa tulo tunnettujen tekijöiden tulolla.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1213,7 +1213,7 @@
                 },
                 {
                     "id": "missing-factor-s7-44136fa355b3",
-                    "prompt": "Mikä luku puuttuu? 6 · ☐ = 42",
+                    "prompt": "Mikä luku puuttuu? 6 · ☐ = 42. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Jaa tulo tunnettujen tekijöiden tulolla.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1233,7 +1233,7 @@
                 },
                 {
                     "id": "missing-factor-s8-44136fa355b3",
-                    "prompt": "Mikä luku puuttuu? 7 · ☐ = 63",
+                    "prompt": "Mikä luku puuttuu? 7 · ☐ = 63. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Jaa tulo tunnettujen tekijöiden tulolla.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1409,7 +1409,7 @@
                 {
                     "id": "tens-hundreds-sb-44136fa355b3",
                     "prompt": "Laske 7 · 70.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1425,7 +1425,7 @@
                 {
                     "id": "tens-hundreds-sc-44136fa355b3",
                     "prompt": "Laske 7 · 20.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1441,7 +1441,7 @@
                 {
                     "id": "tens-hundreds-sd-44136fa355b3",
                     "prompt": "Laske 7 · 40.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1457,7 +1457,7 @@
                 {
                     "id": "tens-hundreds-se-44136fa355b3",
                     "prompt": "Laske 7 · 50.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1473,7 +1473,7 @@
                 {
                     "id": "tens-hundreds-sf-44136fa355b3",
                     "prompt": "Laske 7 · 70.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1489,7 +1489,7 @@
                 {
                     "id": "tens-hundreds-sg-44136fa355b3",
                     "prompt": "Laske 7 · 40.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1505,7 +1505,7 @@
                 {
                     "id": "tens-hundreds-sh-1ba109d68c31",
                     "prompt": "Laske 7 · 600.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1523,7 +1523,7 @@
                 {
                     "id": "tens-hundreds-si-1ba109d68c31",
                     "prompt": "Laske 7 · 800.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1541,7 +1541,7 @@
                 {
                     "id": "tens-hundreds-sj-1ba109d68c31",
                     "prompt": "Laske 7 · 200.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1559,7 +1559,7 @@
                 {
                     "id": "tens-hundreds-sk-1ba109d68c31",
                     "prompt": "Laske 7 · 500.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1577,7 +1577,7 @@
                 {
                     "id": "tens-hundreds-sl-1ba109d68c31",
                     "prompt": "Laske 7 · 700.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1595,7 +1595,7 @@
                 {
                     "id": "tens-hundreds-sm-877d8b69c852",
                     "prompt": "Laske 70 · 80.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1614,7 +1614,7 @@
                 {
                     "id": "tens-hundreds-sn-877d8b69c852",
                     "prompt": "Laske 70 · 30.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1633,7 +1633,7 @@
                 {
                     "id": "tens-hundreds-so-877d8b69c852",
                     "prompt": "Laske 70 · 50.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1652,7 +1652,7 @@
                 {
                     "id": "tens-hundreds-sp-877d8b69c852",
                     "prompt": "Laske 70 · 70.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1671,7 +1671,7 @@
                 {
                     "id": "tens-hundreds-sq-877d8b69c852",
                     "prompt": "Laske 70 · 90.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -1844,7 +1844,7 @@
             "exercises": [
                 {
                     "id": "multi-factor-st-44136fa355b3",
-                    "prompt": "Laske 5 · 2 · 8. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 2 · 8. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1860,7 +1860,7 @@
                 },
                 {
                     "id": "multi-factor-su-44136fa355b3",
-                    "prompt": "Laske 2 · 5 · 2. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 5 · 2. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1876,7 +1876,7 @@
                 },
                 {
                     "id": "multi-factor-sv-44136fa355b3",
-                    "prompt": "Laske 4 · 5 · 2. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 4 · 5 · 2. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1892,7 +1892,7 @@
                 },
                 {
                     "id": "multi-factor-sw-44136fa355b3",
-                    "prompt": "Laske 2 · 2 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 2 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1908,7 +1908,7 @@
                 },
                 {
                     "id": "multi-factor-sx-44136fa355b3",
-                    "prompt": "Laske 2 · 4 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 4 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1924,7 +1924,7 @@
                 },
                 {
                     "id": "multi-factor-sy-44136fa355b3",
-                    "prompt": "Laske 2 · 5 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 5 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1940,7 +1940,7 @@
                 },
                 {
                     "id": "multi-factor-sz-44136fa355b3",
-                    "prompt": "Laske 5 · 2 · 7. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 2 · 7. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1956,7 +1956,7 @@
                 },
                 {
                     "id": "multi-factor-t0-44136fa355b3",
-                    "prompt": "Laske 5 · 2 · 2. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 2 · 2. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1972,7 +1972,7 @@
                 },
                 {
                     "id": "multi-factor-t1-0f3c914ad557",
-                    "prompt": "Laske 4 · 2 · 10. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 4 · 2 · 10. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 10.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -1990,7 +1990,7 @@
                 },
                 {
                     "id": "multi-factor-t2-0f3c914ad557",
-                    "prompt": "Laske 2 · 10 · 6. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 10 · 6. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 10.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -2008,7 +2008,7 @@
                 },
                 {
                     "id": "multi-factor-t3-0f3c914ad557",
-                    "prompt": "Laske 2 · 10 · 8. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 10 · 8. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 10.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -2026,7 +2026,7 @@
                 },
                 {
                     "id": "multi-factor-t4-0f3c914ad557",
-                    "prompt": "Laske 2 · 3 · 10. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 3 · 10. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 10.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -2044,7 +2044,7 @@
                 },
                 {
                     "id": "multi-factor-t5-0f3c914ad557",
-                    "prompt": "Laske 5 · 2 · 10. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 2 · 10. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 10.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -2062,7 +2062,7 @@
                 },
                 {
                     "id": "multi-factor-t6-0f3c914ad557",
-                    "prompt": "Laske 2 · 10 · 7. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 10 · 7. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 10.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -2080,7 +2080,7 @@
                 },
                 {
                     "id": "multi-factor-t7-0f3c914ad557",
-                    "prompt": "Laske 9 · 10 · 2. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 9 · 10 · 2. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 10.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -2098,7 +2098,7 @@
                 },
                 {
                     "id": "multi-factor-t8-0f3c914ad557",
-                    "prompt": "Laske 2 · 3 · 10. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 3 · 10. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 10.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -6050,7 +6050,7 @@
                 {
                     "id": "tens-hundreds-vd-44136fa355b3",
                     "prompt": "Laske 7 · 60.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -6066,7 +6066,7 @@
                 {
                     "id": "tens-hundreds-ve-44136fa355b3",
                     "prompt": "Laske 7 · 80.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "numeric",
@@ -6081,7 +6081,7 @@
                 },
                 {
                     "id": "multi-factor-vf-44136fa355b3",
-                    "prompt": "Laske 2 · 2 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 2 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -6097,7 +6097,7 @@
                 },
                 {
                     "id": "multi-factor-vg-44136fa355b3",
-                    "prompt": "Laske 5 · 2 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 2 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -6501,7 +6501,7 @@
                 },
                 {
                     "id": "missing-factor-vq-0f3c914ad557",
-                    "prompt": "Mikä luku puuttuu? 30 · ☐ = 150",
+                    "prompt": "Mikä luku puuttuu? 30 · ☐ = 150. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Jaa tulo tunnettujen tekijöiden tulolla.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
@@ -6523,7 +6523,7 @@
                 },
                 {
                     "id": "missing-factor-vr-0f3c914ad557",
-                    "prompt": "Mikä luku puuttuu? ☐ · 7 = 210",
+                    "prompt": "Mikä luku puuttuu? ☐ · 7 = 210. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Jaa tulo tunnettujen tekijöiden tulolla.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {

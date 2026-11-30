@@ -125,7 +125,7 @@ object MathGen {
                 val rest = boundedFactors(count - 2, restTens, MAX_PRODUCT / pair.reduce(Int::times), rng)
                 smart = pair + rest
                 factors = smart.shuffled(rng)
-                prompt = "Laske ${factors.joinToString(" · ")}. Valitse helppo laskujärjestys."
+                prompt = "Laske ${factors.joinToString(" · ")}. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos."
                 hint = "Kerro ensin ${pair[0]} ja ${pair[1]}."
                 answer = numeric(factors.joinToString(" * "))
             }
@@ -171,7 +171,7 @@ object MathGen {
                 val blank = rng.nextInt(count)
                 answer = AnswerSpec.MissingFactor(factors.mapIndexed { i, n -> if (i == blank) null else n }, factors.reduce(Int::times))
                 expression = factors.joinToString(" * ")
-                prompt = "Mikä luku puuttuu? ${factors.mapIndexed { i, n -> if (i == blank) "☐" else "$n" }.joinToString(" · ")} = ${answer.product}"
+                prompt = "Mikä luku puuttuu? ${factors.mapIndexed { i, n -> if (i == blank) "☐" else "$n" }.joinToString(" · ")} = ${answer.product}. Kirjoita puuttuva luku ruutuun."
                 hint = "Jaa tulo tunnettujen tekijöiden tulolla."
             }
             "product-grid" -> {
@@ -190,8 +190,8 @@ object MathGen {
                     (2..max).map { TableEntry.Given("$it:n kertotaulu") },
                     (2..max).map { TableEntry.Blank("t$it", if (n % it == 0 && n / it in 1..10) 1 else 0) },
                 ))
-                prompt = "Mihin kertotauluihin luku $n kuuluu? Merkitse 1, jos kuuluu, muuten 0."
-                hint = "Käytä kunkin kertotaulun kertoimia 1–10."
+                prompt = "Mihin kertotauluihin luku $n kuuluu? Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu."
+                hint = "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko $n? Kirjoita 1 tai 0."
             }
             "word" -> {
                 val template = p.int("template", 0..2, draw(0, 2))
@@ -280,11 +280,11 @@ object MathGen {
 
     const val MAX_PRODUCT = 10_000
 
-    /** Singular/plural must match the number of zeros: "Lisää nolla" for 9 · 80, "Lisää nollat" for 9 · 800. */
+    /** Singular/plural must match the number of zeros: "nolla" for 9 · 80, "nollat" for 9 · 800. "Kirjoita … loppuun", not "lisää" (= add). */
     internal fun tensHundredsHint(zeros: Int, split: Boolean): String = when {
-        split -> "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi."
-        zeros == 1 -> "Kerro ensin ilman nollaa. Lisää nolla lopuksi."
-        else -> "Kerro ensin ilman nollia. Lisää nollat lopuksi."
+        split -> "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun."
+        zeros == 1 -> "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun."
+        else -> "Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun."
     }
 
     /** Column hints: multiply first, then add the carry. The tens method (234 · 20) writes the zero first, as in the workbook. */
