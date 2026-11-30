@@ -313,7 +313,7 @@ fun NumberBoard(kind: BoardKind.Number, exercise: PackExercise, cellOf: @Composa
 }
 
 /**
- * Word problem: the story, a "Merkitse tiedot" bar-model helper and the answer line "V: ___".
+ * Word problem: the story, a "Näytä tiedot" bar-model helper and the answer line "V: ___".
  * The helper is scratch work only; it is never checked and gives no XP. No read-aloud (settled in #31).
  */
 @Composable

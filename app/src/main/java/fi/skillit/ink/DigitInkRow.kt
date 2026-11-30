@@ -27,7 +27,7 @@ enum class CellKind(val scale: Float) { Answer(1f), Carry(0.6f) }
  *
  * It works the same in both input modes: with the pen each cell is read by the recogniser; with the
  * number pad the child types into the selected cell. Either way [digits] holds what the child means,
- * and [answer] is the row as a number string once every cell is filled.
+ * and [answer] is the row as a number string once the written digits have no gap (empty cells before or after are fine).
  */
 @Stable
 class DigitRowState(val cells: Int, val kind: CellKind = CellKind.Answer) {

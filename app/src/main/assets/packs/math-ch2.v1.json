@@ -1336,7 +1336,7 @@
                 {
                     "id": "multiples-of-27zitcjeyc479-dbb9aa1f6705",
                     "prompt": "Mihin kertotauluihin luku 8 kuuluu? Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu.",
-                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko 8? Kirjoita 1 tai 0.",
+                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko tulokseksi 8? Kirjoita 1 tai 0.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -1439,7 +1439,7 @@
                 {
                     "id": "multiples-of-pyjqd3ddsb0k-dbb9aa1f6705",
                     "prompt": "Mihin kertotauluihin luku 45 kuuluu? Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu.",
-                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko 45? Kirjoita 1 tai 0.",
+                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko tulokseksi 45? Kirjoita 1 tai 0.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -1542,7 +1542,7 @@
                 {
                     "id": "multiples-of-2i3f15slhfxlp-dbb9aa1f6705",
                     "prompt": "Mihin kertotauluihin luku 35 kuuluu? Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu.",
-                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko 35? Kirjoita 1 tai 0.",
+                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko tulokseksi 35? Kirjoita 1 tai 0.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -2652,7 +2652,7 @@
                 {
                     "id": "word-r3jzi5jjewtn-cd72eaa83b16",
                     "prompt": "Paketissa on 50 näkkileipää. Kauppaan tilataan 20 pakettia. Montako näkkileipää tilataan yhteensä?",
-                    "hint": "Kerro luvut ilman nollia ja lisää nollat lopuksi.",
+                    "hint": "Kerro luvut ilman nollia ja kirjoita nollat lopuksi tuloksen loppuun.",
                     "explanation": "20 · 50 = 1000",
                     "answer": {
                         "type": "numeric",
@@ -2675,7 +2675,7 @@
                 {
                     "id": "word-2ukm1hlawhnom-739294a3c026",
                     "prompt": "Paketissa on 50 näkkileipää. Kauppaan tilataan 60 pakettia. Montako näkkileipää tilataan yhteensä?",
-                    "hint": "Kerro luvut ilman nollia ja lisää nollat lopuksi.",
+                    "hint": "Kerro luvut ilman nollia ja kirjoita nollat lopuksi tuloksen loppuun.",
                     "explanation": "60 · 50 = 3000",
                     "answer": {
                         "type": "numeric",
@@ -2698,7 +2698,7 @@
                 {
                     "id": "word-3gtvee5mce6ca-92c3f81b69f2",
                     "prompt": "Paketissa on 40 näkkileipää. Kauppaan tilataan 50 pakettia. Montako näkkileipää tilataan yhteensä?",
-                    "hint": "Kerro luvut ilman nollia ja lisää nollat lopuksi.",
+                    "hint": "Kerro luvut ilman nollia ja kirjoita nollat lopuksi tuloksen loppuun.",
                     "explanation": "50 · 40 = 2000",
                     "answer": {
                         "type": "numeric",
@@ -2721,7 +2721,7 @@
                 {
                     "id": "word-2zhqrsws7zlal-0917caa952e4",
                     "prompt": "Paketissa on 50 näkkileipää. Kauppaan tilataan 30 pakettia. Montako näkkileipää tilataan yhteensä?",
-                    "hint": "Kerro luvut ilman nollia ja lisää nollat lopuksi.",
+                    "hint": "Kerro luvut ilman nollia ja kirjoita nollat lopuksi tuloksen loppuun.",
                     "explanation": "30 · 50 = 1500",
                     "answer": {
                         "type": "numeric",
@@ -11439,7 +11439,7 @@
                 {
                     "id": "word-2pk3m8n856r7e-437b94aba42c",
                     "prompt": "Pakkauksessa on 130 tarraa. Montako tarraa on 40 pakkauksessa?",
-                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja lisää nolla tuloksen loppuun.",
+                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja kirjoita nolla tuloksen loppuun.",
                     "explanation": "40 · 130 = 5200",
                     "answer": {
                         "type": "numeric",
@@ -11462,7 +11462,7 @@
                 {
                     "id": "word-1lie651n86aao-3fcb2d434b88",
                     "prompt": "Pakkauksessa on 115 tarraa. Montako tarraa on 40 pakkauksessa?",
-                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja lisää nolla tuloksen loppuun.",
+                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja kirjoita nolla tuloksen loppuun.",
                     "explanation": "40 · 115 = 4600",
                     "answer": {
                         "type": "numeric",
@@ -11485,7 +11485,7 @@
                 {
                     "id": "word-3hbbxdsfj55qy-ddffb67f8a1c",
                     "prompt": "Pakkauksessa on 195 tarraa. Montako tarraa on 20 pakkauksessa?",
-                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja lisää nolla tuloksen loppuun.",
+                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja kirjoita nolla tuloksen loppuun.",
                     "explanation": "20 · 195 = 3900",
                     "answer": {
                         "type": "numeric",
@@ -11508,7 +11508,7 @@
                 {
                     "id": "word-2oymccopy4swr-db3ec343d1d1",
                     "prompt": "Pakkauksessa on 150 tarraa. Montako tarraa on 30 pakkauksessa?",
-                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja lisää nolla tuloksen loppuun.",
+                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja kirjoita nolla tuloksen loppuun.",
                     "explanation": "30 · 150 = 4500",
                     "answer": {
                         "type": "numeric",
@@ -11531,7 +11531,7 @@
                 {
                     "id": "word-uk5nkxbzbdxl-02c25a6a873b",
                     "prompt": "Pakkauksessa on 150 tarraa. Montako tarraa on 20 pakkauksessa?",
-                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja lisää nolla tuloksen loppuun.",
+                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja kirjoita nolla tuloksen loppuun.",
                     "explanation": "20 · 150 = 3000",
                     "answer": {
                         "type": "numeric",
@@ -11554,7 +11554,7 @@
                 {
                     "id": "word-2vgngpmu0vqdo-963b50d6eb85",
                     "prompt": "Pakkauksessa on 145 tarraa. Montako tarraa on 30 pakkauksessa?",
-                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja lisää nolla tuloksen loppuun.",
+                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja kirjoita nolla tuloksen loppuun.",
                     "explanation": "30 · 145 = 4350",
                     "answer": {
                         "type": "numeric",
@@ -12671,7 +12671,7 @@
                 {
                     "id": "word-3i4mqntnbg3jh-fabd46389ee6",
                     "prompt": "Paketissa on 20 näkkileipää. Kauppaan tilataan 60 pakettia. Montako näkkileipää tilataan yhteensä?",
-                    "hint": "Kerro luvut ilman nollia ja lisää nollat lopuksi.",
+                    "hint": "Kerro luvut ilman nollia ja kirjoita nollat lopuksi tuloksen loppuun.",
                     "explanation": "60 · 20 = 1200",
                     "answer": {
                         "type": "numeric",
@@ -12694,7 +12694,7 @@
                 {
                     "id": "word-1dcmj8gw5nnx9-25352131b02a",
                     "prompt": "Paketissa on 50 näkkileipää. Kauppaan tilataan 40 pakettia. Montako näkkileipää tilataan yhteensä?",
-                    "hint": "Kerro luvut ilman nollia ja lisää nollat lopuksi.",
+                    "hint": "Kerro luvut ilman nollia ja kirjoita nollat lopuksi tuloksen loppuun.",
                     "explanation": "40 · 50 = 2000",
                     "answer": {
                         "type": "numeric",

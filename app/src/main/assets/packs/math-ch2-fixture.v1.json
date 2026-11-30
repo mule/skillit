@@ -871,7 +871,7 @@
                 {
                     "id": "multiples-of-s2-44136fa355b3",
                     "prompt": "Mihin kertotauluihin luku 20 kuuluu? Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu.",
-                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko 20? Kirjoita 1 tai 0.",
+                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko tulokseksi 20? Kirjoita 1 tai 0.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -972,7 +972,7 @@
                 {
                     "id": "multiples-of-s3-44136fa355b3",
                     "prompt": "Mihin kertotauluihin luku 12 kuuluu? Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu.",
-                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko 12? Kirjoita 1 tai 0.",
+                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko tulokseksi 12? Kirjoita 1 tai 0.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -1073,7 +1073,7 @@
                 {
                     "id": "multiples-of-s4-44136fa355b3",
                     "prompt": "Mihin kertotauluihin luku 35 kuuluu? Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu.",
-                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko 35? Kirjoita 1 tai 0.",
+                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko tulokseksi 35? Kirjoita 1 tai 0.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
