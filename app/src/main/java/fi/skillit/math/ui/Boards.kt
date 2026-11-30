@@ -242,7 +242,8 @@ fun StepsBoard(kind: BoardKind.Steps, exercise: PackExercise, guided: Boolean, c
         ?.takeIf { guided && kind.spec.labels.isEmpty() && it.size == kind.cells.size }
     Text("Kirjoita jokaiseen ruutuun vain luku, ei laskumerkkejä. Yksi ruutu on yksi välivaihe: " +
         "ensin sulut, sitten kerto- ja jakolaskut, lopuksi yhteen- ja vähennyslaskut.")
-    if (calculations == null) Text("Mieti itse, mikä lasketaan ensin.", style = MaterialTheme.typography.bodyMedium)
+    if (calculations != null) Text("(1.) tarkoittaa rivin 1 tulosta.", style = MaterialTheme.typography.bodyMedium)
+    else if (!guided) Text("Mieti itse, mikä lasketaan ensin.", style = MaterialTheme.typography.bodyMedium)
     kind.cells.forEachIndexed { i, cell ->
         Row(Modifier.horizontalScroll(rememberScrollState()), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             Text(if (i == kind.cells.lastIndex) "V:" else "${i + 1}.", style = MaterialTheme.typography.titleLarge, modifier = Modifier.width(40.dp))

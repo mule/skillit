@@ -17,12 +17,15 @@ class Expression private constructor(private val tree: Node, private val tokens:
     fun steps(): List<Int> = reductions().map { it.result }.ifEmpty { listOf(value) }
 
     /**
-     * What each of [steps] calculates, in display form ("28 + 12", "2 · 30", "60 - 40"), one per step.
-     * Empty for a bare number. Shown to the child as guidance, so it uses the same school order as [steps].
+     * What each of [steps] calculates, in display form, one per step. A number that is an earlier step's
+     * result is shown as that row, "(1.)", never as its value, so the guidance does not give away the
+     * earlier answers: `2 * 30 - (28 + 12)` gives "28 + 12", "2 · 30", "(2.) - (1.)".
+     * Empty for a bare number. Uses the same school order as [steps].
      */
     fun stepCalculations(): List<String> = reductions().map { r ->
         val op = when (r.op) { '*' -> '·'; '/' -> ':'; else -> r.op }
-        "${r.a} $op ${r.b}"
+        fun operand(n: Token.Num) = n.step?.let { "(${it + 1}.)" } ?: "${n.value}"
+        "${operand(r.a)} $op ${operand(r.b)}"
     }
 
     /**
@@ -44,12 +47,14 @@ class Expression private constructor(private val tree: Node, private val tokens:
             if (work.none { it == Token.Open }) groups += work.indices
             var choices = 0
             for (g in groups) {
-                val ops = g.filter { work[it] is Token.Op }
+                val ops = g.filter { work[it] is Token.Op }.map { (work[it] as Token.Op).symbol }
                 if (ops.isEmpty()) continue
-                val mulDiv = ops.filter { (work[it] as Token.Op).symbol in MUL_DIV }
-                val level = mulDiv.ifEmpty { ops }
-                // Only * and + can be regrouped; with / or - only the leftmost operation is right.
-                choices += if (level.all { (work[it] as Token.Op).symbol in "*+" }) level.size else 1
+                // Runs of · and : separated by + or -: each run can be worked on independently of the others.
+                val runs = ops.joinToString("").split('+', '-').filter { it.isNotEmpty() }
+                // Inside a run (or among + and - when there is no · or :), only * and + can be regrouped;
+                // with : or - only the leftmost operation is right.
+                fun options(run: String) = if (run.all { it in "*+" }) run.length else 1
+                choices += if (runs.isNotEmpty()) runs.sumOf { options(it) } else options(ops.joinToString(""))
             }
             if (choices > 1) return true
             if (!reduceOnce(work)) break
@@ -73,7 +78,7 @@ class Expression private constructor(private val tree: Node, private val tokens:
         return true
     }
 
-    private class Reduction(val a: Int, val op: Char, val b: Int, val result: Int)
+    private class Reduction(val a: Token.Num, val op: Char, val b: Token.Num, val result: Int)
 
     private fun reductions(): List<Reduction> {
         val work = tokens.toMutableList()
@@ -89,13 +94,13 @@ class Expression private constructor(private val tree: Node, private val tokens:
             val segment = from until to
             val op = segment.firstOrNull { (work[it] as? Token.Op)?.symbol?.let { s -> s in MUL_DIV } == true }
                 ?: segment.first { work[it] is Token.Op }
-            val a = (work[op - 1] as Token.Num).value
-            val b = (work[op + 1] as Token.Num).value
+            val a = work[op - 1] as Token.Num
+            val b = work[op + 1] as Token.Num
             val symbol = (work[op] as Token.Op).symbol
-            val result = apply(symbol, a, b)
-            steps += Reduction(a, symbol, b, result)
+            val result = apply(symbol, a.value, b.value)
             repeat(3) { work.removeAt(op - 1) }
-            work.add(op - 1, Token.Num(result))
+            work.add(op - 1, Token.Num(result, step = steps.size))
+            steps += Reduction(a, symbol, b, result)
         }
         return steps
     }
@@ -120,7 +125,8 @@ class Expression private constructor(private val tree: Node, private val tokens:
     }
 
     private sealed interface Token {
-        data class Num(val value: Int) : Token
+        /** [step]: the index of the step that produced this number, or null for a number written in the expression. */
+        data class Num(val value: Int, val step: Int? = null) : Token
         data class Op(val symbol: Char) : Token
         data object Open : Token
         data object Close : Token

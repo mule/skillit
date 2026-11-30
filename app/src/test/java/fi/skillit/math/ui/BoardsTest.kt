@@ -140,7 +140,9 @@ class BoardsTest {
         val spec = AnswerSpec.Steps(Expression.parse(expression).steps())
         show(exercise(spec, expression), guided = true)
         compose.onNodeWithText("Kirjoita jokaiseen ruutuun vain luku", substring = true).assertExists()
-        listOf("28 + 12", "2 · 30", "60 - 40").forEach { compose.onNodeWithText(it).assertExists() }
+        listOf("28 + 12", "2 · 30", "(2.) - (1.)").forEach { compose.onNodeWithText(it).assertExists() }
+        // The earlier answers (40, 60) are not shown.
+        compose.onNodeWithText("60 - 40").assertDoesNotExist()
     }
 
     @Test fun stepsLeaveTheOrderToTheChildUntilAWrongAnswer() {
