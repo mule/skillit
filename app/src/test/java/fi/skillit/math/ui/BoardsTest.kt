@@ -27,10 +27,10 @@ import org.robolectric.RobolectricTestRunner
 class BoardsTest {
     @get:Rule val compose = createComposeRule()
 
-    private fun show(exercise: PackExercise, check: CheckResult? = null): AnswerDraft {
+    private fun show(exercise: PackExercise, check: CheckResult? = null, guided: Boolean = false): AnswerDraft {
         val draft = AnswerDraft(BoardKind.of(exercise))
         compose.setContent { MaterialTheme { Column(Modifier.verticalScroll(rememberScrollState())) {
-            MathBoard(exercise, draft, PadInput, check, enabled = true)
+            MathBoard(exercise, draft, PadInput, check, enabled = true, guided = guided)
         } } }
         return draft
     }
@@ -101,6 +101,18 @@ class BoardsTest {
         assertTrue(spec.check(draft.input())!!.correct)
     }
 
+    @Test fun tensMethodPutsTheMultiplicandOverTheNonZeroDigit() {
+        // Workbook p. 107: 216 · 20 has the 6 above the 2 and the 0 in a column of its own.
+        show(exercise(AnswerSpec.ColumnMultiplication.layout(37, 20), "37 * 20"))
+        // The board's given digit, not the number pad key below it; digits are centred in equal-width cells.
+        fun left(text: String) = compose.onAllNodesWithText(text).fetchSemanticsNodes()
+            .filter { it.config.contains(androidx.compose.ui.semantics.SemanticsProperties.Text) && !it.boundsInRoot.isEmpty }
+            .minBy { it.boundsInRoot.top }.boundsInRoot.center.x
+        assertEquals(left("2"), left("7"), 0.5f)
+        assertTrue(left("0") > left("7"))
+        assertTrue(left("3") < left("2"))
+    }
+
     @Test fun twoDigitMultiplierShowsPartialRowsAndSumCarries() {
         val spec = AnswerSpec.ColumnMultiplication.layout(47, 36)
         val draft = show(exercise(spec, "47 * 36"))
@@ -121,6 +133,29 @@ class BoardsTest {
         cell("Vastaus, 31").performClick()
         compose.onNodeWithText("Pyyhi").performScrollTo().performClick()
         cell("Vastaus, 3").assertExists()
+    }
+
+    @Test fun stepsShowWhatEachStepCalculatesOnlyWhenGuided() {
+        val expression = "2 * 30 - (28 + 12)"
+        val spec = AnswerSpec.Steps(Expression.parse(expression).steps())
+        show(exercise(spec, expression), guided = true)
+        compose.onNodeWithText("Kirjoita jokaiseen ruutuun vain luku", substring = true).assertExists()
+        listOf("28 + 12", "2 · 30", "60 - 40").forEach { compose.onNodeWithText(it).assertExists() }
+    }
+
+    @Test fun stepsLeaveTheOrderToTheChildUntilAWrongAnswer() {
+        val expression = "2 * 30 - (28 + 12)"
+        val spec = AnswerSpec.Steps(Expression.parse(expression).steps())
+        show(exercise(spec, expression))
+        compose.onNodeWithText("28 + 12").assertDoesNotExist()
+        compose.onNodeWithText("Mieti itse, mikä lasketaan ensin.").assertExists()
+    }
+
+    @Test fun stepsShowTheCalculationsAfterAWrongAnswer() {
+        val expression = "2 * 30 - (28 + 12)"
+        val spec = AnswerSpec.Steps(Expression.parse(expression).steps())
+        show(exercise(spec, expression), spec.check(AnswerInput.steps(100, 60, 20))!!)
+        compose.onNodeWithText("28 + 12").assertExists()
     }
 
     @Test fun productGridFillsEveryBlank() {

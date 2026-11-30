@@ -17,9 +17,11 @@ import androidx.compose.ui.semantics.*
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import fi.skillit.engine.AnswerSpec
 import fi.skillit.engine.ExerciseSession
 import fi.skillit.engine.adaptive.AttemptEvent
 import fi.skillit.engine.adaptive.InputMethod
+import fi.skillit.engine.pack.Expression
 import fi.skillit.engine.pack.PackExercise
 import fi.skillit.math.*
 import fi.skillit.coach.*
@@ -376,7 +378,14 @@ private fun LessonScreen(
     })
     if (attempt.retry) Text("Uusi yritys · voit saada 5 XP")
     Text(exercise.prompt, style = MaterialTheme.typography.titleLarge)
-    MathBoard(exercise, draft, input, feedback?.check ?: previous, enabled = !busy && feedback == null)
+    // Step items: what each step calculates is shown on the session's first step item and on a retry;
+    // otherwise the child chooses the order (MathBoard also shows it after a wrong check).
+    val firstSteps = session.questions.firstOrNull { byId[it.id]?.answer is AnswerSpec.Steps }?.id == exercise.id
+    // The step check expects the school order, so an item with another valid order always shows it.
+    val otherOrders = exercise.answer is AnswerSpec.Steps &&
+        exercise.expression?.let { runCatching { Expression.parse(it).hasOtherValidOrders() }.getOrDefault(false) } == true
+    MathBoard(exercise, draft, input, feedback?.check ?: previous, enabled = !busy && feedback == null,
+        guided = firstSteps || attempt.retry || otherOrders)
     if (feedback == null) {
         Button(onClick = {
             if (busy) return@Button

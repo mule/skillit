@@ -60,4 +60,26 @@ class ExpressionTest {
         assertThrows(IllegalArgumentException::class.java) { Expression.parse("(".repeat(100_000)) }
         assertThrows(IllegalArgumentException::class.java) { Expression.parse("1+".repeat(100) + "1") }
     }
+
+    @Test fun stepCalculationsDescribeEachStepInSchoolOrder() {
+        assertEquals(listOf("28 + 12", "2 · 30", "60 - 40"), Expression.parse("2 * 30 - (28 + 12)").stepCalculations())
+        assertEquals(listOf("200 + 300", "2 · 500", "1200 - 1000"), Expression.parse("1200 - 2 * (200 + 300)").stepCalculations())
+        assertEquals(listOf("3 + 6", "5 · 9", "30 + 45"), Expression.parse("30 + 5 * (3 + 6)").stepCalculations())
+        assertEquals(listOf("40 : 2"), Expression.parse("(40) / 2").stepCalculations())
+        assertEquals(emptyList<String>(), Expression.parse("7").stepCalculations())
+        listOf("2 * 30 - (28 + 12)", "1 + 2 * 3 - 4", "(140 - 90) * (100 - 80)").forEach {
+            assertEquals(it, Expression.parse(it).steps().size, Expression.parse(it).stepCalculations().size)
+        }
+    }
+
+    @Test fun otherValidOrdersAreDetected() {
+        assertTrue(Expression.parse("(180 - 150) * (60 - 10)").hasOtherValidOrders())
+        assertTrue(Expression.parse("5 + 9 * 7 * (7 + 1)").hasOtherValidOrders())
+        assertTrue(Expression.parse("2 * 3 + 4 * 5").hasOtherValidOrders())
+        assertFalse(Expression.parse("2 * 30 - (28 + 12)").hasOtherValidOrders())
+        assertFalse(Expression.parse("8 * (18 - 13)").hasOtherValidOrders())
+        assertFalse(Expression.parse("1200 - 2 * (200 + 300)").hasOtherValidOrders())
+        assertFalse(Expression.parse("20 - 5 - 3").hasOtherValidOrders())
+        assertFalse(Expression.parse("7").hasOtherValidOrders())
+    }
 }
