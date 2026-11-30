@@ -127,9 +127,13 @@ class AnswerDraft(val kind: BoardKind) {
     fun activeCell(): InputCell? = kind.cells.firstOrNull { it.id in kind.required && values[it.id]?.value == null }
 }
 
-/** Board for any math item. [check] marks the first wrong cell after an answer, or from the previous try. */
+/**
+ * Board for any math item. [check] marks the first wrong cell after an answer, or from the previous try.
+ * [guided] shows what each step calculates (the session's first step item, or after a wrong answer); otherwise
+ * the child chooses the order of operations, which is the skill being practised.
+ */
 @Composable
-fun MathBoard(exercise: PackExercise, draft: AnswerDraft, input: DigitInput, check: CheckResult?, enabled: Boolean) {
+fun MathBoard(exercise: PackExercise, draft: AnswerDraft, input: DigitInput, check: CheckResult?, enabled: Boolean, guided: Boolean = false) {
     val firstWrong = check?.firstWrong?.id
     val cellOf: @Composable (InputCell, Modifier) -> Unit = { cell, modifier ->
         input.Cell(
@@ -141,7 +145,7 @@ fun MathBoard(exercise: PackExercise, draft: AnswerDraft, input: DigitInput, che
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
         when (val kind = draft.kind) {
             is BoardKind.Column -> ColumnMultiplicationBoard(kind, draft, cellOf)
-            is BoardKind.Steps -> StepsBoard(kind, exercise, cellOf)
+            is BoardKind.Steps -> StepsBoard(kind, exercise, guided || check?.correct == false, cellOf)
             is BoardKind.Table -> TableBoard(kind, input::width, cellOf)
             is BoardKind.Missing -> MissingFactorBoard(kind, cellOf)
             is BoardKind.Number -> if (kind.word) WordProblemCard(exercise, kind, cellOf) else NumberBoard(kind, cellOf)
@@ -181,13 +185,15 @@ fun ColumnMultiplicationBoard(kind: BoardKind.Column, draft: AnswerDraft, cellOf
             val row = spec.cells.filter(filter)
             if (row.isNotEmpty()) add(row.associate { it.column to (null to it.id) })
         }
-        fun given(number: Int, sign: Boolean) = add(buildMap {
-            number.toString().reversed().forEachIndexed { col, ch -> put(col, "$ch" to null) }
+        fun given(number: Int, sign: Boolean, offset: Int = 0) = add(buildMap {
+            number.toString().reversed().forEachIndexed { col, ch -> put(col + offset, "$ch" to null) }
             if (sign) put(width - 1, "·" to null)
         })
         val multiplierRows = if (single) listOf(0) else bottom.toString().indices.toList()
         multiplierRows.reversed().forEach { r -> cellRow { it.kind == DigitKind.CARRY && it.row == r } }
-        given(top, false)
+        // Workbook tens method (p. 107): the multiplicand moves left past the multiplier's zeros, so its ones digit
+        // sits above the digit it is multiplied by and each zero gets its own column (216 over the 2 of 20).
+        given(top, false, offset = if (single) spec.shift else 0)
         given(bottom, true)
         add(null)
         if (!single) {
@@ -229,12 +235,19 @@ private fun GivenDigit(text: String, modifier: Modifier) {
 
 /** Order of operations and several factors: one step per line, in school order. */
 @Composable
-fun StepsBoard(kind: BoardKind.Steps, exercise: PackExercise, cellOf: @Composable (InputCell, Modifier) -> Unit) {
+fun StepsBoard(kind: BoardKind.Steps, exercise: PackExercise, guided: Boolean, cellOf: @Composable (InputCell, Modifier) -> Unit) {
     exercise.expression?.let { Text(it.replace('*', '·').replace('/', ':'), style = MaterialTheme.typography.headlineSmall) }
-    Text("Laske yksi vaihe kerrallaan: ensin sulut, sitten kertolaskut, lopuksi yhteenlaskut.")
+    // Only when they line up with the answer cells (a spec with its own step labels keeps those).
+    val calculations = exercise.expression?.let { runCatching { Expression.parse(it).stepCalculations() }.getOrNull() }
+        ?.takeIf { guided && kind.spec.labels.isEmpty() && it.size == kind.cells.size }
+    Text("Kirjoita jokaiseen ruutuun vain luku, ei laskumerkkejä. Yksi ruutu on yksi välivaihe: " +
+        "ensin sulut, sitten kerto- ja jakolaskut, lopuksi yhteen- ja vähennyslaskut.")
+    if (calculations != null) Text("(1.) tarkoittaa rivin 1 tulosta.", style = MaterialTheme.typography.bodyMedium)
+    else if (!guided) Text("Mieti itse, mikä lasketaan ensin.", style = MaterialTheme.typography.bodyMedium)
     kind.cells.forEachIndexed { i, cell ->
         Row(Modifier.horizontalScroll(rememberScrollState()), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             Text(if (i == kind.cells.lastIndex) "V:" else "${i + 1}.", style = MaterialTheme.typography.titleLarge, modifier = Modifier.width(40.dp))
+            calculations?.let { Text(it[i], style = MaterialTheme.typography.titleLarge) }
             Text("=", style = MaterialTheme.typography.titleLarge)
             cellOf(cell, Modifier)
         }

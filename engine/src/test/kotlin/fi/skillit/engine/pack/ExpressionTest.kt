@@ -60,4 +60,31 @@ class ExpressionTest {
         assertThrows(IllegalArgumentException::class.java) { Expression.parse("(".repeat(100_000)) }
         assertThrows(IllegalArgumentException::class.java) { Expression.parse("1+".repeat(100) + "1") }
     }
+
+    @Test fun stepCalculationsDescribeEachStepInSchoolOrder() {
+        assertEquals(listOf("28 + 12", "2 · 30", "(2.) - (1.)"), Expression.parse("2 * 30 - (28 + 12)").stepCalculations())
+        assertEquals(listOf("200 + 300", "2 · (1.)", "1200 - (2.)"), Expression.parse("1200 - 2 * (200 + 300)").stepCalculations())
+        assertEquals(listOf("3 + 6", "5 · (1.)", "30 + (2.)"), Expression.parse("30 + 5 * (3 + 6)").stepCalculations())
+        // Earlier results are never printed: the guidance must not give the answers away.
+        assertEquals(listOf("2 + 2", "11 · 4", "(2.) · (1.)", "2 + (3.)"), Expression.parse("2 + 11 * 4 * (2 + 2)").stepCalculations())
+        assertEquals(listOf("40 : 2"), Expression.parse("(40) / 2").stepCalculations())
+        assertEquals(emptyList<String>(), Expression.parse("7").stepCalculations())
+        listOf("2 * 30 - (28 + 12)", "1 + 2 * 3 - 4", "(140 - 90) * (100 - 80)").forEach {
+            assertEquals(it, Expression.parse(it).steps().size, Expression.parse(it).stepCalculations().size)
+        }
+    }
+
+    @Test fun otherValidOrdersAreDetected() {
+        assertTrue(Expression.parse("(180 - 150) * (60 - 10)").hasOtherValidOrders())
+        assertTrue(Expression.parse("5 + 9 * 7 * (7 + 1)").hasOtherValidOrders())
+        assertTrue(Expression.parse("2 * 3 + 4 * 5").hasOtherValidOrders())
+        assertFalse(Expression.parse("2 * 30 - (28 + 12)").hasOtherValidOrders())
+        assertFalse(Expression.parse("8 * (18 - 13)").hasOtherValidOrders())
+        assertFalse(Expression.parse("1200 - 2 * (200 + 300)").hasOtherValidOrders())
+        assertFalse(Expression.parse("20 - 5 - 3").hasOtherValidOrders())
+        assertTrue(Expression.parse("12 / 3 + 2 * 2").hasOtherValidOrders())
+        assertTrue(Expression.parse("8 / 2 + 6 / 3").hasOtherValidOrders())
+        assertFalse(Expression.parse("24 / 4 / 2").hasOtherValidOrders())
+        assertFalse(Expression.parse("7").hasOtherValidOrders())
+    }
 }

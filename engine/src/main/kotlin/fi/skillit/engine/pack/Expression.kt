@@ -14,9 +14,75 @@ class Expression private constructor(private val tree: Node, private val tokens:
      * subtraction left to right. Parentheses that hold a single number are dropped without a step.
      * `30 + 5 * (3 + 6)` gives `[9, 45, 75]`. A bare number gives `[value]`.
      */
-    fun steps(): List<Int> {
+    fun steps(): List<Int> = reductions().map { it.result }.ifEmpty { listOf(value) }
+
+    /**
+     * What each of [steps] calculates, in display form, one per step. A number that is an earlier step's
+     * result is shown as that row, "(1.)", never as its value, so the guidance does not give away the
+     * earlier answers: `2 * 30 - (28 + 12)` gives "28 + 12", "2 · 30", "(2.) - (1.)".
+     * Empty for a bare number. Uses the same school order as [steps].
+     */
+    fun stepCalculations(): List<String> = reductions().map { r ->
+        val op = when (r.op) { '*' -> '·'; '/' -> ':'; else -> r.op }
+        fun operand(n: Token.Num) = n.step?.let { "(${it + 1}.)" } ?: "${n.value}"
+        "${operand(r.a)} $op ${operand(r.b)}"
+    }
+
+    /**
+     * True when a child could correctly reach the answer by doing the steps in another order than [steps]:
+     * two separate parentheses ((180 - 150) · (60 - 10)), or a chain of multiplications or additions where a
+     * later pair can go first (9 · 7 · 8). Such items always show what each step calculates, because the
+     * step check expects the school order.
+     */
+    fun hasOtherValidOrders(): Boolean {
         val work = tokens.toMutableList()
-        val steps = mutableListOf<Int>()
+        while (work.size > 1) {
+            // Innermost groups: spans between "(" and its ")" with no parentheses inside, or the whole list.
+            val groups = mutableListOf<IntRange>()
+            var open = -1
+            work.forEachIndexed { i, t ->
+                if (t == Token.Open) open = i
+                if (t == Token.Close && open >= 0) { groups += (open + 1) until i; open = -1 }
+            }
+            if (work.none { it == Token.Open }) groups += work.indices
+            var choices = 0
+            for (g in groups) {
+                val ops = g.filter { work[it] is Token.Op }.map { (work[it] as Token.Op).symbol }
+                if (ops.isEmpty()) continue
+                // Runs of · and : separated by + or -: each run can be worked on independently of the others.
+                val runs = ops.joinToString("").split('+', '-').filter { it.isNotEmpty() }
+                // Inside a run (or among + and - when there is no · or :), only * and + can be regrouped;
+                // with : or - only the leftmost operation is right.
+                fun options(run: String) = if (run.all { it in "*+" }) run.length else 1
+                choices += if (runs.isNotEmpty()) runs.sumOf { options(it) } else options(ops.joinToString(""))
+            }
+            if (choices > 1) return true
+            if (!reduceOnce(work)) break
+        }
+        return false
+    }
+
+    /** One school-order reduction of [work] in place (same rule as [reductions]); false when nothing is left to do. */
+    private fun reduceOnce(work: MutableList<Token>): Boolean {
+        val close = work.indexOfFirst { it == Token.Close }
+        val open = if (close < 0) -1 else (close - 1 downTo 0).first { work[it] == Token.Open }
+        val from = open + 1
+        val to = if (close < 0) work.size else close
+        if (to - from == 1) { work.removeAt(close); work.removeAt(open); return true }
+        val segment = from until to
+        val op = segment.firstOrNull { (work[it] as? Token.Op)?.symbol?.let { s -> s in MUL_DIV } == true }
+            ?: segment.firstOrNull { work[it] is Token.Op } ?: return false
+        val result = apply((work[op] as Token.Op).symbol, (work[op - 1] as Token.Num).value, (work[op + 1] as Token.Num).value)
+        repeat(3) { work.removeAt(op - 1) }
+        work.add(op - 1, Token.Num(result))
+        return true
+    }
+
+    private class Reduction(val a: Token.Num, val op: Char, val b: Token.Num, val result: Int)
+
+    private fun reductions(): List<Reduction> {
+        val work = tokens.toMutableList()
+        val steps = mutableListOf<Reduction>()
         while (work.size > 1) {
             val close = work.indexOfFirst { it == Token.Close }
             val open = if (close < 0) -1 else (close - 1 downTo 0).first { work[it] == Token.Open }
@@ -28,14 +94,15 @@ class Expression private constructor(private val tree: Node, private val tokens:
             val segment = from until to
             val op = segment.firstOrNull { (work[it] as? Token.Op)?.symbol?.let { s -> s in MUL_DIV } == true }
                 ?: segment.first { work[it] is Token.Op }
-            val a = (work[op - 1] as Token.Num).value
-            val b = (work[op + 1] as Token.Num).value
-            val result = apply((work[op] as Token.Op).symbol, a, b)
-            steps += result
+            val a = work[op - 1] as Token.Num
+            val b = work[op + 1] as Token.Num
+            val symbol = (work[op] as Token.Op).symbol
+            val result = apply(symbol, a.value, b.value)
             repeat(3) { work.removeAt(op - 1) }
-            work.add(op - 1, Token.Num(result))
+            work.add(op - 1, Token.Num(result, step = steps.size))
+            steps += Reduction(a, symbol, b, result)
         }
-        return steps.ifEmpty { listOf(value) }
+        return steps
     }
 
     /** The operands of a pure multiplication chain such as `2 * 3 * 4`, or null for anything else. */
@@ -58,7 +125,8 @@ class Expression private constructor(private val tree: Node, private val tokens:
     }
 
     private sealed interface Token {
-        data class Num(val value: Int) : Token
+        /** [step]: the index of the step that produced this number, or null for a number written in the expression. */
+        data class Num(val value: Int, val step: Int? = null) : Token
         data class Op(val symbol: Char) : Token
         data object Open : Token
         data object Close : Token
