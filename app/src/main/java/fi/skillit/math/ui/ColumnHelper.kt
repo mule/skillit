@@ -5,7 +5,6 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.LiveRegionMode
@@ -24,16 +23,20 @@ import fi.skillit.engine.pack.PackExercise
  * The child writes the two numbers to multiply, so the helper never tells which calculation comes next; the app
  * then draws the column for them and checks it on request. Nothing here is scored, logged or sent to the
  * handwriting coach (its cells use their own item ids). The child copies the product to the real answer.
+ *
+ * Every opening, retry and "Vaihda luvut" starts a fresh round with new item ids: the pen keeps ink per item id
+ * for the whole lesson, and reusing an id would show old ink over an empty, unreadable draft.
  */
 @Composable
-fun ColumnHelper(exerciseId: String, input: DigitInput, enabled: Boolean) {
-    var open by rememberSaveable(exerciseId) { mutableStateOf(false) }
-    OutlinedButton(onClick = { open = !open }, enabled = enabled, modifier = Modifier.heightIn(min = 48.dp)) {
+fun ColumnHelper(exerciseId: String, input: DigitInput, enabled: Boolean, open: Boolean, onOpen: (Boolean) -> Unit) {
+    OutlinedButton(onClick = { onOpen(!open) }, enabled = enabled, modifier = Modifier.heightIn(min = 48.dp)) {
         Text(if (open) "Piilota allekkain" else "Laske allekkain")
     }
     if (!open) return
-    val factors = remember(exerciseId) { AnswerDraft(BoardKind.Scratch(FACTOR_CELLS)) }
-    var column by remember(exerciseId) { mutableStateOf<Pair<Int, Int>?>(null) }
+    var round by remember(exerciseId) { mutableIntStateOf(nextScratchRound()) }
+    val item = "$exerciseId$SCRATCH_ITEM$round"
+    val factors = remember(item) { AnswerDraft(BoardKind.Scratch(FACTOR_CELLS)) }
+    var column by remember(item) { mutableStateOf<Pair<Int, Int>?>(null) }
     Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             val chosen = column
@@ -43,13 +46,18 @@ fun ColumnHelper(exerciseId: String, input: DigitInput, enabled: Boolean) {
                     horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     FACTOR_CELLS.forEachIndexed { i, cell ->
                         if (i > 0) Text("·", style = MaterialTheme.typography.headlineMedium)
-                        input.Cell("$exerciseId$FACTORS_ITEM", cell, factors.values[cell.id] ?: CellValue.Empty, factors.focused == cell.id,
+                        input.Cell(item, cell, factors.values[cell.id] ?: CellValue.Empty, factors.focused == cell.id,
                             CellMark.NONE, enabled, onFocus = { factors.focused = cell.id }, onValue = { factors.set(cell.id, it) }, modifier = Modifier)
                     }
                 }
                 val top = factors.values[FACTOR_CELLS[0].id]?.value
                 val bottom = factors.values[FACTOR_CELLS[1].id]?.value
                 val problem = scratchProblem(top, bottom)
+                factors.pendingAsk?.let { cell ->
+                    ConfirmDigit(cell, factors.values.getValue(cell.id).ask!!) { digit ->
+                        factors.set(cell.id, input.confirm(item, cell, factors.values.getValue(cell.id), digit))
+                    }
+                }
                 problem?.let { Text(it, style = MaterialTheme.typography.bodyMedium) }
                 if (input.method != InputMethod.PEN) {
                     val focused = FACTOR_CELLS.find { it.id == factors.focused }
@@ -59,19 +67,19 @@ fun ColumnHelper(exerciseId: String, input: DigitInput, enabled: Boolean) {
                 Button(onClick = { if (top != null && bottom != null) column = top to bottom },
                     enabled = enabled && problem == null, modifier = Modifier.heightIn(min = 48.dp)) { Text("Tee allekkain") }
             } else {
-                ScratchColumn(exerciseId, chosen.first, chosen.second, input, enabled)
-                TextButton(onClick = { column = null }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Vaihda luvut") }
+                ScratchColumn(item, chosen.first, chosen.second, input, enabled)
+                TextButton(onClick = { round = nextScratchRound() }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Vaihda luvut") }
             }
         }
     }
 }
 
 @Composable
-private fun ScratchColumn(exerciseId: String, top: Int, bottom: Int, input: DigitInput, enabled: Boolean) {
+private fun ScratchColumn(item: String, top: Int, bottom: Int, input: DigitInput, enabled: Boolean) {
     val spec = remember(top, bottom) { runCatching { AnswerSpec.ColumnMultiplication.layout(top, bottom) }.getOrNull() }
     if (spec == null) { Text("Näitä lukuja ei voi laskea tässä allekkain. Vaihda luvut."); return }
     // Its own item id per pair, so the pen keeps separate ink for each scratch calculation.
-    val exercise = remember(spec) { PackExercise("$exerciseId$COLUMN_ITEM$top-$bottom", "", "", "", spec, "$top * $bottom") }
+    val exercise = remember(spec) { PackExercise("$item-$top-$bottom", "", "", "", spec, "$top * $bottom") }
     val draft = remember(exercise.id) { AnswerDraft(BoardKind.Column(spec)) }
     var checked by remember(exercise.id) { mutableStateOf<Pair<AnswerInput.Cells, CheckResult>?>(null) }
     // A check only stands for the digits it saw: writing again clears the marks.
@@ -81,7 +89,8 @@ private fun ScratchColumn(exerciseId: String, top: Int, bottom: Int, input: Digi
     Button(onClick = { spec.check(draft.input())?.let { checked = draft.input() to it } },
         enabled = enabled && draft.complete, modifier = Modifier.heightIn(min = 48.dp)) { Text("Tarkista lasku") }
     if (result != null) {
-        Text(if (result.correct) "Oikein! $top · $bottom = ${top * bottom}. Kirjoita tulo oikeaan ruutuun." else "Katso merkittyä ruutua vielä.",
+        Text(if (result.correct) "Oikein! $top · $bottom = ${top * bottom}. " +
+            if (input.method == InputMethod.PEN) "Kirjoita tulo oikeaan ruutuun." else "Piilota allekkain ja kirjoita tulo oikeaan ruutuun." else "Katso merkittyä ruutua vielä.",
             style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
     }
 }
@@ -97,5 +106,6 @@ internal fun scratchProblem(top: Int?, bottom: Int?): String? = when {
 }
 
 private val FACTOR_CELLS = listOf(InputCell("top", "Ylempi luku", 4), InputCell("bottom", "Alempi luku", 2))
-private const val FACTORS_ITEM = "~allekkain"
-private const val COLUMN_ITEM = "~allekkain-"
+private const val SCRATCH_ITEM = "~allekkain"
+private val scratchRounds = java.util.concurrent.atomic.AtomicInteger()
+private fun nextScratchRound() = scratchRounds.incrementAndGet()

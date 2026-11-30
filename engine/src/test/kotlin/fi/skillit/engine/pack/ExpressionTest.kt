@@ -103,6 +103,8 @@ class ExpressionTest {
             show(Expression.parse("(140 - 90) * (100 - 80)").unfold()))
         assertEquals(listOf("[9] [·] [7] · 8", "[{63}] [·] [8]", "{504}"), show(Expression.parse("9 * 7 * 8").unfold()))
         assertEquals(listOf("7"), show(Expression.parse("7").unfold()))
+        assertEquals(listOf("( [(] [2] [+] [3] [)] ) · 4", "[{5}] [·] [4]", "{20}"),
+            show(Expression.parse("((2 + 3)) * 4").unfold()))
         // Same results, line by line, as the steps the board checks.
         val e = Expression.parse("2 * 30 - (28 + 12)")
         assertEquals(e.steps().map { "{$it}" }, e.unfold().drop(1).map { l -> l.single { it.result }.let { "{${it.text}}" } })

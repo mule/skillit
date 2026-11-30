@@ -14,6 +14,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.SpanStyle
@@ -56,11 +57,11 @@ fun StepsUnfold(expression: String, modifier: Modifier = Modifier) {
 
 @Composable
 private fun UnfoldLine(line: List<Expression.Piece>, first: Boolean, last: Boolean) {
-    val spoken = line.joinToString(" ") { it.text }
+    val spoken = spoken(line)
     // Consecutive active pieces share one highlight, so "2 · 500" reads as one calculation.
     val runs = mutableListOf<MutableList<Expression.Piece>>()
     line.forEach { p -> if (runs.lastOrNull()?.last()?.active == p.active) runs.last() += p else runs += mutableListOf(p) }
-    Row(Modifier.horizontalScroll(rememberScrollState()).semantics {
+    Row(Modifier.horizontalScroll(rememberScrollState()).clearAndSetSemantics {
         contentDescription = if (last) "Vastaus $spoken" else if (first) spoken else "on $spoken"
     }, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         Text(if (first) "" else "=", style = MaterialTheme.typography.headlineSmall, modifier = Modifier.width(20.dp))
@@ -79,6 +80,14 @@ private fun UnfoldLine(line: List<Expression.Piece>, first: Boolean, last: Boole
         }
     }
 }
+
+/** The line as TalkBack reads it in Finnish: "2 kertaa sulkeissa 200 plus 300". */
+internal fun spoken(line: List<Expression.Piece>): String = line.mapNotNull {
+    when (it.text) {
+        "·" -> "kertaa"; ":" -> "jaettuna"; "+" -> "plus"; "-" -> "miinus"; "(" -> "sulkeissa"; ")" -> null
+        else -> it.text
+    }
+}.joinToString(" ")
 
 /** Long enough to read the highlighted part and see where its result goes. */
 const val UNFOLD_LINE_MS = 1_400L

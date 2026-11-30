@@ -238,7 +238,7 @@ class BoardsTest {
         show(exercise(AnswerSpec.Steps(listOf(16, 128, 135)), "7 + 8 * (9 + 7)"))
         compose.onNodeWithText("Laske allekkain").performScrollTo().performClick()
         compose.onNodeWithText("Tee allekkain").assertIsNotEnabled()
-        // Two number pads are on screen in pad mode: the scratch one comes first.
+        // Pad mode: the open helper's own pad is the only one.
         fun pad(vararg digits: Int) = digits.forEach { compose.onAllNodesWithContentDescription("Numero $it")[0].performScrollTo().performClick() }
         cell("Ylempi luku, ").performScrollTo().performClick(); pad(1, 6)
         cell("Alempi luku, ").performScrollTo().performClick(); pad(8)
@@ -248,19 +248,28 @@ class BoardsTest {
         cell("Tulos, kymmenet, ").performScrollTo().performClick(); pad(2)
         cell("Tulos, sadat, ").performScrollTo().performClick(); pad(1)
         compose.onNodeWithText("Tarkista lasku").performScrollTo().performClick()
-        compose.onNodeWithText("Oikein! 16 · 8 = 128. Kirjoita tulo oikeaan ruutuun.").assertExists()
+        compose.onNodeWithText("Oikein! 16 · 8 = 128. Piilota allekkain ja kirjoita tulo oikeaan ruutuun.").assertExists()
         // Writing again clears the check.
         cell("Tulos, kymmenet, ").performScrollTo().performClick(); pad(3)
-        compose.onNodeWithText("Oikein! 16 · 8 = 128. Kirjoita tulo oikeaan ruutuun.").assertDoesNotExist()
+        compose.onNodeWithText("Oikein! 16 · 8 = 128. Piilota allekkain ja kirjoita tulo oikeaan ruutuun.").assertDoesNotExist()
+        // Pad mode: only the scratch pad is live while the helper is open; closing it brings back the answer's pad.
+        assertEquals(1, compose.onAllNodesWithContentDescription("Numero 7").fetchSemanticsNodes().size)
+        // "Vaihda luvut" starts over with empty numbers.
+        compose.onNodeWithText("Vaihda luvut").performScrollTo().performClick()
+        compose.onNodeWithText("Tee allekkain").assertIsNotEnabled()
+        compose.onNodeWithText("Piilota allekkain").performScrollTo().performClick()
+        assertEquals(1, compose.onAllNodesWithContentDescription("Numero 7").fetchSemanticsNodes().size)
+        compose.onNodeWithText("Laske allekkain").performScrollTo().performClick()
+        compose.onNodeWithText("Tee allekkain").assertIsNotEnabled()
     }
 
     @Test fun stepsUnfoldShowsEachLineThenTheAnswer() {
         compose.mainClock.autoAdvance = false
         compose.setContent { MaterialTheme { StepsUnfold("1200 - 2 * (200 + 300)") } }
-        compose.onNodeWithContentDescription("1200 - 2 · ( 200 + 300 )").assertExists()
+        compose.onNodeWithContentDescription("1200 miinus 2 kertaa sulkeissa 200 plus 300").assertExists()
         compose.onNodeWithContentDescription("Vastaus 200").assertDoesNotExist()
         compose.mainClock.advanceTimeBy(UNFOLD_LINE_MS * 4)
-        compose.onNodeWithContentDescription("on 1200 - 2 · 500").assertExists()
+        compose.onNodeWithContentDescription("on 1200 miinus 2 kertaa 500").assertExists()
         compose.onNodeWithContentDescription("Vastaus 200").assertExists()
         compose.onNodeWithText("Näytä uudelleen").assertExists()
     }

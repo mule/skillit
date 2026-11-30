@@ -22,6 +22,7 @@ import fi.skillit.engine.AnswerSpec
 import fi.skillit.engine.CheckResult
 import fi.skillit.engine.DigitKind
 import fi.skillit.engine.TableEntry
+import fi.skillit.engine.adaptive.InputMethod
 import fi.skillit.engine.pack.Expression
 import fi.skillit.engine.pack.PackExercise
 
@@ -167,7 +168,9 @@ fun MathBoard(
             is BoardKind.Number -> if (kind.word) WordProblemCard(exercise, kind, cellOf) else NumberBoard(kind, exercise, cellOf)
             is BoardKind.Scratch -> error("Scratch cells are drawn by their owner")
         }
-        if (helpers && offersColumn(exercise, draft.kind)) ColumnHelper(exercise.id, input, enabled)
+        val helper = helpers && offersColumn(exercise, draft.kind)
+        var helperOpen by rememberSaveable(exercise.id) { mutableStateOf(false) }
+        if (helper) ColumnHelper(exercise.id, input, enabled, helperOpen) { helperOpen = it }
         firstWrong?.let { id -> draft.kind.cells.find { it.id == id } }?.let { cell ->
             Text("Katso vielä ruutua: ${cell.label}.", color = CellStyle.wrong, style = MaterialTheme.typography.bodyLarge,
                 modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
@@ -179,7 +182,8 @@ fun MathBoard(
             }
         }
         val focusedCell = draft.kind.cells.find { it.id == draft.focused }
-        if (controls) input.Controls(focusedCell, focusedCell?.let { draft.values[it.id] }, enabled,
+        // With the number pad, an open "Laske allekkain" has its own pad: only one pad is live at a time.
+        if (controls && !(helper && helperOpen && input.method != InputMethod.PEN)) input.Controls(focusedCell, focusedCell?.let { draft.values[it.id] }, enabled,
             onValue = { v -> focusedCell?.let { draft.set(it.id, v) } }, onNext = { draft.next() })
     }
 }

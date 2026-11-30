@@ -87,6 +87,7 @@ class Expression private constructor(private val tree: Node, private val tokens:
                 if (work[i] == Token.Open && work[i + 1] is Token.Num && work[i + 2] == Token.Close) {
                     work.removeAt(i + 2); work.removeAt(i)
                     if (fresh == i + 1) fresh = i else if (fresh > i + 2) fresh -= 2
+                    i = maxOf(0, i - 1) // "((n))": the outer pair is now around a single number too
                 } else i++
             }
         }
