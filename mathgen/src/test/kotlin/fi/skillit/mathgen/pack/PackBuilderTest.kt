@@ -2,6 +2,7 @@ package fi.skillit.mathgen.pack
 
 import fi.skillit.engine.AnswerSpec
 import fi.skillit.engine.pack.ContentPack
+import fi.skillit.engine.pack.Expression
 import fi.skillit.mathgen.MathGen
 import org.junit.Assert.*
 import org.junit.Test
@@ -117,6 +118,28 @@ class PackBuilderTest {
         built.pack.units.forEach { unit ->
             assertTrue(unit.id, unit.exercises.count { it.generator?.family == "letter-code" } >= 2)
         }
+    }
+
+    /**
+     * Step problems in lessons 22 and 27 (book pp. 88-89, 108) multiply in the head: 2 · 30, 500 · 6, 50 · 20, 5 · (3 + 6).
+     * In lesson 22 the word problems do too. Bigger products are column items or word problems where the book gives a grid.
+     */
+    @Test fun lessons22And27StepProblemsUseMentalProducts() {
+        val mental = built.items.filter {
+            (it.unitId == "l22" && it.source !in setOf("column", "letter-code")) ||
+                (it.unitId == "l27" && it.exercise.answer is AnswerSpec.Steps)
+        }
+        assertTrue(mental.count { it.unitId == "l22" } >= 20)
+        assertTrue(mental.count { it.unitId == "l27" } >= 9)
+        mental.forEach { item ->
+            val products = Expression.parse(item.exercise.expression!!).products()
+            assertTrue("${item.exercise.id}: ${item.exercise.expression}", products.all { (a, b) -> isMentalProduct(a, b) })
+        }
+    }
+
+    @Test fun mentalProductsAreRoundTableFacts() {
+        assertTrue(isMentalProduct(2, 30)); assertTrue(isMentalProduct(500, 6)); assertTrue(isMentalProduct(50, 20)); assertTrue(isMentalProduct(9, 9))
+        assertFalse(isMentalProduct(2, 37)); assertFalse(isMentalProduct(70, 15)); assertFalse(isMentalProduct(8, 16)); assertFalse(isMentalProduct(2, 550))
     }
 
     @Test fun columnAndTensHintsMatchEachItem() {

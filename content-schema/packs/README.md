@@ -28,7 +28,7 @@ All Gradle runs: `flock /home/japurane/repos/skillit/.git/gradle-build.lock ./gr
 {
   "id": "math-ch2", "version": 1, "grade": 4, "chapter": 2, "title": "…", "seed": 20261122,
   "templates": { "<name>": { "kind": "word|steps", "slots": {…}, "text": "…{slot}…", "expression": "…",
-                             "hint": "…", "minAnswer": 1, "maxAnswer": 99999 } },
+                             "hint": "…", "minAnswer": 1, "maxAnswer": 99999, "mentalProducts": false } },
   "units": [ { "id": "l14", "title": "…", "lesson": 14, "pages": [56, 57], "minItems": 30,
                "items": [ {"family": "tables", "params": {"table": [4, 6, 7]}, "count": 12, "hint": "…"},
                           {"template": "money-left", "count": 3} ] } ]
@@ -41,7 +41,8 @@ All Gradle runs: `flock /home/japurane/repos/skillit/.git/gradle-build.lock ./gr
 - **`word`** templates become `mathgen` `word` items (numeric answer; slots 1–999).
   **`steps`** templates become step-by-step items (`Laske vaiheittain: …`) checked by `Expression.steps()`.
 - A draw is rejected and redrawn (bounded) when division is not exact, a step goes negative, the answer is outside
-  `minAnswer..maxAnswer`, or the item duplicates another. Seeds are mixed from the spec seed, unit, entry, item
+  `minAnswer..maxAnswer`, a product is not mental when `mentalProducts` is true (with trailing zeros removed,
+  both factors are single digits: 2 · 30 and 50 · 20 pass, 2 · 37 does not), or the item duplicates another. Seeds are mixed from the spec seed, unit, entry, item
   and attempt, so the build is deterministic. Unknown keys fail.
 
 The builder lives in `mathgen/src/test/kotlin/fi/skillit/mathgen/pack/` (developer tool, like `samplePack`):

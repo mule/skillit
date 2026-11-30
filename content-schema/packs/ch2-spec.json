@@ -155,32 +155,51 @@
     },
     "minus-times-paren": {
       "kind": "steps",
-      "slots": {"a": {"min": 600, "max": 1500, "step": 100}, "b": {"min": 2, "max": 3}, "c": {"min": 100, "max": 300, "step": 50}, "d": {"min": 50, "max": 250, "step": 50}},
+      "slots": {"a": {"min": 1000, "max": 2400, "step": 100}, "b": {"min": 2, "max": 3}, "c": {"min": 100, "max": 400, "step": 100}, "d": {"min": 100, "max": 300, "step": 100}},
       "expression": "{a} - {b} * ({c} + {d})",
       "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
-      "minAnswer": 10
+      "minAnswer": 100,
+      "mentalProducts": true
     },
     "paren-paren": {
       "kind": "steps",
-      "slots": {"a": {"min": 100, "max": 200, "step": 10}, "b": {"min": 50, "max": 150, "step": 10}, "c": {"min": 50, "max": 120, "step": 10}, "d": {"min": 10, "max": 90, "step": 10}},
+      "slots": {"b": {"min": 50, "max": 150, "step": 10}, "p": {"min": 20, "max": 90, "step": 10}, "a": "{b} + {p}", "d": {"min": 10, "max": 90, "step": 10}, "q": {"min": 10, "max": 50, "step": 10}, "c": "{d} + {q}"},
       "expression": "({a} - {b}) * ({c} - {d})",
       "hint": "Laske kummatkin sulkeet ensin. Kerro sitten välitulokset.",
-      "minAnswer": 100
+      "minAnswer": 100,
+      "mentalProducts": true
     },
     "paren-times-minus": {
       "kind": "steps",
-      "slots": {"a": {"min": 40, "max": 90, "step": 10}, "b": {"min": 10, "max": 30, "step": 10}, "c": {"min": 5, "max": 20, "step": 5}, "d": {"min": 50, "max": 300, "step": 50}},
+      "slots": {"b": {"min": 10, "max": 30, "step": 10}, "p": {"min": 20, "max": 50, "step": 10}, "a": "{b} + {p}", "c": {"min": 20, "max": 40, "step": 10}, "d": {"min": 100, "max": 500, "step": 100}},
       "expression": "({a} - {b}) * {c} - {d}",
       "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
-      "minAnswer": 1
+      "minAnswer": 100,
+      "mentalProducts": true
+    },
+    "hundreds-paren-times": {
+      "kind": "steps",
+      "slots": {"b": {"min": 100, "max": 900, "step": 100}, "p": {"min": 200, "max": 900, "step": 100}, "a": "{b} + {p}", "c": {"min": 2, "max": 9}},
+      "expression": "({a} - {b}) * {c}",
+      "hint": "Laske ensin sulkeet. Kerro sitten.",
+      "mentalProducts": true
+    },
+    "tens-minus-paren": {
+      "kind": "steps",
+      "slots": {"n": {"min": 2, "max": 3}, "p": {"min": 20, "max": 50, "step": 10}, "x": {"min": 10, "max": 30}, "y": {"min": 5, "max": 15}},
+      "expression": "{n} * {p} - ({x} + {y})",
+      "hint": "Laske ensin sulkeet ja kertolasku. Vähennä lopuksi.",
+      "minAnswer": 1,
+      "mentalProducts": true
     },
     "compare-prices": {
       "kind": "word",
-      "slots": {"game": {"min": 25, "max": 45}, "n": {"min": 2, "max": 3}, "puzzle": {"min": 12, "max": 30}, "cards": {"min": 5, "max": 15}},
+      "slots": {"game": {"min": 30, "max": 50, "step": 10}, "n": {"min": 2, "max": 3}, "puzzle": {"min": 12, "max": 30}, "cards": {"min": 5, "max": 15}},
       "text": "Lautapeli maksaa {game} euroa, palapeli {puzzle} euroa ja korttipakka {cards} euroa. Kuinka paljon enemmän maksaa {n} lautapeliä kuin palapeli ja korttipakka yhteensä?",
       "expression": "{n} * {game} - ({puzzle} + {cards})",
       "hint": "Laske ensin lautapelien hinta ja sitten palapelin ja korttipakan hinta yhteensä. Vähennä lopuksi.",
-      "minAnswer": 1
+      "minAnswer": 1,
+      "mentalProducts": true
     },
     "packages-tens": {
       "kind": "word",
@@ -194,13 +213,23 @@
       "slots": {"a": {"min": 100, "max": 300, "step": 10}, "b": {"min": 2, "max": 9}, "c": {"min": 6, "max": 15}, "d": {"min": 1, "max": 5}},
       "expression": "{a} - {b} * ({c} - {d})",
       "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
-      "minAnswer": 1
+      "minAnswer": 1,
+      "mentalProducts": true
     },
     "plus-times-paren": {
       "kind": "steps",
-      "slots": {"a": {"min": 10, "max": 50, "step": 10}, "b": {"min": 2, "max": 9}, "c": {"min": 2, "max": 9}, "d": {"min": 2, "max": 9}},
+      "slots": {"a": {"min": 10, "max": 50, "step": 10}, "b": {"min": 2, "max": 9}, "c": {"min": 1, "max": 6}, "d": {"min": 2, "max": 5}},
       "expression": "{a} + {b} * ({c} + {d})",
-      "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi yhteenlasku."
+      "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi yhteenlasku.",
+      "mentalProducts": true
+    },
+    "products-minus-paren": {
+      "kind": "steps",
+      "slots": {"a": {"min": 2, "max": 9}, "b": {"min": 4, "max": 9}, "c": {"min": 2, "max": 4}, "d": {"min": 1, "max": 5}, "e": {"min": 1, "max": 5}},
+      "expression": "{a} * {b} - {c} * ({d} + {e})",
+      "hint": "Laske ensin sulkeet ja sitten molemmat kertolaskut. Vähennä lopuksi.",
+      "minAnswer": 1,
+      "mentalProducts": true
     }
   },
   "units": [
@@ -277,8 +306,8 @@
     {
       "id": "l22", "title": "Sulkeet ja sanatehtävät", "lesson": 22, "pages": [88, 89], "minItems": 30,
       "items": [
-        {"family": "order-of-ops", "params": {"digits": 1, "factorCount": 2}, "count": 4},
-        {"family": "order-of-ops", "params": {"digits": 2, "factorCount": 3}, "count": 4},
+        {"template": "hundreds-paren-times", "count": 4},
+        {"template": "tens-minus-paren", "count": 4},
         {"template": "minus-times-paren", "count": 6},
         {"template": "paren-paren", "count": 4},
         {"template": "paren-times-minus", "count": 3},
@@ -303,7 +332,7 @@
         {"family": "tens-hundreds", "params": {"zeros": [1, 2]}, "count": 4},
         {"family": "tens-hundreds", "params": {"zeros": 2, "split": true}, "count": 2},
         {"family": "multi-factor", "params": {"digits": [1, 2], "factorCount": 3}, "count": 6},
-        {"family": "order-of-ops", "params": {"digits": 1, "factorCount": [2, 3]}, "count": 4},
+        {"template": "products-minus-paren", "count": 4},
         {"template": "minus-times-paren-small", "count": 3},
         {"template": "plus-times-paren", "count": 2},
         {"family": "column", "params": {"digits": 3, "carries": 2, "overflow": true}, "count": 4},
