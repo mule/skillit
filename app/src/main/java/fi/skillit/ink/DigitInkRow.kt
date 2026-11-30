@@ -27,7 +27,7 @@ enum class CellKind(val scale: Float) { Answer(1f), Carry(0.6f) }
  *
  * It works the same in both input modes: with the pen each cell is read by the recogniser; with the
  * number pad the child types into the selected cell. Either way [digits] holds what the child means,
- * and [answer] is the row as a number string once every cell is filled.
+ * and [answer] is the row as a number string once the written digits have no gap (empty cells before or after are fine).
  */
 @Stable
 class DigitRowState(val cells: Int, val kind: CellKind = CellKind.Answer) {
@@ -72,16 +72,19 @@ class DigitRowState(val cells: Int, val kind: CellKind = CellKind.Answer) {
         get() = if (mode == InputMode.NumberPad) emptySet() else readings.filterValues { it is DigitReading.Unreadable }.keys
 
     /**
-     * The row as written, left to right, once every cell has a digit. Leading cells without ink are allowed;
-     * a cell that is still asking “Tarkoititko…?” or could not be read is not empty, so there is no answer yet.
+     * The row as written, left to right. Empty cells before or after the number are allowed (a child writes
+     * 560 from the left of five boxes); an empty cell inside it is a gap, so there is no answer yet. A cell that
+     * is still asking “Tarkoititko…?” or could not be read is not empty, so there is no answer either.
      */
     val answer: String?
         get() {
             if (questions.isNotEmpty() || unreadable.isNotEmpty()) return null
             val d = digits
             val first = d.indexOfFirst { it != null }
-            if (first < 0 || d.drop(first).any { it == null }) return null
-            return d.drop(first).joinToString("") { it.toString() }
+            if (first < 0) return null
+            val written = d.subList(first, d.indexOfLast { it != null } + 1)
+            if (written.any { it == null }) return null
+            return written.joinToString("") { it.toString() }
         }
 
     /** Strokes per cell, relative to the cell's corner. Pen mode only; this is what #28 stores per attempt. */

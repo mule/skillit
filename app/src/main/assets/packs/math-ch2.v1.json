@@ -1335,8 +1335,8 @@
                 },
                 {
                     "id": "multiples-of-27zitcjeyc479-dbb9aa1f6705",
-                    "prompt": "Mihin kertotauluihin luku 8 kuuluu? Merkitse 1, jos kuuluu, muuten 0.",
-                    "hint": "Käytä kunkin kertotaulun kertoimia 1–10.",
+                    "prompt": "Mihin kertotauluihin luku 8 kuuluu? Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu.",
+                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko tulokseksi 8? Kirjoita 1 tai 0.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -1438,8 +1438,8 @@
                 },
                 {
                     "id": "multiples-of-pyjqd3ddsb0k-dbb9aa1f6705",
-                    "prompt": "Mihin kertotauluihin luku 45 kuuluu? Merkitse 1, jos kuuluu, muuten 0.",
-                    "hint": "Käytä kunkin kertotaulun kertoimia 1–10.",
+                    "prompt": "Mihin kertotauluihin luku 45 kuuluu? Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu.",
+                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko tulokseksi 45? Kirjoita 1 tai 0.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -1541,8 +1541,8 @@
                 },
                 {
                     "id": "multiples-of-2i3f15slhfxlp-dbb9aa1f6705",
-                    "prompt": "Mihin kertotauluihin luku 35 kuuluu? Merkitse 1, jos kuuluu, muuten 0.",
-                    "hint": "Käytä kunkin kertotaulun kertoimia 1–10.",
+                    "prompt": "Mihin kertotauluihin luku 35 kuuluu? Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu.",
+                    "hint": "Laske esimerkiksi 2 · 1, 2 · 2 … 2 · 10. Tuleeko tulokseksi 35? Kirjoita 1 tai 0.",
                     "explanation": "Oikeat vastaukset saat laskemalla vihjeen mukaan.",
                     "answer": {
                         "type": "fill-table",
@@ -1644,7 +1644,7 @@
                 },
                 {
                     "id": "missing-factor-30nxepr7cawti-6466db0d7b4d",
-                    "prompt": "Mikä luku puuttuu? 9 · ☐ = 54",
+                    "prompt": "Mikä luku puuttuu? 9 · ☐ = 54. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti kertotaulua: millä luvulla kertomalla saat tulon?",
                     "explanation": "Puuttuva luku on 6: 9 · 6 = 54",
                     "answer": {
@@ -1667,7 +1667,7 @@
                 },
                 {
                     "id": "missing-factor-1ytqazg8zcgaq-6466db0d7b4d",
-                    "prompt": "Mikä luku puuttuu? ☐ · 2 = 10",
+                    "prompt": "Mikä luku puuttuu? ☐ · 2 = 10. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti kertotaulua: millä luvulla kertomalla saat tulon?",
                     "explanation": "Puuttuva luku on 5: 5 · 2 = 10",
                     "answer": {
@@ -1690,7 +1690,7 @@
                 },
                 {
                     "id": "missing-factor-nrauyp4uxego-6466db0d7b4d",
-                    "prompt": "Mikä luku puuttuu? ☐ · 4 = 28",
+                    "prompt": "Mikä luku puuttuu? ☐ · 4 = 28. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti kertotaulua: millä luvulla kertomalla saat tulon?",
                     "explanation": "Puuttuva luku on 7: 7 · 4 = 28",
                     "answer": {
@@ -1713,7 +1713,7 @@
                 },
                 {
                     "id": "missing-factor-27x29xafsmjak-6466db0d7b4d",
-                    "prompt": "Mikä luku puuttuu? ☐ · 4 = 36",
+                    "prompt": "Mikä luku puuttuu? ☐ · 4 = 36. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti kertotaulua: millä luvulla kertomalla saat tulon?",
                     "explanation": "Puuttuva luku on 9: 9 · 4 = 36",
                     "answer": {
@@ -1736,7 +1736,7 @@
                 },
                 {
                     "id": "missing-factor-3o0eo6n23w02f-6466db0d7b4d",
-                    "prompt": "Mikä luku puuttuu? 2 · ☐ = 16",
+                    "prompt": "Mikä luku puuttuu? 2 · ☐ = 16. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti kertotaulua: millä luvulla kertomalla saat tulon?",
                     "explanation": "Puuttuva luku on 8: 2 · 8 = 16",
                     "answer": {
@@ -2248,7 +2248,7 @@
                 {
                     "id": "tens-hundreds-1t4bbxe7h3dyu-6665c128cbf4",
                     "prompt": "Laske 7 · 80.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "7 · 80 = 560",
                     "answer": {
                         "type": "numeric",
@@ -2266,7 +2266,7 @@
                 {
                     "id": "tens-hundreds-2txn5ycd6kegk-6665c128cbf4",
                     "prompt": "Laske 4 · 40.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "4 · 40 = 160",
                     "answer": {
                         "type": "numeric",
@@ -2284,7 +2284,7 @@
                 {
                     "id": "tens-hundreds-38gxmbgdjbz80-6665c128cbf4",
                     "prompt": "Laske 3 · 40.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "3 · 40 = 120",
                     "answer": {
                         "type": "numeric",
@@ -2302,7 +2302,7 @@
                 {
                     "id": "tens-hundreds-ylheqtnng5q9-6665c128cbf4",
                     "prompt": "Laske 7 · 70.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "7 · 70 = 490",
                     "answer": {
                         "type": "numeric",
@@ -2320,7 +2320,7 @@
                 {
                     "id": "tens-hundreds-dafl6dtewfoz-6665c128cbf4",
                     "prompt": "Laske 3 · 90.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "3 · 90 = 270",
                     "answer": {
                         "type": "numeric",
@@ -2338,7 +2338,7 @@
                 {
                     "id": "tens-hundreds-3dktyahnltt5r-6665c128cbf4",
                     "prompt": "Laske 8 · 90.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "8 · 90 = 720",
                     "answer": {
                         "type": "numeric",
@@ -2356,7 +2356,7 @@
                 {
                     "id": "tens-hundreds-6w8mwyie5vpw-6665c128cbf4",
                     "prompt": "Laske 6 · 70.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "6 · 70 = 420",
                     "answer": {
                         "type": "numeric",
@@ -2374,7 +2374,7 @@
                 {
                     "id": "tens-hundreds-1duoe8ik0bg99-6665c128cbf4",
                     "prompt": "Laske 3 · 50.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "3 · 50 = 150",
                     "answer": {
                         "type": "numeric",
@@ -2392,7 +2392,7 @@
                 {
                     "id": "tens-hundreds-2ft6tbt7xi937-1ba109d68c31",
                     "prompt": "Laske 7 · 300.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun.",
                     "explanation": "7 · 300 = 2100",
                     "answer": {
                         "type": "numeric",
@@ -2410,7 +2410,7 @@
                 {
                     "id": "tens-hundreds-26yy8pinzie2n-1ba109d68c31",
                     "prompt": "Laske 2 · 300.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun.",
                     "explanation": "2 · 300 = 600",
                     "answer": {
                         "type": "numeric",
@@ -2428,7 +2428,7 @@
                 {
                     "id": "tens-hundreds-e1m0z5ty5el0-1ba109d68c31",
                     "prompt": "Laske 5 · 500.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun.",
                     "explanation": "5 · 500 = 2500",
                     "answer": {
                         "type": "numeric",
@@ -2446,7 +2446,7 @@
                 {
                     "id": "tens-hundreds-1574gfl6l84cr-1ba109d68c31",
                     "prompt": "Laske 6 · 400.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun.",
                     "explanation": "6 · 400 = 2400",
                     "answer": {
                         "type": "numeric",
@@ -2464,7 +2464,7 @@
                 {
                     "id": "tens-hundreds-8wlzk8scrx0b-1ba109d68c31",
                     "prompt": "Laske 4 · 800.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun.",
                     "explanation": "4 · 800 = 3200",
                     "answer": {
                         "type": "numeric",
@@ -2482,7 +2482,7 @@
                 {
                     "id": "tens-hundreds-2lyhhjsytd8h6-1ba109d68c31",
                     "prompt": "Laske 2 · 900.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun.",
                     "explanation": "2 · 900 = 1800",
                     "answer": {
                         "type": "numeric",
@@ -2500,7 +2500,7 @@
                 {
                     "id": "tens-hundreds-1uosfp3nm3ysm-877d8b69c852",
                     "prompt": "Laske 60 · 80.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "60 · 80 = 4800",
                     "answer": {
                         "type": "numeric",
@@ -2519,7 +2519,7 @@
                 {
                     "id": "tens-hundreds-182yxiyh4w3b0-877d8b69c852",
                     "prompt": "Laske 60 · 50.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "60 · 50 = 3000",
                     "answer": {
                         "type": "numeric",
@@ -2538,7 +2538,7 @@
                 {
                     "id": "tens-hundreds-25kh4qva29yj-877d8b69c852",
                     "prompt": "Laske 70 · 80.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "70 · 80 = 5600",
                     "answer": {
                         "type": "numeric",
@@ -2557,7 +2557,7 @@
                 {
                     "id": "tens-hundreds-241734z9rs1q3-877d8b69c852",
                     "prompt": "Laske 30 · 30.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "30 · 30 = 900",
                     "answer": {
                         "type": "numeric",
@@ -2576,7 +2576,7 @@
                 {
                     "id": "tens-hundreds-rf8gr3sb52jr-877d8b69c852",
                     "prompt": "Laske 90 · 90.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "90 · 90 = 8100",
                     "answer": {
                         "type": "numeric",
@@ -2595,7 +2595,7 @@
                 {
                     "id": "tens-hundreds-1nq7m1ehi9ep5-877d8b69c852",
                     "prompt": "Laske 60 · 30.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "60 · 30 = 1800",
                     "answer": {
                         "type": "numeric",
@@ -2614,7 +2614,7 @@
                 {
                     "id": "tens-hundreds-2xahw1bvk5s8-877d8b69c852",
                     "prompt": "Laske 50 · 40.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "50 · 40 = 2000",
                     "answer": {
                         "type": "numeric",
@@ -2633,7 +2633,7 @@
                 {
                     "id": "tens-hundreds-vrad9p6q2h63-877d8b69c852",
                     "prompt": "Laske 40 · 50.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "40 · 50 = 2000",
                     "answer": {
                         "type": "numeric",
@@ -2652,7 +2652,7 @@
                 {
                     "id": "word-r3jzi5jjewtn-cd72eaa83b16",
                     "prompt": "Paketissa on 50 näkkileipää. Kauppaan tilataan 20 pakettia. Montako näkkileipää tilataan yhteensä?",
-                    "hint": "Kerro luvut ilman nollia ja lisää nollat lopuksi.",
+                    "hint": "Kerro luvut ilman nollia ja kirjoita nollat lopuksi tuloksen loppuun.",
                     "explanation": "20 · 50 = 1000",
                     "answer": {
                         "type": "numeric",
@@ -2675,7 +2675,7 @@
                 {
                     "id": "word-2ukm1hlawhnom-739294a3c026",
                     "prompt": "Paketissa on 50 näkkileipää. Kauppaan tilataan 60 pakettia. Montako näkkileipää tilataan yhteensä?",
-                    "hint": "Kerro luvut ilman nollia ja lisää nollat lopuksi.",
+                    "hint": "Kerro luvut ilman nollia ja kirjoita nollat lopuksi tuloksen loppuun.",
                     "explanation": "60 · 50 = 3000",
                     "answer": {
                         "type": "numeric",
@@ -2698,7 +2698,7 @@
                 {
                     "id": "word-3gtvee5mce6ca-92c3f81b69f2",
                     "prompt": "Paketissa on 40 näkkileipää. Kauppaan tilataan 50 pakettia. Montako näkkileipää tilataan yhteensä?",
-                    "hint": "Kerro luvut ilman nollia ja lisää nollat lopuksi.",
+                    "hint": "Kerro luvut ilman nollia ja kirjoita nollat lopuksi tuloksen loppuun.",
                     "explanation": "50 · 40 = 2000",
                     "answer": {
                         "type": "numeric",
@@ -2721,7 +2721,7 @@
                 {
                     "id": "word-2zhqrsws7zlal-0917caa952e4",
                     "prompt": "Paketissa on 50 näkkileipää. Kauppaan tilataan 30 pakettia. Montako näkkileipää tilataan yhteensä?",
-                    "hint": "Kerro luvut ilman nollia ja lisää nollat lopuksi.",
+                    "hint": "Kerro luvut ilman nollia ja kirjoita nollat lopuksi tuloksen loppuun.",
                     "explanation": "30 · 50 = 1500",
                     "answer": {
                         "type": "numeric",
@@ -3162,7 +3162,7 @@
             "exercises": [
                 {
                     "id": "multi-factor-1c6wua62rq9bu-4ef9c8fb75c8",
-                    "prompt": "Laske 2 · 5 · 7. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 5 · 7. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "2 · 5 · 7 = 70",
                     "answer": {
@@ -3181,7 +3181,7 @@
                 },
                 {
                     "id": "multi-factor-28vrvinlr9wlk-4ef9c8fb75c8",
-                    "prompt": "Laske 2 · 5 · 6. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 5 · 6. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "2 · 5 · 6 = 60",
                     "answer": {
@@ -3200,7 +3200,7 @@
                 },
                 {
                     "id": "multi-factor-20n7rnad4uho9-4ef9c8fb75c8",
-                    "prompt": "Laske 4 · 2 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 4 · 2 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "4 · 2 · 5 = 40",
                     "answer": {
@@ -3219,7 +3219,7 @@
                 },
                 {
                     "id": "multi-factor-4w9ntvierbcy-4ef9c8fb75c8",
-                    "prompt": "Laske 2 · 5 · 2. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 5 · 2. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "2 · 5 · 2 = 20",
                     "answer": {
@@ -3238,7 +3238,7 @@
                 },
                 {
                     "id": "multi-factor-13g9nukq8if7z-4ef9c8fb75c8",
-                    "prompt": "Laske 2 · 7 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 7 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "2 · 7 · 5 = 70",
                     "answer": {
@@ -3257,7 +3257,7 @@
                 },
                 {
                     "id": "multi-factor-8ylm4p366kl5-4ef9c8fb75c8",
-                    "prompt": "Laske 3 · 5 · 2. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 3 · 5 · 2. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "3 · 5 · 2 = 30",
                     "answer": {
@@ -3276,7 +3276,7 @@
                 },
                 {
                     "id": "multi-factor-13wq8tau6jv5u-4ef9c8fb75c8",
-                    "prompt": "Laske 5 · 5 · 2. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 5 · 2. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "5 · 5 · 2 = 50",
                     "answer": {
@@ -3295,7 +3295,7 @@
                 },
                 {
                     "id": "multi-factor-2syfd5fv0ex8l-4ef9c8fb75c8",
-                    "prompt": "Laske 2 · 5 · 9. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 5 · 9. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "2 · 5 · 9 = 90",
                     "answer": {
@@ -3314,7 +3314,7 @@
                 },
                 {
                     "id": "multi-factor-hovub458b37q-4ef9c8fb75c8",
-                    "prompt": "Laske 3 · 2 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 3 · 2 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "3 · 2 · 5 = 30",
                     "answer": {
@@ -3333,7 +3333,7 @@
                 },
                 {
                     "id": "multi-factor-9x6k83m7l2bv-4ef9c8fb75c8",
-                    "prompt": "Laske 2 · 9 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 9 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "2 · 9 · 5 = 90",
                     "answer": {
@@ -3352,7 +3352,7 @@
                 },
                 {
                     "id": "multi-factor-1y3jslffnvu6h-4ef9c8fb75c8",
-                    "prompt": "Laske 2 · 5 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 5 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "2 · 5 · 5 = 50",
                     "answer": {
@@ -3371,7 +3371,7 @@
                 },
                 {
                     "id": "multi-factor-98fdts8k2j6z-4ef9c8fb75c8",
-                    "prompt": "Laske 5 · 2 · 9. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 2 · 9. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "5 · 2 · 9 = 90",
                     "answer": {
@@ -3390,7 +3390,7 @@
                 },
                 {
                     "id": "multi-factor-15qhmp6vpojrb-6b7476e2c3e7",
-                    "prompt": "Laske 50 · 25 · 4. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 50 · 25 · 4. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 4 ja 25.",
                     "explanation": "50 · 25 · 4 = 5000",
                     "answer": {
@@ -3410,7 +3410,7 @@
                 },
                 {
                     "id": "multi-factor-15jdyebit7czh-6b7476e2c3e7",
-                    "prompt": "Laske 50 · 2 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 50 · 2 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "50 · 2 · 5 = 500",
                     "answer": {
@@ -3430,7 +3430,7 @@
                 },
                 {
                     "id": "multi-factor-2g4imnrv7o01l-6b7476e2c3e7",
-                    "prompt": "Laske 6 · 4 · 10. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 6 · 4 · 10. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 4 ja 10.",
                     "explanation": "6 · 4 · 10 = 240",
                     "answer": {
@@ -3450,7 +3450,7 @@
                 },
                 {
                     "id": "multi-factor-1ul5kze82p2l7-6b7476e2c3e7",
-                    "prompt": "Laske 5 · 80 · 2. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 80 · 2. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "5 · 80 · 2 = 800",
                     "answer": {
@@ -3470,7 +3470,7 @@
                 },
                 {
                     "id": "multi-factor-ociaafqscgyi-6b7476e2c3e7",
-                    "prompt": "Laske 4 · 3 · 10. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 4 · 3 · 10. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 4 ja 10.",
                     "explanation": "4 · 3 · 10 = 120",
                     "answer": {
@@ -3490,7 +3490,7 @@
                 },
                 {
                     "id": "multi-factor-z2oyfwf6wv3z-6b7476e2c3e7",
-                    "prompt": "Laske 4 · 8 · 10. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 4 · 8 · 10. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 4 ja 10.",
                     "explanation": "4 · 8 · 10 = 320",
                     "answer": {
@@ -3510,7 +3510,7 @@
                 },
                 {
                     "id": "multi-factor-mo8wjqxa80xy-6b7476e2c3e7",
-                    "prompt": "Laske 10 · 3 · 4. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 10 · 3 · 4. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 4 ja 10.",
                     "explanation": "10 · 3 · 4 = 120",
                     "answer": {
@@ -3530,7 +3530,7 @@
                 },
                 {
                     "id": "multi-factor-31jj8pm7eivy5-6b7476e2c3e7",
-                    "prompt": "Laske 25 · 4 · 50. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 25 · 4 · 50. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 4 ja 25.",
                     "explanation": "25 · 4 · 50 = 5000",
                     "answer": {
@@ -3550,7 +3550,7 @@
                 },
                 {
                     "id": "multi-factor-3ccqame07g5kb-6b7476e2c3e7",
-                    "prompt": "Laske 2 · 10 · 6. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 10 · 6. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 10.",
                     "explanation": "2 · 10 · 6 = 120",
                     "answer": {
@@ -3570,7 +3570,7 @@
                 },
                 {
                     "id": "multi-factor-s48ay3qomk68-6b7476e2c3e7",
-                    "prompt": "Laske 5 · 4 · 10. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 4 · 10. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 4 ja 10.",
                     "explanation": "5 · 4 · 10 = 200",
                     "answer": {
@@ -3590,7 +3590,7 @@
                 },
                 {
                     "id": "multi-factor-21chkt8ikwx3x-6f985bc80d75",
-                    "prompt": "Laske 5 · 20 · 10. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 20 · 10. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 20 ja 10.",
                     "explanation": "5 · 20 · 10 = 1000",
                     "answer": {
@@ -3610,7 +3610,7 @@
                 },
                 {
                     "id": "multi-factor-3b65m8n3qivxk-6f985bc80d75",
-                    "prompt": "Laske 8 · 10 · 20. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 8 · 10 · 20. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 20 ja 10.",
                     "explanation": "8 · 10 · 20 = 1600",
                     "answer": {
@@ -3630,7 +3630,7 @@
                 },
                 {
                     "id": "multi-factor-3qyo6ac6v97b5-6f985bc80d75",
-                    "prompt": "Laske 4 · 10 · 10. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 4 · 10 · 10. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 10 ja 10.",
                     "explanation": "4 · 10 · 10 = 400",
                     "answer": {
@@ -3650,7 +3650,7 @@
                 },
                 {
                     "id": "multi-factor-2sq5nt1wlp6og-6f985bc80d75",
-                    "prompt": "Laske 80 · 10 · 2. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 80 · 10 · 2. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 10.",
                     "explanation": "80 · 10 · 2 = 1600",
                     "answer": {
@@ -3670,7 +3670,7 @@
                 },
                 {
                     "id": "multi-factor-16mpmr23slj6s-6f985bc80d75",
-                    "prompt": "Laske 30 · 10 · 2. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 30 · 10 · 2. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 10.",
                     "explanation": "30 · 10 · 2 = 600",
                     "answer": {
@@ -3690,7 +3690,7 @@
                 },
                 {
                     "id": "multi-factor-2gy62elx2y0ur-6f985bc80d75",
-                    "prompt": "Laske 2 · 60 · 10. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 60 · 10. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 10.",
                     "explanation": "2 · 60 · 10 = 1200",
                     "answer": {
@@ -3710,7 +3710,7 @@
                 },
                 {
                     "id": "multi-factor-co71i8un30lt-1bef43fb127e",
-                    "prompt": "Laske 2 · 2 · 5 · 4. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 2 · 5 · 4. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "2 · 2 · 5 · 4 = 80",
                     "answer": {
@@ -3729,7 +3729,7 @@
                 },
                 {
                     "id": "multi-factor-2scobvx3j3uxj-1bef43fb127e",
-                    "prompt": "Laske 2 · 6 · 8 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 6 · 8 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "2 · 6 · 8 · 5 = 480",
                     "answer": {
@@ -3748,7 +3748,7 @@
                 },
                 {
                     "id": "multi-factor-msumlhumgpt6-1bef43fb127e",
-                    "prompt": "Laske 5 · 6 · 2 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 6 · 2 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "5 · 6 · 2 · 5 = 300",
                     "answer": {
@@ -3767,7 +3767,7 @@
                 },
                 {
                     "id": "multi-factor-2r4kmvo13iw9o-1bef43fb127e",
-                    "prompt": "Laske 5 · 4 · 4 · 2. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 4 · 4 · 2. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "5 · 4 · 4 · 2 = 160",
                     "answer": {
@@ -3907,7 +3907,7 @@
                 {
                     "id": "word-1kobh92r4nlzw-a0c67e3e92d0",
                     "prompt": "Perhe syö 2 kertaa viikossa 2 omenaa. Montako omenaa perhe syö 10 viikossa?",
-                    "hint": "Kertolaskuja voi laskea missä järjestyksessä tahansa. Valitse helppo pari ensin.",
+                    "hint": "Kertolaskuja voi laskea missä järjestyksessä tahansa. Kerro ensin kaksi lukua, joiden tulo on helppo.",
                     "explanation": "2 · 2 · 10 = 40",
                     "answer": {
                         "type": "numeric",
@@ -3931,7 +3931,7 @@
                 {
                     "id": "word-34m2awszvi2v8-d9e212899eac",
                     "prompt": "Perhe syö 3 kertaa viikossa 3 omenaa. Montako omenaa perhe syö 10 viikossa?",
-                    "hint": "Kertolaskuja voi laskea missä järjestyksessä tahansa. Valitse helppo pari ensin.",
+                    "hint": "Kertolaskuja voi laskea missä järjestyksessä tahansa. Kerro ensin kaksi lukua, joiden tulo on helppo.",
                     "explanation": "3 · 3 · 10 = 90",
                     "answer": {
                         "type": "numeric",
@@ -3955,7 +3955,7 @@
                 {
                     "id": "word-1zqzueb1dekql-28a91039eb54",
                     "prompt": "Perhe syö 3 kertaa viikossa 7 omenaa. Montako omenaa perhe syö 4 viikossa?",
-                    "hint": "Kertolaskuja voi laskea missä järjestyksessä tahansa. Valitse helppo pari ensin.",
+                    "hint": "Kertolaskuja voi laskea missä järjestyksessä tahansa. Kerro ensin kaksi lukua, joiden tulo on helppo.",
                     "explanation": "3 · 7 · 4 = 84",
                     "answer": {
                         "type": "numeric",
@@ -3979,7 +3979,7 @@
                 {
                     "id": "word-2gkbly8aq20g6-2cf147099f3c",
                     "prompt": "Perhe syö 5 kertaa viikossa 3 omenaa. Montako omenaa perhe syö 3 viikossa?",
-                    "hint": "Kertolaskuja voi laskea missä järjestyksessä tahansa. Valitse helppo pari ensin.",
+                    "hint": "Kertolaskuja voi laskea missä järjestyksessä tahansa. Kerro ensin kaksi lukua, joiden tulo on helppo.",
                     "explanation": "5 · 3 · 3 = 45",
                     "answer": {
                         "type": "numeric",
@@ -10078,7 +10078,7 @@
             "exercises": [
                 {
                     "id": "missing-factor-2qs0slyfz317o-eb724dad7995",
-                    "prompt": "Mikä luku puuttuu? 5 · ☐ = 250",
+                    "prompt": "Mikä luku puuttuu? 5 · ☐ = 250. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 50: 5 · 50 = 250",
                     "answer": {
@@ -10102,7 +10102,7 @@
                 },
                 {
                     "id": "missing-factor-s4gk983m79oo-eb724dad7995",
-                    "prompt": "Mikä luku puuttuu? ☐ · 2 = 120",
+                    "prompt": "Mikä luku puuttuu? ☐ · 2 = 120. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 60: 60 · 2 = 120",
                     "answer": {
@@ -10126,7 +10126,7 @@
                 },
                 {
                     "id": "missing-factor-3uo3ywuzi0gpe-eb724dad7995",
-                    "prompt": "Mikä luku puuttuu? 70 · ☐ = 280",
+                    "prompt": "Mikä luku puuttuu? 70 · ☐ = 280. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 4: 70 · 4 = 280",
                     "answer": {
@@ -10150,7 +10150,7 @@
                 },
                 {
                     "id": "missing-factor-9s4upe2uq3jg-eb724dad7995",
-                    "prompt": "Mikä luku puuttuu? 30 · ☐ = 240",
+                    "prompt": "Mikä luku puuttuu? 30 · ☐ = 240. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 8: 30 · 8 = 240",
                     "answer": {
@@ -10174,7 +10174,7 @@
                 },
                 {
                     "id": "missing-factor-jc9ylsd0sltl-eb724dad7995",
-                    "prompt": "Mikä luku puuttuu? ☐ · 2 = 40",
+                    "prompt": "Mikä luku puuttuu? ☐ · 2 = 40. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 20: 20 · 2 = 40",
                     "answer": {
@@ -10198,7 +10198,7 @@
                 },
                 {
                     "id": "missing-factor-38q0eogybag1b-eb724dad7995",
-                    "prompt": "Mikä luku puuttuu? 9 · ☐ = 810",
+                    "prompt": "Mikä luku puuttuu? 9 · ☐ = 810. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 90: 9 · 90 = 810",
                     "answer": {
@@ -10222,7 +10222,7 @@
                 },
                 {
                     "id": "missing-factor-1ypj7v23py86p-eb724dad7995",
-                    "prompt": "Mikä luku puuttuu? ☐ · 6 = 420",
+                    "prompt": "Mikä luku puuttuu? ☐ · 6 = 420. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 70: 70 · 6 = 420",
                     "answer": {
@@ -10246,7 +10246,7 @@
                 },
                 {
                     "id": "missing-factor-56v59jffkr0t-eb724dad7995",
-                    "prompt": "Mikä luku puuttuu? ☐ · 10 = 20",
+                    "prompt": "Mikä luku puuttuu? ☐ · 10 = 20. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 2: 2 · 10 = 20",
                     "answer": {
@@ -10270,7 +10270,7 @@
                 },
                 {
                     "id": "missing-factor-12de8xbas1urs-eb724dad7995",
-                    "prompt": "Mikä luku puuttuu? 20 · ☐ = 180",
+                    "prompt": "Mikä luku puuttuu? 20 · ☐ = 180. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 9: 20 · 9 = 180",
                     "answer": {
@@ -10294,7 +10294,7 @@
                 },
                 {
                     "id": "missing-factor-5htiszveyi6e-eb724dad7995",
-                    "prompt": "Mikä luku puuttuu? ☐ · 7 = 140",
+                    "prompt": "Mikä luku puuttuu? ☐ · 7 = 140. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 20: 20 · 7 = 140",
                     "answer": {
@@ -10318,7 +10318,7 @@
                 },
                 {
                     "id": "missing-factor-1m8q31maok3r2-eb724dad7995",
-                    "prompt": "Mikä luku puuttuu? ☐ · 4 = 240",
+                    "prompt": "Mikä luku puuttuu? ☐ · 4 = 240. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 60: 60 · 4 = 240",
                     "answer": {
@@ -10342,7 +10342,7 @@
                 },
                 {
                     "id": "missing-factor-2dzk6ym6hlm3u-eb724dad7995",
-                    "prompt": "Mikä luku puuttuu? ☐ · 60 = 240",
+                    "prompt": "Mikä luku puuttuu? ☐ · 60 = 240. Kirjoita puuttuva luku ruutuun.",
                     "hint": "Mieti ensin kertotaulua ilman nollaa. Tarkista lopuksi, kuuluuko puuttuvaan tulontekijään nolla.",
                     "explanation": "Puuttuva luku on 4: 4 · 60 = 240",
                     "answer": {
@@ -11439,7 +11439,7 @@
                 {
                     "id": "word-2pk3m8n856r7e-437b94aba42c",
                     "prompt": "Pakkauksessa on 130 tarraa. Montako tarraa on 40 pakkauksessa?",
-                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja lisää nolla tuloksen loppuun.",
+                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja kirjoita nolla tuloksen loppuun.",
                     "explanation": "40 · 130 = 5200",
                     "answer": {
                         "type": "numeric",
@@ -11462,7 +11462,7 @@
                 {
                     "id": "word-1lie651n86aao-3fcb2d434b88",
                     "prompt": "Pakkauksessa on 115 tarraa. Montako tarraa on 40 pakkauksessa?",
-                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja lisää nolla tuloksen loppuun.",
+                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja kirjoita nolla tuloksen loppuun.",
                     "explanation": "40 · 115 = 4600",
                     "answer": {
                         "type": "numeric",
@@ -11485,7 +11485,7 @@
                 {
                     "id": "word-3hbbxdsfj55qy-ddffb67f8a1c",
                     "prompt": "Pakkauksessa on 195 tarraa. Montako tarraa on 20 pakkauksessa?",
-                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja lisää nolla tuloksen loppuun.",
+                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja kirjoita nolla tuloksen loppuun.",
                     "explanation": "20 · 195 = 3900",
                     "answer": {
                         "type": "numeric",
@@ -11508,7 +11508,7 @@
                 {
                     "id": "word-2oymccopy4swr-db3ec343d1d1",
                     "prompt": "Pakkauksessa on 150 tarraa. Montako tarraa on 30 pakkauksessa?",
-                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja lisää nolla tuloksen loppuun.",
+                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja kirjoita nolla tuloksen loppuun.",
                     "explanation": "30 · 150 = 4500",
                     "answer": {
                         "type": "numeric",
@@ -11531,7 +11531,7 @@
                 {
                     "id": "word-uk5nkxbzbdxl-02c25a6a873b",
                     "prompt": "Pakkauksessa on 150 tarraa. Montako tarraa on 20 pakkauksessa?",
-                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja lisää nolla tuloksen loppuun.",
+                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja kirjoita nolla tuloksen loppuun.",
                     "explanation": "20 · 150 = 3000",
                     "answer": {
                         "type": "numeric",
@@ -11554,7 +11554,7 @@
                 {
                     "id": "word-2vgngpmu0vqdo-963b50d6eb85",
                     "prompt": "Pakkauksessa on 145 tarraa. Montako tarraa on 30 pakkauksessa?",
-                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja lisää nolla tuloksen loppuun.",
+                    "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja kirjoita nolla tuloksen loppuun.",
                     "explanation": "30 · 145 = 4350",
                     "answer": {
                         "type": "numeric",
@@ -11731,7 +11731,7 @@
                 {
                     "id": "tens-hundreds-106ytmfjv1w2l-6665c128cbf4",
                     "prompt": "Laske 9 · 80.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "9 · 80 = 720",
                     "answer": {
                         "type": "numeric",
@@ -11749,7 +11749,7 @@
                 {
                     "id": "tens-hundreds-i5raintcytf5-1ba109d68c31",
                     "prompt": "Laske 4 · 400.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun.",
                     "explanation": "4 · 400 = 1600",
                     "answer": {
                         "type": "numeric",
@@ -11767,7 +11767,7 @@
                 {
                     "id": "tens-hundreds-nyzvc0mapsd9-6665c128cbf4",
                     "prompt": "Laske 9 · 30.",
-                    "hint": "Kerro ensin ilman nollaa. Lisää nolla lopuksi.",
+                    "hint": "Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.",
                     "explanation": "9 · 30 = 270",
                     "answer": {
                         "type": "numeric",
@@ -11785,7 +11785,7 @@
                 {
                     "id": "tens-hundreds-1e72ye1i2fpx1-1ba109d68c31",
                     "prompt": "Laske 2 · 800.",
-                    "hint": "Kerro ensin ilman nollia. Lisää nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun.",
                     "explanation": "2 · 800 = 1600",
                     "answer": {
                         "type": "numeric",
@@ -11803,7 +11803,7 @@
                 {
                     "id": "tens-hundreds-23zv458ouvdd7-877d8b69c852",
                     "prompt": "Laske 30 · 70.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "30 · 70 = 2100",
                     "answer": {
                         "type": "numeric",
@@ -11822,7 +11822,7 @@
                 {
                     "id": "tens-hundreds-3kepzvxw737il-877d8b69c852",
                     "prompt": "Laske 20 · 50.",
-                    "hint": "Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.",
+                    "hint": "Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.",
                     "explanation": "20 · 50 = 1000",
                     "answer": {
                         "type": "numeric",
@@ -11840,7 +11840,7 @@
                 },
                 {
                     "id": "multi-factor-22ymty3ebevbv-4ef9c8fb75c8",
-                    "prompt": "Laske 5 · 4 · 2. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 4 · 2. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "5 · 4 · 2 = 40",
                     "answer": {
@@ -11859,7 +11859,7 @@
                 },
                 {
                     "id": "multi-factor-28cdstvkwbgrn-d31229b01d9d",
-                    "prompt": "Laske 10 · 7 · 4. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 10 · 7 · 4. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 4 ja 10.",
                     "explanation": "10 · 7 · 4 = 280",
                     "answer": {
@@ -11878,7 +11878,7 @@
                 },
                 {
                     "id": "multi-factor-iwwsnz81g5og-4ef9c8fb75c8",
-                    "prompt": "Laske 2 · 2 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 2 · 2 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "2 · 2 · 5 = 20",
                     "answer": {
@@ -11897,7 +11897,7 @@
                 },
                 {
                     "id": "multi-factor-1va5i57tqpqkz-d31229b01d9d",
-                    "prompt": "Laske 80 · 5 · 2. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 80 · 5 · 2. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "80 · 5 · 2 = 800",
                     "answer": {
@@ -11916,7 +11916,7 @@
                 },
                 {
                     "id": "multi-factor-3igbidi9jqn4r-4ef9c8fb75c8",
-                    "prompt": "Laske 5 · 2 · 5. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 5 · 2 · 5. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 2 ja 5.",
                     "explanation": "5 · 2 · 5 = 50",
                     "answer": {
@@ -11935,7 +11935,7 @@
                 },
                 {
                     "id": "multi-factor-3nno0q01wt8ij-d31229b01d9d",
-                    "prompt": "Laske 4 · 5 · 10. Valitse helppo laskujärjestys.",
+                    "prompt": "Laske 4 · 5 · 10. Kerro ensin luvut, joiden tulo on helppo. Kirjoita ruutuun vain lopputulos.",
                     "hint": "Kerro ensin 4 ja 10.",
                     "explanation": "4 · 5 · 10 = 200",
                     "answer": {
@@ -12671,7 +12671,7 @@
                 {
                     "id": "word-3i4mqntnbg3jh-fabd46389ee6",
                     "prompt": "Paketissa on 20 näkkileipää. Kauppaan tilataan 60 pakettia. Montako näkkileipää tilataan yhteensä?",
-                    "hint": "Kerro luvut ilman nollia ja lisää nollat lopuksi.",
+                    "hint": "Kerro luvut ilman nollia ja kirjoita nollat lopuksi tuloksen loppuun.",
                     "explanation": "60 · 20 = 1200",
                     "answer": {
                         "type": "numeric",
@@ -12694,7 +12694,7 @@
                 {
                     "id": "word-1dcmj8gw5nnx9-25352131b02a",
                     "prompt": "Paketissa on 50 näkkileipää. Kauppaan tilataan 40 pakettia. Montako näkkileipää tilataan yhteensä?",
-                    "hint": "Kerro luvut ilman nollia ja lisää nollat lopuksi.",
+                    "hint": "Kerro luvut ilman nollia ja kirjoita nollat lopuksi tuloksen loppuun.",
                     "explanation": "40 · 50 = 2000",
                     "answer": {
                         "type": "numeric",

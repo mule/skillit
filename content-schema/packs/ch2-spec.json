@@ -54,7 +54,7 @@
       "slots": {"amount": {"min": 20, "max": 60, "step": 10}, "count": {"min": 20, "max": 90, "step": 10}},
       "text": "Paketissa on {amount} näkkileipää. Kauppaan tilataan {count} pakettia. Montako näkkileipää tilataan yhteensä?",
       "expression": "{count} * {amount}",
-      "hint": "Kerro luvut ilman nollia ja lisää nollat lopuksi."
+      "hint": "Kerro luvut ilman nollia ja kirjoita nollat lopuksi tuloksen loppuun."
     },
     "tens-plus": {
       "kind": "steps",
@@ -95,7 +95,7 @@
       "slots": {"a": {"min": 2, "max": 5}, "b": {"min": 2, "max": 8}, "c": {"min": 2, "max": 10}},
       "text": "Perhe syö {a} kertaa viikossa {b} omenaa. Montako omenaa perhe syö {c} viikossa?",
       "expression": "{a} * {b} * {c}",
-      "hint": "Kertolaskuja voi laskea missä järjestyksessä tahansa. Valitse helppo pari ensin."
+      "hint": "Kertolaskuja voi laskea missä järjestyksessä tahansa. Kerro ensin kaksi lukua, joiden tulo on helppo."
     },
     "price-times": {
       "kind": "word",
@@ -187,7 +187,7 @@
       "slots": {"n": {"min": 105, "max": 195, "step": 5}, "m": {"min": 20, "max": 40, "step": 10}},
       "text": "Pakkauksessa on {n} tarraa. Montako tarraa on {m} pakkauksessa?",
       "expression": "{m} * {n}",
-      "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja lisää nolla tuloksen loppuun."
+      "hint": "Jätä kymmenluvun nolla hetkeksi pois, kerro ja kirjoita nolla tuloksen loppuun."
     },
     "minus-times-paren-small": {
       "kind": "steps",

@@ -73,7 +73,9 @@ sealed interface BoardKind {
         override val required = cells.map { it.id }.toSet()
     }
     data class Missing(val spec: AnswerSpec.MissingFactor) : BoardKind {
-        override val cells = listOf(InputCell(AnswerSpec.MissingFactor.CELL, "Puuttuva luku", NUMBER_DIGITS))
+        // As many boxes as the product has digits: the missing factor is never longer, and a 5-box strip
+        // in the middle of "9 · ☐ = 54" does not look like one number.
+        override val cells = listOf(InputCell(AnswerSpec.MissingFactor.CELL, "Puuttuva luku", (spec.product ?: spec.expected).toString().length))
         override val required = setOf(AnswerSpec.MissingFactor.CELL)
     }
     /** A single number: a plain calculation, or a word problem with its "V: ___" answer line. */
@@ -146,9 +148,12 @@ fun MathBoard(exercise: PackExercise, draft: AnswerDraft, input: DigitInput, che
         when (val kind = draft.kind) {
             is BoardKind.Column -> ColumnMultiplicationBoard(kind, draft, cellOf)
             is BoardKind.Steps -> StepsBoard(kind, exercise, guided || check?.correct == false, cellOf)
-            is BoardKind.Table -> TableBoard(kind, input::width, cellOf)
+            is BoardKind.Table -> {
+                if (exercise.generator?.family == "multiples-of") Text("1 = kuuluu, 0 = ei kuulu", style = MaterialTheme.typography.titleMedium)
+                TableBoard(kind, input::width, cellOf)
+            }
             is BoardKind.Missing -> MissingFactorBoard(kind, cellOf)
-            is BoardKind.Number -> if (kind.word) WordProblemCard(exercise, kind, cellOf) else NumberBoard(kind, cellOf)
+            is BoardKind.Number -> if (kind.word) WordProblemCard(exercise, kind, cellOf) else NumberBoard(kind, exercise, cellOf)
         }
         firstWrong?.let { id -> draft.kind.cells.find { it.id == id } }?.let { cell ->
             Text("Katso vielä ruutua: ${cell.label}.", color = CellStyle.wrong, style = MaterialTheme.typography.bodyLarge,
@@ -204,6 +209,8 @@ fun ColumnMultiplicationBoard(kind: BoardKind.Column, draft: AnswerDraft, cellOf
         cellRow { it.kind == DigitKind.RESULT }
     }
     Text("Laske allekkain", style = MaterialTheme.typography.titleMedium)
+    if (spec.cells.any { it.kind == DigitKind.CARRY || it.kind == DigitKind.SUM_CARRY })
+        Text("Pienet ruudut ovat muistinumeroille. Niitä ei ole pakko täyttää.", style = MaterialTheme.typography.bodyMedium)
     active?.let {
         val where = if (it.kind == DigitKind.PARTIAL) "${it.row + 1}. osatulo, " else ""
         Text("Nyt: $where${placeName(it.column)}", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold,
@@ -296,15 +303,17 @@ fun MissingFactorBoard(kind: BoardKind.Missing, cellOf: @Composable (InputCell, 
 }
 
 @Composable
-fun NumberBoard(kind: BoardKind.Number, cellOf: @Composable (InputCell, Modifier) -> Unit) {
+fun NumberBoard(kind: BoardKind.Number, exercise: PackExercise, cellOf: @Composable (InputCell, Modifier) -> Unit) {
     Row(Modifier.horizontalScroll(rememberScrollState()), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        // The calculation itself before "=", so the board does not read "= something".
+        exercise.expression?.let { Text(it.replace('*', '·').replace('/', ':'), style = MaterialTheme.typography.headlineMedium) }
         Text("=", style = MaterialTheme.typography.headlineMedium)
         cellOf(kind.cells.single(), Modifier)
     }
 }
 
 /**
- * Word problem: the story, a "Merkitse tiedot" bar-model helper and the answer line "V: ___".
+ * Word problem: the story, a "Näytä tiedot" bar-model helper and the answer line "V: ___".
  * The helper is scratch work only; it is never checked and gives no XP. No read-aloud (settled in #31).
  */
 @Composable
@@ -316,13 +325,15 @@ fun WordProblemCard(exercise: PackExercise, kind: BoardKind.Number, cellOf: @Com
     Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             OutlinedButton(onClick = { marking = !marking }, modifier = Modifier.heightIn(min = 48.dp)) {
-                Text(if (marking) "Piilota tiedot" else "Merkitse tiedot")
+                Text(if (marking) "Piilota tiedot" else "Näytä tiedot")
             }
             if (marking) BarModel(factors, exercise.prompt)
             Row(Modifier.horizontalScroll(rememberScrollState()), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 Text("V:", style = MaterialTheme.typography.headlineMedium)
                 cellOf(kind.cells.single(), Modifier)
             }
+            // The pen reads digits only: no units (€, g, kpl) and no calculations on the answer line.
+            Text("Kirjoita V-riville vain luku, ilman yksikköä. Välivaiheet voit laskea paperille.", style = MaterialTheme.typography.bodyMedium)
         }
     }
 }
@@ -331,6 +342,7 @@ fun WordProblemCard(exercise: PackExercise, kind: BoardKind.Number, cellOf: @Com
 @Composable
 private fun BarModel(factors: List<Int>?, prompt: String) {
     val numbers = remember(prompt) { Regex("[0-9]+").findAll(prompt).map { it.value }.toList() }
+    val question = remember(prompt) { prompt.split(Regex("(?<=[.!?])\\s+")).lastOrNull { it.trim().endsWith("?") }?.trim() }
     val pair = factors?.takeIf { it.size == 2 }
     Column(verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.semantics(mergeDescendants = true) {
         contentDescription = if (pair != null) "Jana: ${pair[0]} osaa, jokaisessa ${pair[1]}. Kysytään kaikkia yhteensä."
@@ -346,6 +358,6 @@ private fun BarModel(factors: List<Int>?, prompt: String) {
                 }
             }
             Text("${pair[0]} osaa · yhteensä ?", textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
-        } else Text("Mitä kysytään? ?")
+        } else question?.let { Text("Kysytään: $it") }
     }
 }

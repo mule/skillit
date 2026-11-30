@@ -105,7 +105,7 @@ class PenInput(private val recognizer: DigitRecognizer) : DigitInput {
             is ModelState.Failed -> m.message
         }
         message?.let { Text(it, modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite }) }
-        Text("Kirjoita jokainen numero omaan ruutuunsa. Kynän sivunappi pyyhkii.", style = MaterialTheme.typography.bodyMedium)
+        Text("Kirjoita yksi numero yhteen ruutuun. Kynän sivunappi pyyhkii.", style = MaterialTheme.typography.bodyMedium)
     }
 
     companion object {

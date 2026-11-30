@@ -280,11 +280,11 @@ class MathGenTest {
         fun gen(family: String, params: JsonObject, seed: Long) = MathGen.generate(GeneratorRef(family, params, seed))
         repeat(200) { seed ->
             val one = gen("tens-hundreds", buildJsonObject { put("zeros", 1) }, seed.toLong()).exercise
-            assertEquals("Kerro ensin ilman nollaa. Lisää nolla lopuksi.", one.hint)
+            assertEquals("Kerro ensin ilman nollaa. Kirjoita nolla tuloksen loppuun.", one.hint)
             val two = gen("tens-hundreds", buildJsonObject { put("zeros", 2) }, seed.toLong()).exercise
-            assertEquals("Kerro ensin ilman nollia. Lisää nollat lopuksi.", two.hint)
+            assertEquals("Kerro ensin ilman nollia. Kirjoita nollat tuloksen loppuun.", two.hint)
             val split = gen("tens-hundreds", buildJsonObject { put("zeros", 2); put("split", true) }, seed.toLong()).exercise
-            assertEquals("Kerro ensin ilman nollia. Lisää molempien lukujen nollat lopuksi.", split.hint)
+            assertEquals("Kerro ensin ilman nollia. Kirjoita lopuksi molempien lukujen nollat tuloksen loppuun.", split.hint)
             for (family in listOf("column", "column-tens")) for (carries in 0..2) {
                 val g = gen(family, buildJsonObject { put("digits", 3); put("carries", carries) }, seed.toLong())
                 assertEquals(carries, g.carries)
@@ -297,7 +297,7 @@ class MathGenTest {
                 assertEquals(expected, g.exercise.hint)
             }
             assertEquals("Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.", gen("order-of-ops", JsonObject(emptyMap()), seed.toLong()).exercise.hint)
-            assertTrue(gen("multiples-of", JsonObject(emptyMap()), seed.toLong()).exercise.prompt.endsWith("Merkitse 1, jos kuuluu, muuten 0."))
+            assertTrue(gen("multiples-of", JsonObject(emptyMap()), seed.toLong()).exercise.prompt.endsWith("Kirjoita jokaiseen ruutuun 1, jos kuuluu, tai 0, jos ei kuulu."))
         }
     }
 }
