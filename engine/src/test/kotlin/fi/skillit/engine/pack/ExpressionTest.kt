@@ -81,6 +81,33 @@ class ExpressionTest {
         assertEquals(emptyList<Pair<Int, Int>>(), Expression.parse("28 + 12").products())
     }
 
+    @Test fun mentalProductsAreRoundTableFacts() {
+        assertTrue(Expression.isMentalProduct(2, 30)); assertTrue(Expression.isMentalProduct(500, 6))
+        assertTrue(Expression.isMentalProduct(50, 20)); assertTrue(Expression.isMentalProduct(9, 9))
+        assertFalse(Expression.isMentalProduct(2, 37)); assertFalse(Expression.isMentalProduct(70, 15))
+        assertFalse(Expression.isMentalProduct(8, 16)); assertFalse(Expression.isMentalProduct(2, 550))
+        assertTrue(Expression.parse("30 + 4 * 26").needsColumn())
+        assertFalse(Expression.parse("1200 - 2 * (200 + 300)").needsColumn())
+    }
+
+    private fun show(lines: List<List<Expression.Piece>>) = lines.map { line ->
+        line.joinToString(" ") { p -> (if (p.result) "{${p.text}}" else p.text).let { if (p.active) "[$it]" else it } }
+    }
+
+    @Test fun unfoldMarksTheNextPartAndShowsEachResultInItsPlace() {
+        assertEquals(listOf("1200 - 2 · [(] [200] [+] [300] [)]", "1200 - [2] [·] [{500}]", "[1200] [-] [{1000}]", "{200}"),
+            show(Expression.parse("1200 - 2 * (200 + 300)").unfold()))
+        assertEquals(listOf("30 + 5 · [(] [3] [+] [6] [)]", "30 + [5] [·] [{9}]", "[30] [+] [{45}]", "{75}"),
+            show(Expression.parse("30 + 5 * (3 + 6)").unfold()))
+        assertEquals(listOf("[(] [140] [-] [90] [)] · ( 100 - 80 )", "{50} · [(] [100] [-] [80] [)]", "[50] [·] [{20}]", "{1000}"),
+            show(Expression.parse("(140 - 90) * (100 - 80)").unfold()))
+        assertEquals(listOf("[9] [·] [7] · 8", "[{63}] [·] [8]", "{504}"), show(Expression.parse("9 * 7 * 8").unfold()))
+        assertEquals(listOf("7"), show(Expression.parse("7").unfold()))
+        // Same results, line by line, as the steps the board checks.
+        val e = Expression.parse("2 * 30 - (28 + 12)")
+        assertEquals(e.steps().map { "{$it}" }, e.unfold().drop(1).map { l -> l.single { it.result }.let { "{${it.text}}" } })
+    }
+
     @Test fun otherValidOrdersAreDetected() {
         assertTrue(Expression.parse("(180 - 150) * (60 - 10)").hasOtherValidOrders())
         assertTrue(Expression.parse("5 + 9 * 7 * (7 + 1)").hasOtherValidOrders())

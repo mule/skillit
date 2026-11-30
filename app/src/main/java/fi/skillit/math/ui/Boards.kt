@@ -84,6 +84,11 @@ sealed interface BoardKind {
         override val required = setOf(AnswerSpec.Numeric.CELL)
     }
 
+    /** Cells with no board of their own, drawn by their owner (the "Laske allekkain" factor entry). */
+    data class Scratch(override val cells: List<InputCell>) : BoardKind {
+        override val required = cells.map { it.id }.toSet()
+    }
+
     companion object {
         const val NUMBER_DIGITS = 5
         fun of(exercise: PackExercise): BoardKind = when (val a = exercise.answer) {
@@ -135,7 +140,13 @@ class AnswerDraft(val kind: BoardKind) {
  * the child chooses the order of operations, which is the skill being practised.
  */
 @Composable
-fun MathBoard(exercise: PackExercise, draft: AnswerDraft, input: DigitInput, check: CheckResult?, enabled: Boolean, guided: Boolean = false) {
+fun MathBoard(
+    exercise: PackExercise, draft: AnswerDraft, input: DigitInput, check: CheckResult?, enabled: Boolean, guided: Boolean = false,
+    /** Draw the input's own controls (pen tips or the number pad). */
+    controls: Boolean = true,
+    /** Offer "Laske allekkain" when the calculation has a product that needs a column. False on the scratch board itself. */
+    helpers: Boolean = true,
+) {
     val firstWrong = check?.firstWrong?.id
     val cellOf: @Composable (InputCell, Modifier) -> Unit = { cell, modifier ->
         input.Cell(
@@ -154,7 +165,9 @@ fun MathBoard(exercise: PackExercise, draft: AnswerDraft, input: DigitInput, che
             }
             is BoardKind.Missing -> MissingFactorBoard(kind, cellOf)
             is BoardKind.Number -> if (kind.word) WordProblemCard(exercise, kind, cellOf) else NumberBoard(kind, exercise, cellOf)
+            is BoardKind.Scratch -> error("Scratch cells are drawn by their owner")
         }
+        if (helpers && offersColumn(exercise, draft.kind)) ColumnHelper(exercise.id, input, enabled)
         firstWrong?.let { id -> draft.kind.cells.find { it.id == id } }?.let { cell ->
             Text("Katso vielä ruutua: ${cell.label}.", color = CellStyle.wrong, style = MaterialTheme.typography.bodyLarge,
                 modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
@@ -166,10 +179,18 @@ fun MathBoard(exercise: PackExercise, draft: AnswerDraft, input: DigitInput, che
             }
         }
         val focusedCell = draft.kind.cells.find { it.id == draft.focused }
-        input.Controls(focusedCell, focusedCell?.let { draft.values[it.id] }, enabled,
+        if (controls) input.Controls(focusedCell, focusedCell?.let { draft.values[it.id] }, enabled,
             onValue = { v -> focusedCell?.let { draft.set(it.id, v) } }, onNext = { draft.next() })
     }
 }
+
+/**
+ * Step and word problems whose calculation has a product the child cannot do in the head (2 · 37, 8 · 75):
+ * the "Laske allekkain" scratch column is offered. Mental products (2 · 30, 50 · 20) get no column, like the book.
+ */
+internal fun offersColumn(exercise: PackExercise, kind: BoardKind): Boolean =
+    (kind is BoardKind.Steps || (kind is BoardKind.Number && kind.word)) &&
+        exercise.expression?.let { runCatching { Expression.parse(it).needsColumn() }.getOrNull() } == true
 
 /**
  * Squared paper: carry row(s) above, the factors, a line, partial products for a two-digit multiplier, then

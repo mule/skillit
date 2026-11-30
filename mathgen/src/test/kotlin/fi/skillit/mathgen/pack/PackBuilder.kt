@@ -1,5 +1,6 @@
 package fi.skillit.mathgen.pack
 
+import fi.skillit.engine.pack.Expression.Companion.isMentalProduct
 import fi.skillit.engine.AnswerSpec
 import fi.skillit.engine.PackLimits
 import fi.skillit.engine.pack.*

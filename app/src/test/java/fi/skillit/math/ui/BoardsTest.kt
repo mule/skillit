@@ -211,4 +211,57 @@ class BoardsTest {
         assertTrue(draft.complete)
         assertEquals(.45, draft.confidence()!!, 1e-9)
     }
+
+    // "Laske allekkain": offered only where a product needs a column; the child writes the numbers.
+
+    @Test fun columnHelperIsOfferedOnlyForProductsThatNeedAColumn() {
+        val word = exercise(AnswerSpec.Numeric(600), "8 * 75").copy(generator = GeneratorRef("word", kotlinx.serialization.json.JsonObject(emptyMap()), 1))
+        assertTrue(offersColumn(word, BoardKind.of(word)))
+        val bigSteps = exercise(AnswerSpec.Steps(listOf(16, 128, 135)), "7 + 8 * (9 + 7)")
+        assertTrue(offersColumn(bigSteps, BoardKind.of(bigSteps)))
+        val bookSteps = exercise(AnswerSpec.Steps(listOf(500, 1000, 200)), "1200 - 2 * (200 + 300)")
+        assertFalse(offersColumn(bookSteps, BoardKind.of(bookSteps)))
+        val plain = exercise(AnswerSpec.Numeric(600), "8 * 75")
+        assertFalse(offersColumn(plain, BoardKind.of(plain)))
+    }
+
+    @Test fun scratchNumbersMustMakeAColumn() {
+        assertNotNull(scratchProblem(null, 7))
+        assertNotNull(scratchProblem(7, 75)) // smaller number on top
+        assertNotNull(scratchProblem(1, 1))
+        assertNotNull(scratchProblem(9999, 99))
+        assertNull(scratchProblem(75, 8))
+        assertNull(scratchProblem(125, 40))
+    }
+
+    @Test fun columnHelperBuildsAndChecksTheChildsOwnColumn() {
+        show(exercise(AnswerSpec.Steps(listOf(16, 128, 135)), "7 + 8 * (9 + 7)"))
+        compose.onNodeWithText("Laske allekkain").performScrollTo().performClick()
+        compose.onNodeWithText("Tee allekkain").assertIsNotEnabled()
+        // Two number pads are on screen in pad mode: the scratch one comes first.
+        fun pad(vararg digits: Int) = digits.forEach { compose.onAllNodesWithContentDescription("Numero $it")[0].performScrollTo().performClick() }
+        cell("Ylempi luku, ").performScrollTo().performClick(); pad(1, 6)
+        cell("Alempi luku, ").performScrollTo().performClick(); pad(8)
+        compose.onNodeWithText("Tee allekkain").performScrollTo().assertIsEnabled().performClick()
+        compose.onNodeWithText("Nyt: ykköset").assertExists()
+        cell("Tulos, ykköset, ").performScrollTo().performClick(); pad(8)
+        cell("Tulos, kymmenet, ").performScrollTo().performClick(); pad(2)
+        cell("Tulos, sadat, ").performScrollTo().performClick(); pad(1)
+        compose.onNodeWithText("Tarkista lasku").performScrollTo().performClick()
+        compose.onNodeWithText("Oikein! 16 · 8 = 128. Kirjoita tulo oikeaan ruutuun.").assertExists()
+        // Writing again clears the check.
+        cell("Tulos, kymmenet, ").performScrollTo().performClick(); pad(3)
+        compose.onNodeWithText("Oikein! 16 · 8 = 128. Kirjoita tulo oikeaan ruutuun.").assertDoesNotExist()
+    }
+
+    @Test fun stepsUnfoldShowsEachLineThenTheAnswer() {
+        compose.mainClock.autoAdvance = false
+        compose.setContent { MaterialTheme { StepsUnfold("1200 - 2 * (200 + 300)") } }
+        compose.onNodeWithContentDescription("1200 - 2 · ( 200 + 300 )").assertExists()
+        compose.onNodeWithContentDescription("Vastaus 200").assertDoesNotExist()
+        compose.mainClock.advanceTimeBy(UNFOLD_LINE_MS * 4)
+        compose.onNodeWithContentDescription("on 1200 - 2 · 500").assertExists()
+        compose.onNodeWithContentDescription("Vastaus 200").assertExists()
+        compose.onNodeWithText("Näytä uudelleen").assertExists()
+    }
 }

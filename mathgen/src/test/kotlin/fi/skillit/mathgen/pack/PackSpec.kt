@@ -1,5 +1,6 @@
 package fi.skillit.mathgen.pack
 
+import fi.skillit.engine.pack.Expression.Companion.isMentalProduct
 import kotlinx.serialization.json.*
 
 /**
@@ -145,12 +146,3 @@ class Reader(private val o: JsonObject, val path: String) {
 }
 
 private fun bad(message: String): Nothing = throw IllegalArgumentException(message)
-
-/**
- * A product done in the head: with the trailing zeros taken off, both factors are single digits, as in the book's
- * 2 · 30, 500 · 6 and 50 · 20. 2 · 37 or 70 · 15 need column multiplication and are not mental.
- */
-fun isMentalProduct(a: Int, b: Int): Boolean {
-    fun strip(n: Int): Int { var x = n; while (x >= 10 && x % 10 == 0) x /= 10; return x }
-    return strip(a) <= 9 && strip(b) <= 9
-}
