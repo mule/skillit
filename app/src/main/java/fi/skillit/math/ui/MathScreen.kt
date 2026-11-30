@@ -420,6 +420,13 @@ private fun LessonScreen(
                 style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
             if (!feedback.correct) Text(exercise.hint)
         } }
+        // Step items: the calculation unfolds line by line. After a correct answer it plays by itself; after a wrong
+        // one the child chooses to see it (the retry still asks for their own work).
+        if (exercise.answer is AnswerSpec.Steps) exercise.expression?.let { expression ->
+            var show by remember(attempt.token) { mutableStateOf(feedback.correct) }
+            if (show) StepsUnfold(expression)
+            else OutlinedButton(onClick = { show = true }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Näytä, miten lasketaan") }
+        }
         if (coach != null) prompt?.let { p -> ClarityMoment(p, coach, onClose = { prompt = null }) }
         Button(onClick = { act { it.next(attempt.token) } }, enabled = !busy, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)) {
             Text(if (session.retryIsNext) "Yritä uudelleen" else "Jatka")

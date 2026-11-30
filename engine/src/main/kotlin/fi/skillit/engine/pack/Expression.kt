@@ -65,6 +65,61 @@ class Expression private constructor(private val tree: Node, private val tokens:
         return false
     }
 
+    /** True when some multiplication on the way is not a mental one ([isMentalProduct]): a column helps. */
+    fun needsColumn(): Boolean = products().any { (a, b) -> !isMentalProduct(a, b) }
+
+    /** A piece of an [unfold] line: [active] is calculated next, [result] was just calculated (a piece can be both). */
+    data class Piece(val text: String, val active: Boolean = false, val result: Boolean = false)
+
+    /**
+     * The calculation as the child writes it in the book, one line per step in school order: each line marks the part
+     * calculated next, and the following line shows its result in its place. The last line is the answer alone.
+     * `1200 - 2 * (200 + 300)` gives `1200 - 2 · [(200 + 300)]`, `1200 - [2 · {500}]`, `[1200 - {1000}]`, `{200}`
+     * ([...] active, {...} result).
+     * A bare number gives one line.
+     */
+    fun unfold(): List<List<Piece>> {
+        val work = tokens.toMutableList()
+        var fresh = -1 // index in work of the last result
+        fun collapse() { // "(n)" -> "n", keeping track of the fresh result
+            var i = 0
+            while (i + 2 < work.size) {
+                if (work[i] == Token.Open && work[i + 1] is Token.Num && work[i + 2] == Token.Close) {
+                    work.removeAt(i + 2); work.removeAt(i)
+                    if (fresh == i + 1) fresh = i else if (fresh > i + 2) fresh -= 2
+                    i = maxOf(0, i - 1) // "((n))": the outer pair is now around a single number too
+                } else i++
+            }
+        }
+        fun text(t: Token) = when (t) {
+            is Token.Num -> "${t.value}"
+            is Token.Op -> when (t.symbol) { '*' -> "·"; '/' -> ":"; else -> "${t.symbol}" }
+            Token.Open -> "("
+            Token.Close -> ")"
+        }
+        val lines = mutableListOf<List<Piece>>()
+        collapse()
+        while (work.size > 1) {
+            val close = work.indexOfFirst { it == Token.Close }
+            val open = if (close < 0) -1 else (close - 1 downTo 0).first { work[it] == Token.Open }
+            val segment = (open + 1) until (if (close < 0) work.size else close)
+            val op = segment.firstOrNull { (work[it] as? Token.Op)?.symbol?.let { s -> s in MUL_DIV } == true }
+                ?: segment.first { work[it] is Token.Op }
+            // A whole parenthesis that becomes one number is marked with its parentheses.
+            val active = if (open >= 0 && segment.first == op - 1 && segment.last == op + 1) open..close else (op - 1)..(op + 1)
+            lines += work.mapIndexed { i, t ->
+                Piece(text(t), active = i in active, result = i == fresh)
+            }
+            val result = apply((work[op] as Token.Op).symbol, (work[op - 1] as Token.Num).value, (work[op + 1] as Token.Num).value)
+            repeat(3) { work.removeAt(op - 1) }
+            work.add(op - 1, Token.Num(result))
+            fresh = op - 1
+            collapse()
+        }
+        lines += listOf(Piece(text(work.single()), result = lines.isNotEmpty()))
+        return lines
+    }
+
     /** One school-order reduction of [work] in place (same rule as [reductions]); false when nothing is left to do. */
     private fun reduceOnce(work: MutableList<Token>): Boolean {
         val close = work.indexOfFirst { it == Token.Close }
@@ -142,6 +197,15 @@ class Expression private constructor(private val tree: Node, private val tokens:
         /** Exactly the schema's alphabet: ASCII digits and space only, so no Unicode digit or space can hide in a number. */
         const val ALPHABET = "0123456789+-*/():×· "
         private const val MUL_DIV = "*/"
+
+        /**
+         * A product done in the head: with the trailing zeros taken off, both factors are single digits, as in the
+         * book's 2 · 30, 500 · 6 and 50 · 20. 2 · 37 or 70 · 15 need column multiplication.
+         */
+        fun isMentalProduct(a: Int, b: Int): Boolean {
+            fun strip(n: Int): Int { var x = n; while (x >= 10 && x % 10 == 0) x /= 10; return x }
+            return strip(a) <= 9 && strip(b) <= 9
+        }
 
         /** Throws [IllegalArgumentException] for anything that is not a valid exact integer expression. */
         fun parse(text: String): Expression {

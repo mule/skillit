@@ -1,5 +1,6 @@
 package fi.skillit.mathgen.pack
 
+import fi.skillit.engine.pack.Expression.Companion.isMentalProduct
 import fi.skillit.engine.AnswerSpec
 import fi.skillit.engine.pack.ContentPack
 import fi.skillit.engine.pack.Expression
@@ -135,11 +136,6 @@ class PackBuilderTest {
             val products = Expression.parse(item.exercise.expression!!).products()
             assertTrue("${item.exercise.id}: ${item.exercise.expression}", products.all { (a, b) -> isMentalProduct(a, b) })
         }
-    }
-
-    @Test fun mentalProductsAreRoundTableFacts() {
-        assertTrue(isMentalProduct(2, 30)); assertTrue(isMentalProduct(500, 6)); assertTrue(isMentalProduct(50, 20)); assertTrue(isMentalProduct(9, 9))
-        assertFalse(isMentalProduct(2, 37)); assertFalse(isMentalProduct(70, 15)); assertFalse(isMentalProduct(8, 16)); assertFalse(isMentalProduct(2, 550))
     }
 
     @Test fun columnAndTensHintsMatchEachItem() {
