@@ -8955,424 +8955,352 @@
             },
             "exercises": [
                 {
-                    "id": "order-of-ops-2bbtpahgxdvkn-6466db0d7b4d",
-                    "prompt": "Laske vaiheittain 2 + 2 · (6 + 6).",
-                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
-                    "explanation": "2 + 2 · (6 + 6): välitulokset 12, 24, 26. Vastaus 26.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            12,
-                            24,
-                            26
-                        ],
-                        "labels": []
-                    },
-                    "expression": "2 + 2 * (6 + 6)",
-                    "generator": {
-                        "family": "order-of-ops",
-                        "params": {
-                            "digits": 1,
-                            "factorCount": 2
-                        },
-                        "seed": -7478908323799141865
-                    }
-                },
-                {
-                    "id": "order-of-ops-w7d5b7jjf7qv-6466db0d7b4d",
-                    "prompt": "Laske vaiheittain 7 + 8 · (3 + 9).",
-                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
-                    "explanation": "7 + 8 · (3 + 9): välitulokset 12, 96, 103. Vastaus 103.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            12,
-                            96,
-                            103
-                        ],
-                        "labels": []
-                    },
-                    "expression": "7 + 8 * (3 + 9)",
-                    "generator": {
-                        "family": "order-of-ops",
-                        "params": {
-                            "digits": 1,
-                            "factorCount": 2
-                        },
-                        "seed": 4238822895443977207
-                    }
-                },
-                {
-                    "id": "order-of-ops-1a5aygvi1fo3o-6466db0d7b4d",
-                    "prompt": "Laske vaiheittain 2 + 4 · (3 + 8).",
-                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
-                    "explanation": "2 + 4 · (3 + 8): välitulokset 11, 44, 46. Vastaus 46.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            11,
-                            44,
-                            46
-                        ],
-                        "labels": []
-                    },
-                    "expression": "2 + 4 * (3 + 8)",
-                    "generator": {
-                        "family": "order-of-ops",
-                        "params": {
-                            "digits": 1,
-                            "factorCount": 2
-                        },
-                        "seed": 6073992008645820612
-                    }
-                },
-                {
-                    "id": "order-of-ops-2yvmr3zemsfjj-6466db0d7b4d",
-                    "prompt": "Laske vaiheittain 7 + 8 · (9 + 7).",
-                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
-                    "explanation": "7 + 8 · (9 + 7): välitulokset 16, 128, 135. Vastaus 135.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            16,
-                            128,
-                            135
-                        ],
-                        "labels": []
-                    },
-                    "expression": "7 + 8 * (9 + 7)",
-                    "generator": {
-                        "family": "order-of-ops",
-                        "params": {
-                            "digits": 1,
-                            "factorCount": 2
-                        },
-                        "seed": -4379191753608397905
-                    }
-                },
-                {
-                    "id": "order-of-ops-1lpbscmzjeidy-d31229b01d9d",
-                    "prompt": "Laske vaiheittain 2 + 11 · 4 · (2 + 2).",
-                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
-                    "explanation": "2 + 11 · 4 · (2 + 2): välitulokset 4, 44, 176, 178. Vastaus 178.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            4,
-                            44,
-                            176,
-                            178
-                        ],
-                        "labels": []
-                    },
-                    "expression": "2 + 11 * 4 * (2 + 2)",
-                    "generator": {
-                        "family": "order-of-ops",
-                        "params": {
-                            "digits": 2,
-                            "factorCount": 3
-                        },
-                        "seed": 7595038221019648918
-                    }
-                },
-                {
-                    "id": "order-of-ops-33lkzgjvgpk3r-d31229b01d9d",
-                    "prompt": "Laske vaiheittain 9 + 5 · 5 · (17 + 6).",
-                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
-                    "explanation": "9 + 5 · 5 · (17 + 6): välitulokset 23, 25, 575, 584. Vastaus 584.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            23,
-                            25,
-                            575,
-                            584
-                        ],
-                        "labels": []
-                    },
-                    "expression": "9 + 5 * 5 * (17 + 6)",
-                    "generator": {
-                        "family": "order-of-ops",
-                        "params": {
-                            "digits": 2,
-                            "factorCount": 3
-                        },
-                        "seed": -3757824384908440057
-                    }
-                },
-                {
-                    "id": "order-of-ops-2iezpkbjw142v-d31229b01d9d",
-                    "prompt": "Laske vaiheittain 4 + 9 · 15 · (17 + 9).",
-                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
-                    "explanation": "4 + 9 · 15 · (17 + 9): välitulokset 26, 135, 3510, 3514. Vastaus 3514.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            26,
-                            135,
-                            3510,
-                            3514
-                        ],
-                        "labels": []
-                    },
-                    "expression": "4 + 9 * 15 * (17 + 9)",
-                    "generator": {
-                        "family": "order-of-ops",
-                        "params": {
-                            "digits": 2,
-                            "factorCount": 3
-                        },
-                        "seed": -6545977791083002137
-                    }
-                },
-                {
-                    "id": "order-of-ops-emu462zjnvv7-d31229b01d9d",
-                    "prompt": "Laske vaiheittain 5 + 4 · 7 · (11 + 6).",
-                    "hint": "Laske ensin sulkeet, sitten kertolasku ja lopuksi yhteenlasku.",
-                    "explanation": "5 + 4 · 7 · (11 + 6): välitulokset 17, 28, 476, 481. Vastaus 481.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            17,
-                            28,
-                            476,
-                            481
-                        ],
-                        "labels": []
-                    },
-                    "expression": "5 + 4 * 7 * (11 + 6)",
-                    "generator": {
-                        "family": "order-of-ops",
-                        "params": {
-                            "digits": 2,
-                            "factorCount": 3
-                        },
-                        "seed": 1926197899300700179
-                    }
-                },
-                {
-                    "id": "l22-steps-3ffc4hb3x8p",
-                    "prompt": "Laske vaiheittain: 1300 - 2 · (300 + 250)",
-                    "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
-                    "explanation": "1300 - 2 · (300 + 250): välitulokset 550, 1100, 200. Vastaus 200.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            550,
-                            1100,
-                            200
-                        ],
-                        "labels": []
-                    },
-                    "expression": "1300 - 2 * (300 + 250)"
-                },
-                {
-                    "id": "l22-steps-1l596msag9o3y",
-                    "prompt": "Laske vaiheittain: 1400 - 2 · (250 + 200)",
-                    "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
-                    "explanation": "1400 - 2 · (250 + 200): välitulokset 450, 900, 500. Vastaus 500.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            450,
-                            900,
-                            500
-                        ],
-                        "labels": []
-                    },
-                    "expression": "1400 - 2 * (250 + 200)"
-                },
-                {
-                    "id": "l22-steps-3ioyp5t5akzr",
-                    "prompt": "Laske vaiheittain: 1300 - 2 · (150 + 50)",
-                    "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
-                    "explanation": "1300 - 2 · (150 + 50): välitulokset 200, 400, 900. Vastaus 900.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            200,
-                            400,
-                            900
-                        ],
-                        "labels": []
-                    },
-                    "expression": "1300 - 2 * (150 + 50)"
-                },
-                {
-                    "id": "l22-steps-ek0994thhtu",
-                    "prompt": "Laske vaiheittain: 1200 - 2 · (250 + 100)",
-                    "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
-                    "explanation": "1200 - 2 · (250 + 100): välitulokset 350, 700, 500. Vastaus 500.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            350,
-                            700,
-                            500
-                        ],
-                        "labels": []
-                    },
-                    "expression": "1200 - 2 * (250 + 100)"
-                },
-                {
-                    "id": "l22-steps-g7wzaejktcvl",
-                    "prompt": "Laske vaiheittain: 1400 - 3 · (150 + 100)",
-                    "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
-                    "explanation": "1400 - 3 · (150 + 100): välitulokset 250, 750, 650. Vastaus 650.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            250,
-                            750,
-                            650
-                        ],
-                        "labels": []
-                    },
-                    "expression": "1400 - 3 * (150 + 100)"
-                },
-                {
-                    "id": "l22-steps-3jvq9w6z2s1mr",
-                    "prompt": "Laske vaiheittain: 1500 - 3 · (200 + 100)",
-                    "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
-                    "explanation": "1500 - 3 · (200 + 100): välitulokset 300, 900, 600. Vastaus 600.",
+                    "id": "l22-steps-2bbtpahgxdvkn",
+                    "prompt": "Laske vaiheittain: (500 - 200) · 6",
+                    "hint": "Laske ensin sulkeet. Kerro sitten.",
+                    "explanation": "(500 - 200) · 6: välitulokset 300, 1800. Vastaus 1800.",
                     "answer": {
                         "type": "steps",
                         "values": [
                             300,
-                            900,
+                            1800
+                        ],
+                        "labels": []
+                    },
+                    "expression": "(500 - 200) * 6"
+                },
+                {
+                    "id": "l22-steps-w7d5b7jjf7qv",
+                    "prompt": "Laske vaiheittain: (1100 - 700) · 3",
+                    "hint": "Laske ensin sulkeet. Kerro sitten.",
+                    "explanation": "(1100 - 700) · 3: välitulokset 400, 1200. Vastaus 1200.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            400,
+                            1200
+                        ],
+                        "labels": []
+                    },
+                    "expression": "(1100 - 700) * 3"
+                },
+                {
+                    "id": "l22-steps-1a5aygvi1fo3o",
+                    "prompt": "Laske vaiheittain: (800 - 200) · 3",
+                    "hint": "Laske ensin sulkeet. Kerro sitten.",
+                    "explanation": "(800 - 200) · 3: välitulokset 600, 1800. Vastaus 1800.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            600,
+                            1800
+                        ],
+                        "labels": []
+                    },
+                    "expression": "(800 - 200) * 3"
+                },
+                {
+                    "id": "l22-steps-2yvmr3zemsfjj",
+                    "prompt": "Laske vaiheittain: (1400 - 700) · 9",
+                    "hint": "Laske ensin sulkeet. Kerro sitten.",
+                    "explanation": "(1400 - 700) · 9: välitulokset 700, 6300. Vastaus 6300.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            700,
+                            6300
+                        ],
+                        "labels": []
+                    },
+                    "expression": "(1400 - 700) * 9"
+                },
+                {
+                    "id": "l22-steps-1lpbscmzjeidy",
+                    "prompt": "Laske vaiheittain: 3 · 20 - (20 + 7)",
+                    "hint": "Laske ensin sulkeet ja kertolasku. Vähennä lopuksi.",
+                    "explanation": "3 · 20 - (20 + 7): välitulokset 27, 60, 33. Vastaus 33.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            27,
+                            60,
+                            33
+                        ],
+                        "labels": []
+                    },
+                    "expression": "3 * 20 - (20 + 7)"
+                },
+                {
+                    "id": "l22-steps-33lkzgjvgpk3r",
+                    "prompt": "Laske vaiheittain: 2 · 40 - (14 + 15)",
+                    "hint": "Laske ensin sulkeet ja kertolasku. Vähennä lopuksi.",
+                    "explanation": "2 · 40 - (14 + 15): välitulokset 29, 80, 51. Vastaus 51.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            29,
+                            80,
+                            51
+                        ],
+                        "labels": []
+                    },
+                    "expression": "2 * 40 - (14 + 15)"
+                },
+                {
+                    "id": "l22-steps-2iezpkbjw142v",
+                    "prompt": "Laske vaiheittain: 3 · 40 - (17 + 8)",
+                    "hint": "Laske ensin sulkeet ja kertolasku. Vähennä lopuksi.",
+                    "explanation": "3 · 40 - (17 + 8): välitulokset 25, 120, 95. Vastaus 95.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            25,
+                            120,
+                            95
+                        ],
+                        "labels": []
+                    },
+                    "expression": "3 * 40 - (17 + 8)"
+                },
+                {
+                    "id": "l22-steps-emu462zjnvv7",
+                    "prompt": "Laske vaiheittain: 2 · 20 - (10 + 15)",
+                    "hint": "Laske ensin sulkeet ja kertolasku. Vähennä lopuksi.",
+                    "explanation": "2 · 20 - (10 + 15): välitulokset 25, 40, 15. Vastaus 15.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            25,
+                            40,
+                            15
+                        ],
+                        "labels": []
+                    },
+                    "expression": "2 * 20 - (10 + 15)"
+                },
+                {
+                    "id": "l22-steps-1j1pwvjkzb6r7",
+                    "prompt": "Laske vaiheittain: 1200 - 2 · (200 + 100)",
+                    "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
+                    "explanation": "1200 - 2 · (200 + 100): välitulokset 300, 600, 600. Vastaus 600.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            300,
+                            600,
                             600
                         ],
                         "labels": []
                     },
-                    "expression": "1500 - 3 * (200 + 100)"
+                    "expression": "1200 - 2 * (200 + 100)"
                 },
                 {
-                    "id": "l22-steps-1ifxjekdtwpob",
-                    "prompt": "Laske vaiheittain: (180 - 150) · (60 - 10)",
-                    "hint": "Laske kummatkin sulkeet ensin. Kerro sitten välitulokset.",
-                    "explanation": "(180 - 150) · (60 - 10): välitulokset 30, 50, 1500. Vastaus 1500.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            30,
-                            50,
-                            1500
-                        ],
-                        "labels": []
-                    },
-                    "expression": "(180 - 150) * (60 - 10)"
-                },
-                {
-                    "id": "l22-steps-r5x0cq9cykrv",
-                    "prompt": "Laske vaiheittain: (190 - 140) · (110 - 50)",
-                    "hint": "Laske kummatkin sulkeet ensin. Kerro sitten välitulokset.",
-                    "explanation": "(190 - 140) · (110 - 50): välitulokset 50, 60, 3000. Vastaus 3000.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            50,
-                            60,
-                            3000
-                        ],
-                        "labels": []
-                    },
-                    "expression": "(190 - 140) * (110 - 50)"
-                },
-                {
-                    "id": "l22-steps-qgld6bmq22ek",
-                    "prompt": "Laske vaiheittain: (140 - 110) · (80 - 40)",
-                    "hint": "Laske kummatkin sulkeet ensin. Kerro sitten välitulokset.",
-                    "explanation": "(140 - 110) · (80 - 40): välitulokset 30, 40, 1200. Vastaus 1200.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            30,
-                            40,
-                            1200
-                        ],
-                        "labels": []
-                    },
-                    "expression": "(140 - 110) * (80 - 40)"
-                },
-                {
-                    "id": "l22-steps-39v1ls17o2vkc",
-                    "prompt": "Laske vaiheittain: (160 - 50) · (60 - 50)",
-                    "hint": "Laske kummatkin sulkeet ensin. Kerro sitten välitulokset.",
-                    "explanation": "(160 - 50) · (60 - 50): välitulokset 110, 10, 1100. Vastaus 1100.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            110,
-                            10,
-                            1100
-                        ],
-                        "labels": []
-                    },
-                    "expression": "(160 - 50) * (60 - 50)"
-                },
-                {
-                    "id": "l22-steps-23yb5i6izauqh",
-                    "prompt": "Laske vaiheittain: (80 - 10) · 15 - 250",
+                    "id": "l22-steps-1l596msag9o3y",
+                    "prompt": "Laske vaiheittain: 1800 - 2 · (400 + 100)",
                     "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
-                    "explanation": "(80 - 10) · 15 - 250: välitulokset 70, 1050, 800. Vastaus 800.",
+                    "explanation": "1800 - 2 · (400 + 100): välitulokset 500, 1000, 800. Vastaus 800.",
                     "answer": {
                         "type": "steps",
                         "values": [
-                            70,
-                            1050,
+                            500,
+                            1000,
                             800
                         ],
                         "labels": []
                     },
-                    "expression": "(80 - 10) * 15 - 250"
+                    "expression": "1800 - 2 * (400 + 100)"
                 },
                 {
-                    "id": "l22-steps-1t7q7xmfk8txw",
-                    "prompt": "Laske vaiheittain: (80 - 10) · 20 - 200",
+                    "id": "l22-steps-3ioyp5t5akzr",
+                    "prompt": "Laske vaiheittain: 1700 - 2 · (200 + 300)",
                     "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
-                    "explanation": "(80 - 10) · 20 - 200: välitulokset 70, 1400, 1200. Vastaus 1200.",
+                    "explanation": "1700 - 2 · (200 + 300): välitulokset 500, 1000, 700. Vastaus 700.",
                     "answer": {
                         "type": "steps",
                         "values": [
-                            70,
-                            1400,
-                            1200
-                        ],
-                        "labels": []
-                    },
-                    "expression": "(80 - 10) * 20 - 200"
-                },
-                {
-                    "id": "l22-steps-yyank367iu5d",
-                    "prompt": "Laske vaiheittain: (70 - 20) · 15 - 50",
-                    "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
-                    "explanation": "(70 - 20) · 15 - 50: välitulokset 50, 750, 700. Vastaus 700.",
-                    "answer": {
-                        "type": "steps",
-                        "values": [
-                            50,
-                            750,
+                            500,
+                            1000,
                             700
                         ],
                         "labels": []
                     },
-                    "expression": "(70 - 20) * 15 - 50"
+                    "expression": "1700 - 2 * (200 + 300)"
                 },
                 {
-                    "id": "word-2zjpyev3cvmhb-f0821579da74",
-                    "prompt": "Lautapeli maksaa 45 euroa, palapeli 18 euroa ja korttipakka 10 euroa. Kuinka paljon enemmän maksaa 2 lautapeliä kuin palapeli ja korttipakka yhteensä?",
+                    "id": "l22-steps-ek0994thhtu",
+                    "prompt": "Laske vaiheittain: 1600 - 2 · (300 + 300)",
+                    "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
+                    "explanation": "1600 - 2 · (300 + 300): välitulokset 600, 1200, 400. Vastaus 400.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            600,
+                            1200,
+                            400
+                        ],
+                        "labels": []
+                    },
+                    "expression": "1600 - 2 * (300 + 300)"
+                },
+                {
+                    "id": "l22-steps-290w3s1vlif93",
+                    "prompt": "Laske vaiheittain: 1100 - 2 · (400 + 100)",
+                    "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
+                    "explanation": "1100 - 2 · (400 + 100): välitulokset 500, 1000, 100. Vastaus 100.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            500,
+                            1000,
+                            100
+                        ],
+                        "labels": []
+                    },
+                    "expression": "1100 - 2 * (400 + 100)"
+                },
+                {
+                    "id": "l22-steps-21166ahttsus9",
+                    "prompt": "Laske vaiheittain: 1000 - 2 · (100 + 200)",
+                    "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
+                    "explanation": "1000 - 2 · (100 + 200): välitulokset 300, 600, 400. Vastaus 400.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            300,
+                            600,
+                            400
+                        ],
+                        "labels": []
+                    },
+                    "expression": "1000 - 2 * (100 + 200)"
+                },
+                {
+                    "id": "l22-steps-1ifxjekdtwpob",
+                    "prompt": "Laske vaiheittain: (190 - 130) · (90 - 40)",
+                    "hint": "Laske kummatkin sulkeet ensin. Kerro sitten välitulokset.",
+                    "explanation": "(190 - 130) · (90 - 40): välitulokset 60, 50, 3000. Vastaus 3000.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            60,
+                            50,
+                            3000
+                        ],
+                        "labels": []
+                    },
+                    "expression": "(190 - 130) * (90 - 40)"
+                },
+                {
+                    "id": "l22-steps-r5x0cq9cykrv",
+                    "prompt": "Laske vaiheittain: (230 - 140) · (40 - 20)",
+                    "hint": "Laske kummatkin sulkeet ensin. Kerro sitten välitulokset.",
+                    "explanation": "(230 - 140) · (40 - 20): välitulokset 90, 20, 1800. Vastaus 1800.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            90,
+                            20,
+                            1800
+                        ],
+                        "labels": []
+                    },
+                    "expression": "(230 - 140) * (40 - 20)"
+                },
+                {
+                    "id": "l22-steps-3nfea65kffs1l",
+                    "prompt": "Laske vaiheittain: (80 - 50) · (40 - 30)",
+                    "hint": "Laske kummatkin sulkeet ensin. Kerro sitten välitulokset.",
+                    "explanation": "(80 - 50) · (40 - 30): välitulokset 30, 10, 300. Vastaus 300.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            30,
+                            10,
+                            300
+                        ],
+                        "labels": []
+                    },
+                    "expression": "(80 - 50) * (40 - 30)"
+                },
+                {
+                    "id": "l22-steps-39v1ls17o2vkc",
+                    "prompt": "Laske vaiheittain: (190 - 110) · (90 - 50)",
+                    "hint": "Laske kummatkin sulkeet ensin. Kerro sitten välitulokset.",
+                    "explanation": "(190 - 110) · (90 - 50): välitulokset 80, 40, 3200. Vastaus 3200.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            80,
+                            40,
+                            3200
+                        ],
+                        "labels": []
+                    },
+                    "expression": "(190 - 110) * (90 - 50)"
+                },
+                {
+                    "id": "l22-steps-23yb5i6izauqh",
+                    "prompt": "Laske vaiheittain: (50 - 20) · 40 - 100",
+                    "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
+                    "explanation": "(50 - 20) · 40 - 100: välitulokset 30, 1200, 1100. Vastaus 1100.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            30,
+                            1200,
+                            1100
+                        ],
+                        "labels": []
+                    },
+                    "expression": "(50 - 20) * 40 - 100"
+                },
+                {
+                    "id": "l22-steps-1mwejl3t3rju3",
+                    "prompt": "Laske vaiheittain: (50 - 10) · 40 - 400",
+                    "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
+                    "explanation": "(50 - 10) · 40 - 400: välitulokset 40, 1600, 1200. Vastaus 1200.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            40,
+                            1600,
+                            1200
+                        ],
+                        "labels": []
+                    },
+                    "expression": "(50 - 10) * 40 - 400"
+                },
+                {
+                    "id": "l22-steps-st17pn7npfxi",
+                    "prompt": "Laske vaiheittain: (60 - 30) · 20 - 500",
+                    "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
+                    "explanation": "(60 - 30) · 20 - 500: välitulokset 30, 600, 100. Vastaus 100.",
+                    "answer": {
+                        "type": "steps",
+                        "values": [
+                            30,
+                            600,
+                            100
+                        ],
+                        "labels": []
+                    },
+                    "expression": "(60 - 30) * 20 - 500"
+                },
+                {
+                    "id": "word-2zjpyev3cvmhb-27bf9762be38",
+                    "prompt": "Lautapeli maksaa 50 euroa, palapeli 18 euroa ja korttipakka 10 euroa. Kuinka paljon enemmän maksaa 2 lautapeliä kuin palapeli ja korttipakka yhteensä?",
                     "hint": "Laske ensin lautapelien hinta ja sitten palapelin ja korttipakan hinta yhteensä. Vähennä lopuksi.",
-                    "explanation": "2 · 45 - (18 + 10) = 62",
+                    "explanation": "2 · 50 - (18 + 10) = 72",
                     "answer": {
                         "type": "numeric",
-                        "expected": 62
+                        "expected": 72
                     },
-                    "expression": "2 * 45 - (18 + 10)",
+                    "expression": "2 * 50 - (18 + 10)",
                     "generator": {
                         "family": "word",
                         "params": {
                             "slots": {
-                                "game": 45,
+                                "game": 50,
                                 "n": 2,
                                 "puzzle": 18,
                                 "cards": 10
@@ -9384,20 +9312,20 @@
                     }
                 },
                 {
-                    "id": "word-zawn7pxng4zo-4fb9f7b2a1b9",
-                    "prompt": "Lautapeli maksaa 39 euroa, palapeli 19 euroa ja korttipakka 11 euroa. Kuinka paljon enemmän maksaa 2 lautapeliä kuin palapeli ja korttipakka yhteensä?",
+                    "id": "word-zawn7pxng4zo-32aabc5166cb",
+                    "prompt": "Lautapeli maksaa 50 euroa, palapeli 19 euroa ja korttipakka 11 euroa. Kuinka paljon enemmän maksaa 2 lautapeliä kuin palapeli ja korttipakka yhteensä?",
                     "hint": "Laske ensin lautapelien hinta ja sitten palapelin ja korttipakan hinta yhteensä. Vähennä lopuksi.",
-                    "explanation": "2 · 39 - (19 + 11) = 48",
+                    "explanation": "2 · 50 - (19 + 11) = 70",
                     "answer": {
                         "type": "numeric",
-                        "expected": 48
+                        "expected": 70
                     },
-                    "expression": "2 * 39 - (19 + 11)",
+                    "expression": "2 * 50 - (19 + 11)",
                     "generator": {
                         "family": "word",
                         "params": {
                             "slots": {
-                                "game": 39,
+                                "game": 50,
                                 "n": 2,
                                 "puzzle": 19,
                                 "cards": 11
@@ -9409,20 +9337,20 @@
                     }
                 },
                 {
-                    "id": "word-ef4y64rr2tlv-9dafaf2bf6f8",
-                    "prompt": "Lautapeli maksaa 30 euroa, palapeli 28 euroa ja korttipakka 15 euroa. Kuinka paljon enemmän maksaa 3 lautapeliä kuin palapeli ja korttipakka yhteensä?",
+                    "id": "word-ef4y64rr2tlv-403823a47493",
+                    "prompt": "Lautapeli maksaa 50 euroa, palapeli 28 euroa ja korttipakka 15 euroa. Kuinka paljon enemmän maksaa 3 lautapeliä kuin palapeli ja korttipakka yhteensä?",
                     "hint": "Laske ensin lautapelien hinta ja sitten palapelin ja korttipakan hinta yhteensä. Vähennä lopuksi.",
-                    "explanation": "3 · 30 - (28 + 15) = 47",
+                    "explanation": "3 · 50 - (28 + 15) = 107",
                     "answer": {
                         "type": "numeric",
-                        "expected": 47
+                        "expected": 107
                     },
-                    "expression": "3 * 30 - (28 + 15)",
+                    "expression": "3 * 50 - (28 + 15)",
                     "generator": {
                         "family": "word",
                         "params": {
                             "slots": {
-                                "game": 30,
+                                "game": 50,
                                 "n": 3,
                                 "puzzle": 28,
                                 "cards": 15
@@ -9434,20 +9362,20 @@
                     }
                 },
                 {
-                    "id": "word-3tre3k67a3pkh-226276ef657e",
-                    "prompt": "Lautapeli maksaa 29 euroa, palapeli 22 euroa ja korttipakka 11 euroa. Kuinka paljon enemmän maksaa 2 lautapeliä kuin palapeli ja korttipakka yhteensä?",
+                    "id": "word-3tre3k67a3pkh-bd2078d7984b",
+                    "prompt": "Lautapeli maksaa 40 euroa, palapeli 22 euroa ja korttipakka 11 euroa. Kuinka paljon enemmän maksaa 2 lautapeliä kuin palapeli ja korttipakka yhteensä?",
                     "hint": "Laske ensin lautapelien hinta ja sitten palapelin ja korttipakan hinta yhteensä. Vähennä lopuksi.",
-                    "explanation": "2 · 29 - (22 + 11) = 25",
+                    "explanation": "2 · 40 - (22 + 11) = 47",
                     "answer": {
                         "type": "numeric",
-                        "expected": 25
+                        "expected": 47
                     },
-                    "expression": "2 * 29 - (22 + 11)",
+                    "expression": "2 * 40 - (22 + 11)",
                     "generator": {
                         "family": "word",
                         "params": {
                             "slots": {
-                                "game": 29,
+                                "game": 40,
                                 "n": 2,
                                 "puzzle": 22,
                                 "cards": 11
@@ -9459,20 +9387,20 @@
                     }
                 },
                 {
-                    "id": "word-3epxnw3krfyrs-3cbdb3e72a43",
-                    "prompt": "Lautapeli maksaa 45 euroa, palapeli 26 euroa ja korttipakka 9 euroa. Kuinka paljon enemmän maksaa 3 lautapeliä kuin palapeli ja korttipakka yhteensä?",
+                    "id": "word-3epxnw3krfyrs-8469086b35e1",
+                    "prompt": "Lautapeli maksaa 50 euroa, palapeli 26 euroa ja korttipakka 9 euroa. Kuinka paljon enemmän maksaa 3 lautapeliä kuin palapeli ja korttipakka yhteensä?",
                     "hint": "Laske ensin lautapelien hinta ja sitten palapelin ja korttipakan hinta yhteensä. Vähennä lopuksi.",
-                    "explanation": "3 · 45 - (26 + 9) = 100",
+                    "explanation": "3 · 50 - (26 + 9) = 115",
                     "answer": {
                         "type": "numeric",
-                        "expected": 100
+                        "expected": 115
                     },
-                    "expression": "3 * 45 - (26 + 9)",
+                    "expression": "3 * 50 - (26 + 9)",
                     "generator": {
                         "family": "word",
                         "params": {
                             "slots": {
-                                "game": 45,
+                                "game": 50,
                                 "n": 3,
                                 "puzzle": 26,
                                 "cards": 9
@@ -9484,20 +9412,20 @@
                     }
                 },
                 {
-                    "id": "word-3ljoi9ezkeqgz-79284755e34e",
-                    "prompt": "Lautapeli maksaa 39 euroa, palapeli 19 euroa ja korttipakka 9 euroa. Kuinka paljon enemmän maksaa 2 lautapeliä kuin palapeli ja korttipakka yhteensä?",
+                    "id": "word-3ljoi9ezkeqgz-1bbd1422eb5c",
+                    "prompt": "Lautapeli maksaa 50 euroa, palapeli 19 euroa ja korttipakka 9 euroa. Kuinka paljon enemmän maksaa 2 lautapeliä kuin palapeli ja korttipakka yhteensä?",
                     "hint": "Laske ensin lautapelien hinta ja sitten palapelin ja korttipakan hinta yhteensä. Vähennä lopuksi.",
-                    "explanation": "2 · 39 - (19 + 9) = 50",
+                    "explanation": "2 · 50 - (19 + 9) = 72",
                     "answer": {
                         "type": "numeric",
-                        "expected": 50
+                        "expected": 72
                     },
-                    "expression": "2 * 39 - (19 + 9)",
+                    "expression": "2 * 50 - (19 + 9)",
                     "generator": {
                         "family": "word",
                         "params": {
                             "slots": {
-                                "game": 39,
+                                "game": 50,
                                 "n": 2,
                                 "puzzle": 19,
                                 "cards": 9

@@ -16,6 +16,9 @@ class Expression private constructor(private val tree: Node, private val tokens:
      */
     fun steps(): List<Int> = reductions().map { it.result }.ifEmpty { listOf(value) }
 
+    /** The multiplications done on the way, as operand pairs in the order of [steps]: `2 * (3 + 4)` gives `[(2, 7)]`. */
+    fun products(): List<Pair<Int, Int>> = reductions().filter { it.op == '*' }.map { it.a.value to it.b.value }
+
     /**
      * What each of [steps] calculates, in display form, one per step. A number that is an earlier step's
      * result is shown as that row, "(1.)", never as its value, so the guidance does not give away the

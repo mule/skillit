@@ -94,6 +94,7 @@ object PackBuilder {
             val expression = substitute(t.expression, slots)
             val parsed = Expression.parse(expression)
             if (parsed.value !in t.minAnswer..t.maxAnswer || parsed.steps().any { it < 0 }) return null
+            if (t.mentalProducts && !parsed.products().all { (a, b) -> isMentalProduct(a, b) }) return null
             return when (t.kind) {
                 Template.Kind.WORD -> {
                     val used = slots.filterKeys { "{$it}" in t.text!! || "{$it}" in t.expression }

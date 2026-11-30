@@ -97,6 +97,8 @@ data class Template(
     val hint: String,
     val minAnswer: Int,
     val maxAnswer: Int,
+    /** Every multiplication must be one a child does in their head (see [isMentalProduct]), never one that needs a column. */
+    val mentalProducts: Boolean = false,
 ) {
     enum class Kind { WORD, STEPS }
 
@@ -117,7 +119,8 @@ data class Template(
             }
             require(slots.isNotEmpty()) { "$path needs slots" }
             val text = if (kind == Kind.WORD) str("text") else null
-            Template(name, kind, slots, text, str("expression"), str("hint"), optInt("minAnswer") ?: 1, optInt("maxAnswer") ?: 99_999)
+            Template(name, kind, slots, text, str("expression"), str("hint"), optInt("minAnswer") ?: 1, optInt("maxAnswer") ?: 99_999,
+                optBool("mentalProducts") ?: false)
                 .also { done() }
         }
     }
@@ -136,8 +139,18 @@ class Reader(private val o: JsonObject, val path: String) {
     fun arr(key: String): JsonArray = get(key) as? JsonArray ?: bad("$path.$key must be an array")
     fun optStr(key: String) = if (has(key)) str(key) else null
     fun optInt(key: String) = if (has(key)) int(key) else null
+    fun optBool(key: String) = if (has(key)) (get(key) as? JsonPrimitive)?.takeIf { !it.isString }?.booleanOrNull ?: bad("$path.$key must be true or false") else null
     fun optObj(key: String) = if (has(key)) obj(key) else null
     fun done() { require(o.keys.all { it in used }) { "$path: unknown keys ${o.keys - used}" } }
 }
 
 private fun bad(message: String): Nothing = throw IllegalArgumentException(message)
+
+/**
+ * A product done in the head: with the trailing zeros taken off, both factors are single digits, as in the book's
+ * 2 · 30, 500 · 6 and 50 · 20. 2 · 37 or 70 · 15 need column multiplication and are not mental.
+ */
+fun isMentalProduct(a: Int, b: Int): Boolean {
+    fun strip(n: Int): Int { var x = n; while (x >= 10 && x % 10 == 0) x /= 10; return x }
+    return strip(a) <= 9 && strip(b) <= 9
+}

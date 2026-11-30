@@ -2,6 +2,7 @@ package fi.skillit.mathgen.pack
 
 import fi.skillit.engine.AnswerSpec
 import fi.skillit.engine.pack.ContentPack
+import fi.skillit.engine.pack.Expression
 import fi.skillit.mathgen.MathGen
 import org.junit.Assert.*
 import org.junit.Test
@@ -117,6 +118,21 @@ class PackBuilderTest {
         built.pack.units.forEach { unit ->
             assertTrue(unit.id, unit.exercises.count { it.generator?.family == "letter-code" } >= 2)
         }
+    }
+
+    /** Lesson 22 (book pp. 88-89) multiplies round numbers in the head: 2 · 30, 500 · 6, 50 · 20. Only its column items need a column. */
+    @Test fun lesson22StepsAndWordProblemsUseMentalProducts() {
+        val l22 = built.items.filter { it.unitId == "l22" && it.source !in setOf("column", "letter-code") }
+        assertTrue(l22.size >= 20)
+        l22.forEach { item ->
+            val products = Expression.parse(item.exercise.expression!!).products()
+            assertTrue("${item.exercise.id}: ${item.exercise.expression}", products.all { (a, b) -> isMentalProduct(a, b) })
+        }
+    }
+
+    @Test fun mentalProductsAreRoundTableFacts() {
+        assertTrue(isMentalProduct(2, 30)); assertTrue(isMentalProduct(500, 6)); assertTrue(isMentalProduct(50, 20)); assertTrue(isMentalProduct(9, 9))
+        assertFalse(isMentalProduct(2, 37)); assertFalse(isMentalProduct(70, 15)); assertFalse(isMentalProduct(8, 16)); assertFalse(isMentalProduct(2, 550))
     }
 
     @Test fun columnAndTensHintsMatchEachItem() {

@@ -74,6 +74,13 @@ class ExpressionTest {
         }
     }
 
+    @Test fun productsListEachMultiplicationWithItsOperands() {
+        assertEquals(listOf(2 to 500), Expression.parse("1200 - 2 * (200 + 300)").products())
+        assertEquals(listOf(50 to 20), Expression.parse("(140 - 90) * (100 - 80)").products())
+        assertEquals(listOf(9 to 7, 63 to 8), Expression.parse("9 * 7 * 8").products())
+        assertEquals(emptyList<Pair<Int, Int>>(), Expression.parse("28 + 12").products())
+    }
+
     @Test fun otherValidOrdersAreDetected() {
         assertTrue(Expression.parse("(180 - 150) * (60 - 10)").hasOtherValidOrders())
         assertTrue(Expression.parse("5 + 9 * 7 * (7 + 1)").hasOtherValidOrders())
