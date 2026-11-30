@@ -120,11 +120,18 @@ class PackBuilderTest {
         }
     }
 
-    /** Lesson 22 (book pp. 88-89) multiplies round numbers in the head: 2 · 30, 500 · 6, 50 · 20. Only its column items need a column. */
-    @Test fun lesson22StepsAndWordProblemsUseMentalProducts() {
-        val l22 = built.items.filter { it.unitId == "l22" && it.source !in setOf("column", "letter-code") }
-        assertTrue(l22.size >= 20)
-        l22.forEach { item ->
+    /**
+     * Step problems in lessons 22 and 27 (book pp. 88-89, 108) multiply in the head: 2 · 30, 500 · 6, 50 · 20, 5 · (3 + 6).
+     * In lesson 22 the word problems do too. Bigger products are column items or word problems where the book gives a grid.
+     */
+    @Test fun lessons22And27StepProblemsUseMentalProducts() {
+        val mental = built.items.filter {
+            (it.unitId == "l22" && it.source !in setOf("column", "letter-code")) ||
+                (it.unitId == "l27" && it.exercise.answer is AnswerSpec.Steps)
+        }
+        assertTrue(mental.count { it.unitId == "l22" } >= 20)
+        assertTrue(mental.count { it.unitId == "l27" } >= 9)
+        mental.forEach { item ->
             val products = Expression.parse(item.exercise.expression!!).products()
             assertTrue("${item.exercise.id}: ${item.exercise.expression}", products.all { (a, b) -> isMentalProduct(a, b) })
         }

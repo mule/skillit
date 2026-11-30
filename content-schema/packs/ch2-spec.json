@@ -155,7 +155,7 @@
     },
     "minus-times-paren": {
       "kind": "steps",
-      "slots": {"a": {"min": 1000, "max": 1900, "step": 100}, "b": {"min": 2, "max": 3}, "c": {"min": 100, "max": 400, "step": 100}, "d": {"min": 100, "max": 300, "step": 100}},
+      "slots": {"a": {"min": 1000, "max": 2400, "step": 100}, "b": {"min": 2, "max": 3}, "c": {"min": 100, "max": 400, "step": 100}, "d": {"min": 100, "max": 300, "step": 100}},
       "expression": "{a} - {b} * ({c} + {d})",
       "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
       "minAnswer": 100,
@@ -213,13 +213,23 @@
       "slots": {"a": {"min": 100, "max": 300, "step": 10}, "b": {"min": 2, "max": 9}, "c": {"min": 6, "max": 15}, "d": {"min": 1, "max": 5}},
       "expression": "{a} - {b} * ({c} - {d})",
       "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi vähennyslasku.",
-      "minAnswer": 1
+      "minAnswer": 1,
+      "mentalProducts": true
     },
     "plus-times-paren": {
       "kind": "steps",
-      "slots": {"a": {"min": 10, "max": 50, "step": 10}, "b": {"min": 2, "max": 9}, "c": {"min": 2, "max": 9}, "d": {"min": 2, "max": 9}},
+      "slots": {"a": {"min": 10, "max": 50, "step": 10}, "b": {"min": 2, "max": 9}, "c": {"min": 1, "max": 6}, "d": {"min": 2, "max": 5}},
       "expression": "{a} + {b} * ({c} + {d})",
-      "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi yhteenlasku."
+      "hint": "Ensin sulkeet, sitten kertolasku ja vasta lopuksi yhteenlasku.",
+      "mentalProducts": true
+    },
+    "products-minus-paren": {
+      "kind": "steps",
+      "slots": {"a": {"min": 2, "max": 9}, "b": {"min": 4, "max": 9}, "c": {"min": 2, "max": 4}, "d": {"min": 1, "max": 5}, "e": {"min": 1, "max": 5}},
+      "expression": "{a} * {b} - {c} * ({d} + {e})",
+      "hint": "Laske ensin sulkeet ja sitten molemmat kertolaskut. Vähennä lopuksi.",
+      "minAnswer": 1,
+      "mentalProducts": true
     }
   },
   "units": [
@@ -322,7 +332,7 @@
         {"family": "tens-hundreds", "params": {"zeros": [1, 2]}, "count": 4},
         {"family": "tens-hundreds", "params": {"zeros": 2, "split": true}, "count": 2},
         {"family": "multi-factor", "params": {"digits": [1, 2], "factorCount": 3}, "count": 6},
-        {"family": "order-of-ops", "params": {"digits": 1, "factorCount": [2, 3]}, "count": 4},
+        {"template": "products-minus-paren", "count": 4},
         {"template": "minus-times-paren-small", "count": 3},
         {"template": "plus-times-paren", "count": 2},
         {"family": "column", "params": {"digits": 3, "carries": 2, "overflow": true}, "count": 4},
